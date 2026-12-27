@@ -1,6 +1,6 @@
 # DiceKingdoms-Continued
 
-A fan rebuild of the game Dice Kingdoms for Windows, made by DiceModders with the permission of its developers, Fivemid Studio.
+A fan rebuild of Fivemid Studio's game Dice Kingdoms for Windows, made by DiceModders.
 It is the same game, rebuilt in a current Unity version, with a few mods built in. It is not an official release.
 
 ## What you need

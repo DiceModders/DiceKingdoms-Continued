@@ -11,8 +11,7 @@ not open source.
 
 The MIT licence does not cover the models, textures, pictures, icons, animations, sounds, music and fonts, nor the name and
 the logo of Dice Kingdoms. They belong to their owners: the developers of Dice Kingdoms and the authors named in
-[CREDITS.md](CREDITS.md). They are here so that the game can be built and played, with the permission of the game's
-developers for what is theirs.
+[CREDITS.md](CREDITS.md). They are here so that the game can be built and played.
 
 - Being in this download or repository does not make a file free to use. To use one somewhere else, ask its owner or follow
   the owner's own licence.
