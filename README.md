@@ -33,7 +33,6 @@ Rules of the built-in mods only count when everybody in the lobby has them; play
   casino, revive votes, speed-up votes, a Japanese civilization, a second look for Europe (off at first) and small interface helpers.
 - The original's cheats are as they were; the training mode is not included.
 - In a match it hosts, every built-in civilization can be played by everyone.
-- Ukrainian language.
 
 ## Build it yourself
 
