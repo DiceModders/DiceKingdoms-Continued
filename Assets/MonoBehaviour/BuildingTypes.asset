@@ -1,0 +1,2061 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ff78416a1362571eb2b28b14b023452, type: 3}
+  m_Name: BuildingTypes
+  m_EditorClassIdentifier:
+  castle:
+    name: 2
+    localPositions:
+    - x: -1
+      y: -1
+    - x: -1
+      y: 0
+    - x: -1
+      y: 1
+    - x: -1
+      y: 2
+    - x: 0
+      y: -1
+    - x: 0
+      y: 0
+    - x: 0
+      y: 1
+    - x: 0
+      y: 2
+    - x: 1
+      y: -1
+    - x: 1
+      y: 0
+    - x: 1
+      y: 1
+    - x: 1
+      y: 2
+    - x: 2
+      y: -1
+    - x: 2
+      y: 0
+    - x: 2
+      y: 1
+    - x: 2
+      y: 2
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114436073260064126, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+    storageCapacity:
+      food: 15
+      wood: 10
+      stone: 10
+      gold: 999
+      hammer: 999
+      culture: 999
+      military: 8
+      disaster: 999
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 200
+    fortification: 0
+    garrison: 1
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 3
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 1
+      value:
+        range: 60
+        period: 30
+        combatGridOffset:
+          x: 2
+          y: 2
+        visualHeight: 3
+    hasEffectDescription: 1
+    possibleYields:
+    - food: 2
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 1
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 1
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 2
+      disaster: 0
+    - food: 1
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 1
+      hammer: 0
+      culture: 0
+      military: 1
+      disaster: 1
+    diceColor: {r: 0.4554815, g: 0.24525926, b: 0.473, a: 1}
+    unitType: 3
+    dicePrefab: {fileID: 114969106005120503, guid: 897e075007041584f81f15b7c14d871b, type: 2}
+  wall:
+    name: 18
+    localPositions:
+    - x: 0
+      y: 0
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114044625135789424, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 10
+    health: 50
+    fortification: 1
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+  farm:
+    name: 7
+    localPositions:
+    - x: 0
+      y: 1
+    - x: 0
+      y: 0
+    - x: 0
+      y: -1
+    - x: 0
+      y: -2
+    - x: 1
+      y: 1
+    - x: 1
+      y: 0
+    - x: 1
+      y: -1
+    - x: 1
+      y: -2
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114977153420339851, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 15
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 1
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    yield:
+      food: 1
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+  cottage:
+    name: 5
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 0
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114632746491512912, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 2
+      stone: 0
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 10
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 2
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    possibleYields:
+    - food: 4
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 3
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 1
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 1
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 2
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 1
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 1
+    diceColor: {r: 0.99607843, g: 0.90588236, b: 0.38039216, a: 1}
+    unitType: 4
+    dicePrefab: {fileID: 114587397909062814, guid: 5010c912c6c53534ebc978ca85628ef8, type: 2}
+  church:
+    name: 4
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: -2
+      y: 0
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114632746491512912, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 1
+      stone: 0
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 15
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 1
+      hammer: 0
+      culture: 2
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    possibleYields:
+    - food: 2
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 1
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 1
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 2
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 2
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 2
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 3
+      military: 0
+      disaster: 1
+    diceColor: {r: 0.965, g: 0.9787879, b: 1, a: 1}
+    unitType: 5
+    dicePrefab: {fileID: 114587397909062814, guid: 1b4f9df8724f5df4bbf7ce587a1ac977, type: 2}
+  house:
+    name: 11
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 0
+      y: -1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114719342369648492, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 0
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 15
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 1
+      gold: 1
+      hammer: 2
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    possibleYields:
+    - food: 0
+      wood: 0
+      stone: 3
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 3
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 1
+      gold: 1
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 1
+      stone: 0
+      gold: 1
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 1
+      hammer: 0
+      culture: 1
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 1
+    diceColor: {r: 0.07058824, g: 0.3019608, b: 0.5294118, a: 1}
+    unitType: 1
+    dicePrefab: {fileID: 114711914853252429, guid: ef08c16b844edb2429cefcb80feb4dc2, type: 2}
+  barracks:
+    name: 1
+    localPositions:
+    - x: -1
+      y: 1
+    - x: 0
+      y: 1
+    - x: 0
+      y: 0
+    - x: 0
+      y: -1
+    - x: 1
+      y: 0
+    - x: 1
+      y: -1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114436073260064126, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 8
+      disaster: 0
+    cost:
+      food: 0
+      wood: 2
+      stone: 6
+      gold: 2
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 60
+    fortification: 0
+    garrison: 1
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 2
+      gold: 4
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 4
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    possibleYields:
+    - food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 2
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 2
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 3
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 4
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 1
+      hammer: 0
+      culture: 0
+      military: 1
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 2
+      disaster: 1
+    diceColor: {r: 0.17554349, g: 0.425, b: 0.3048913, a: 1}
+    unitType: 2
+    dicePrefab: {fileID: 114918264173551851, guid: 590aec41028c96b41a975b18f1a0a1f7, type: 2}
+  dock:
+    name: 6
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 1
+      y: 0
+    - x: 2
+      y: 0
+    - x: 2
+      y: 1
+    - x: 3
+      y: 0
+    - x: 3
+      y: 1
+    - x: 4
+      y: -1
+    - x: 4
+      y: 0
+    - x: 4
+      y: 1
+    - x: 5
+      y: -1
+    - x: 5
+      y: 0
+    - x: 5
+      y: 1
+    localPositionsInWater:
+    - x: 1
+      y: 0
+    - x: 2
+      y: 0
+    - x: 2
+      y: 1
+    - x: 3
+      y: 0
+    - x: 3
+      y: 1
+    - x: 4
+      y: -1
+    - x: 4
+      y: 0
+    - x: 4
+      y: 1
+    - x: 5
+      y: -1
+    - x: 5
+      y: 0
+    - x: 5
+      y: 1
+    heightOverrides:
+    - position:
+        x: 4
+        y: -1
+      height: -1
+    - position:
+        x: 4
+        y: 0
+      height: -1
+    - position:
+        x: 4
+        y: 1
+      height: -1
+    - position:
+        x: 5
+        y: -1
+      height: -1
+    - position:
+        x: 5
+        y: 0
+      height: -1
+    - position:
+        x: 5
+        y: 1
+      height: -1
+    visualPrefab: {fileID: 114089843903986396, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 5
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 50
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 1
+      stone: 1
+      gold: 1
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 3
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+  university:
+    name: 17
+    localPositions:
+    - x: 0
+      y: 1
+    - x: 0
+      y: 0
+    - x: 0
+      y: -1
+    - x: 1
+      y: 1
+    - x: 1
+      y: -1
+    - x: 2
+      y: 1
+    - x: 2
+      y: -1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114313026266067498, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 1
+      stone: 1
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 1
+    bulkSize: 1
+    health: 50
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 3
+      hammer: 0
+      culture: 2
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 1
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    unlocksTier: 2
+  storage:
+    name: 16
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 1
+      y: 0
+    - x: 0
+      y: -1
+    - x: 1
+      y: -1
+    - x: 0
+      y: 1
+    - x: 1
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114256069497284392, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+    storageCapacity:
+      food: 10
+      wood: 20
+      stone: 20
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 4
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 20
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 4
+      wood: 4
+      stone: 4
+      gold: 3
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+  guardTower:
+    name: 8
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 0
+      y: -1
+    - x: -1
+      y: -1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114705390221481576, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 6
+      stone: 2
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 40
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 6
+      stone: 2
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 3
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 1
+      value:
+        range: 30
+        period: 20
+        combatGridOffset:
+          x: -1
+          y: -1
+        visualHeight: 2.2
+    hasEffectDescription: 1
+  guardTowerUp:
+    name: 9
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 0
+      y: -1
+    - x: -1
+      y: -1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114705390221481576, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 6
+      stone: 2
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 40
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 6
+      stone: 2
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 3
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 1
+      value:
+        range: 45
+        period: 13
+        combatGridOffset:
+          x: -1
+          y: -1
+        visualHeight: 2.2
+    hasEffectDescription: 1
+  sorcererTower:
+    name: 14
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 1
+      y: 0
+    - x: 0
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114208575754630950, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 0
+      stone: 1
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 20
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 4
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 3
+    remainsReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 3
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    possibleYields:
+    - food: 0
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 4
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 5
+      military: 0
+      disaster: 0
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 3
+    - food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 4
+    diceColor: {r: 0.23921569, g: 0.2784314, b: 0.3137255, a: 1}
+    unitType: 7
+    dicePrefab: {fileID: 114875609422105747, guid: 7fc17b40bfda0ed42b1ac10b6e2708f5, type: 2}
+  hospital:
+    name: 10
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 1
+      y: 0
+    - x: 0
+      y: -1
+    - x: 0
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114161607090078389, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 2
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 40
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 2
+      stone: 0
+      gold: 2
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 1
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+  cathedral:
+    name: 3
+    localPositions:
+    - x: 1
+      y: 0
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: -2
+      y: 0
+    - x: 0
+      y: 1
+    - x: 0
+      y: -1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114256069497284392, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 4
+      stone: 4
+      gold: 6
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 40
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 2
+      stone: 2
+      gold: 4
+      hammer: 0
+      culture: 15
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 2
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    buildingTypes: {fileID: 11400000}
+    yieldResource: 5
+    amplifiedBuildingTypeName: 4
+    amplifyFactor: 2
+    amplifyFactorProximityBonus: 1
+  windmill:
+    name: 19
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: -1
+      y: 1
+    - x: 0
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114634108722742392, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 3
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 20
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 5
+      wood: 3
+      stone: 3
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    buildingTypes: {fileID: 11400000}
+    yieldResource: 0
+    amplifiedBuildingTypeName: 7
+    amplifyFactor: 0
+    amplifyFactorProximityBonus: 3
+  archeryRange:
+    name: 0
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 0
+      y: -1
+    - x: -1
+      y: -1
+    - x: -1
+      y: -2
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114161607090078389, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 8
+      disaster: 0
+    cost:
+      food: 0
+      wood: 3
+      stone: 3
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 60
+    fortification: 0
+    garrison: 1
+    pillageReward:
+      food: 0
+      wood: 4
+      stone: 4
+      gold: 6
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 2
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    soldierFamily: 2
+  fishingShip:
+    name: 21
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 0
+      y: 1
+    localPositionsInWater:
+    - x: 0
+      y: 0
+    - x: 0
+      y: 1
+    heightOverrides:
+    - position:
+        x: 0
+        y: 0
+      height: -1
+    - position:
+        x: 0
+        y: 1
+      height: -1
+    visualPrefab: {fileID: 114977153420339851, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 3
+      stone: 0
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 2
+    bulkSize: 1
+    health: 30
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 1
+      wood: 1
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    yieldResource: 0
+    natureTile: 5
+    tilesNeeded: 1
+  lighthouse:
+    name: 22
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 0
+      y: -1
+    - x: -1
+      y: -1
+    localPositionsInWater:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: 0
+      y: -1
+    - x: -1
+      y: -1
+    heightOverrides: []
+    visualPrefab: {fileID: 114336590748365959, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 4
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 3
+    bulkSize: 1
+    health: 50
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 3
+      stone: 3
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 1
+      value:
+        range: 15
+        period: 10
+        combatGridOffset:
+          x: 1
+          y: -1
+        visualHeight: 2.5
+    hasEffectDescription: 1
+    buildingTypes: {fileID: 11400000}
+    range: 20
+    modifier: 0
+    affectedBuildingType: 21
+  lumberCamp:
+    name: 12
+    localPositions:
+    - x: 0
+      y: 0
+    - x: -1
+      y: 0
+    - x: -1
+      y: 1
+    - x: -2
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114977153420339851, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 6
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 3
+    bulkSize: 1
+    health: 20
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 10
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 3
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    yieldResource: 1
+    natureTile: 0
+    tilesNeeded: 1
+  stoneQuarry:
+    name: 15
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 0
+      y: 1
+    - x: 1
+      y: 0
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114977153420339851, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 3
+      stone: 2
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 3
+    bulkSize: 1
+    health: 20
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 8
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 1
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 0
+    yieldResource: 2
+    natureTile: 1
+    tilesNeeded: 1
+  market:
+    name: 13
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 1
+      y: 0
+    - x: 1
+      y: 1
+    - x: 0
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114985305603660343, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 2
+      stone: 1
+      gold: 1
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 3
+    bulkSize: 1
+    health: 10
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 3
+      wood: 3
+      stone: 3
+      gold: 3
+      hammer: 3
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+  landCamp:
+    name: 23
+    localPositions:
+    - x: 0
+      y: 0
+    - x: 1
+      y: 1
+    - x: 0
+      y: 1
+    - x: -1
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114977153420339851, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 6
+      stone: 1
+      gold: 0
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 3
+    bulkSize: 1
+    health: 20
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 10
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 2
+      stone: 1
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+    range: 6
+    tilesPerTurn: 24
+  wonder:
+    name: 20
+    localPositions:
+    - x: 3
+      y: -1
+    - x: 3
+      y: 0
+    - x: 3
+      y: 1
+    - x: 2
+      y: -1
+    - x: 2
+      y: 0
+    - x: 2
+      y: 1
+    - x: 1
+      y: -1
+    - x: 1
+      y: 0
+    - x: 1
+      y: 1
+    - x: 0
+      y: -1
+    - x: 0
+      y: 0
+    - x: 0
+      y: 1
+    - x: -1
+      y: -1
+    - x: -1
+      y: 0
+    - x: -1
+      y: 1
+    localPositionsInWater: []
+    heightOverrides: []
+    visualPrefab: {fileID: 114313026266067498, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+    storageCapacity:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    cost:
+      food: 0
+      wood: 60
+      stone: 20
+      gold: 10
+      hammer: 1
+      culture: 0
+      military: 0
+      disaster: 0
+    tier: 3
+    bulkSize: 1
+    health: 150
+    fortification: 0
+    garrison: 0
+    pillageReward:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 10
+      hammer: 0
+      culture: 100
+      military: 0
+      disaster: 0
+    remainsReward:
+      food: 0
+      wood: 10
+      stone: 10
+      gold: 0
+      hammer: 0
+      culture: 0
+      military: 0
+      disaster: 0
+    tower:
+      hasValue: 0
+      value:
+        range: 0
+        period: 0
+        combatGridOffset:
+          x: 0
+          y: 0
+        visualHeight: 0
+    hasEffectDescription: 1
+  dicePrefabsFolder: Prefabs/Interface/Dice/Generated
+  baseDicePrefab: {fileID: 114703437598541787, guid: a26bc3385e8008d4b827d4bec4b3e31b, type: 2}
+  diceFaceYieldsPrefab: {fileID: 114618682377417806, guid: f32cc3f5328ea0e4280ce140210161cd, type: 2}

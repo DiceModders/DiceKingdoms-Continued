@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3c1e7d8be9c2ed0833154b9e243a5d8, type: 3}
+  m_Name: AIConfiguration
+  m_EditorClassIdentifier:
+  hammerToKeep: 5
+  shipPerBuilding: 2
+  sorcererTowerLimit: 2
+  turnCountLimit: 3
+  topBuildingCountToPlace: 6
+  attackScoreRandomness: 200
+  passive:
+    limitBuildingScore: 0.7
+    aggressiveness: 0.9
+    defensiveness: 1
+    harvestMultiplier:
+      food: 1.2
+      wood: 0.9
+      stone: 0.9
+      gold: 0.9
+      hammer: 0.9
+      culture: 0.7
+      military: 0.7
+      disaster: 1
+    maxLavaToClean: 2
+  peasant:
+    limitBuildingScore: 0.8
+    aggressiveness: 1.1
+    defensiveness: 0.8
+    harvestMultiplier:
+      food: 1.5
+      wood: 0.9
+      stone: 0.9
+      gold: 0.9
+      hammer: 0.9
+      culture: 0.7
+      military: 0.7
+      disaster: 1
+    maxLavaToClean: 2
+  bourgeois:
+    limitBuildingScore: 1.2
+    aggressiveness: 1.1
+    defensiveness: 1
+    harvestMultiplier:
+      food: 1.5
+      wood: 1.1
+      stone: 1.1
+      gold: 1
+      hammer: 1.1
+      culture: 1
+      military: 1
+      disaster: 1
+    maxLavaToClean: 2
+  general:
+    limitBuildingScore: 2
+    aggressiveness: 1
+    defensiveness: 1.1
+    harvestMultiplier:
+      food: 1.5
+      wood: 1.2
+      stone: 1.2
+      gold: 1
+      hammer: 1.2
+      culture: 1.1
+      military: 1.1
+      disaster: 1
+    maxLavaToClean: 2
+  king:
+    limitBuildingScore: 10
+    aggressiveness: 1.3
+    defensiveness: 1.2
+    harvestMultiplier:
+      food: 1.5
+      wood: 1.5
+      stone: 1.5
+      gold: 1.1
+      hammer: 1.5
+      culture: 1.2
+      military: 1.3
+      disaster: 1
+    maxLavaToClean: 50
+  sorcerer:
+    limitBuildingScore: 10
+    aggressiveness: 1.2
+    defensiveness: 1.4
+    harvestMultiplier:
+      food: 1.7
+      wood: 1.7
+      stone: 1.7
+      gold: 1.4
+      hammer: 1.7
+      culture: 1.4
+      military: 1.5
+      disaster: 1
+    maxLavaToClean: 50
+  turnCountBerserk: 11
+  soldierFactor: 4
+  archerFactor: 8
+  templarFactor: 9
+  sorcererFactor: 18
+  requireShipFactor: 0.3
+  guardTowerFactor: 32
+  towerUpgradeFactor: 72
+  wallFactor: 0.2
+  inhabitantFactor: 0.4
+  builtResourcesFactor: 2
+  storedResourcesFactor: 1.2
+  castleFactor: 10

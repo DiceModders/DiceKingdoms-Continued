@@ -1,0 +1,1683 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Strings_fr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 37fcc80dd3789f84eadfdaf584c2a5fa, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5458229354496
+    m_Localized: Entraînement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768918228992
+    m_Localized: "Recommandé\r\n<size=84%>pour les nouveaux joueurs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7744989061120
+    m_Localized: Règles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7924836622336
+    m_Localized: Match rapide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8011985870848
+    m_Localized: Mode solo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8129980030976
+    m_Localized: Partie personnalisée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289022636351488
+    m_Localized: Arrêter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289032954339328
+    m_Localized: joueurs dans la file d'attente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325145576235008
+    m_Localized: Partie personnalisée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325553514242048
+    m_Localized: Créer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325777842397184
+    m_Localized: Rejoindre un ami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326064464355328
+    m_Localized: Code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326263114981376
+    m_Localized: Insérez le Code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329651496050688
+    m_Localized: Dans le salon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329723608719360
+    m_Localized: En jeu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329779179053056
+    m_Localized: En ligne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330609462501376
+    m_Localized: Compléter avec des IA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331692926722048
+    m_Localized: Commencer quand même
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332494365941760
+    m_Localized: Recherche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332566663159808
+    m_Localized: Démarrage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356563685629952
+    m_Localized: IA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356586762690560
+    m_Localized: Menu principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357001298337792
+    m_Localized: Recherche d'un match
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357061566291968
+    m_Localized: Salon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357159163551744
+    m_Localized: Tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357334321881088
+    m_Localized: Solo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357663360835584
+    m_Localized: Entraînement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357692792266752
+    m_Localized: Match rapide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357730738135040
+    m_Localized: Partie personnalisée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359110504767488
+    m_Localized: Hors ligne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359175248044032
+    m_Localized: En ligne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359235021070336
+    m_Localized: Occupé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359253450842112
+    m_Localized: Absent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359303560192000
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359345964605440
+    m_Localized: Autre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672326601588736
+    m_Localized: Vidéo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672671385960448
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672754680643584
+    m_Localized: Entrée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672859206893568
+    m_Localized: Jeu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675019265064960
+    m_Localized: Qualité
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675080657092608
+    m_Localized: Qualité
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675138718842880
+    m_Localized: Écran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675223032741888
+    m_Localized: Mode Plein Écran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675315705888768
+    m_Localized: Résolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675484128165888
+    m_Localized: Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675578265124864
+    m_Localized: Principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675616924024832
+    m_Localized: Effets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675657608773632
+    m_Localized: Musique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675690383065088
+    m_Localized: Ambiance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675741725540352
+    m_Localized: Interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676177597612032
+    m_Localized: Caméra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676229221105664
+    m_Localized: Déplacer vers le haut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676262859423744
+    m_Localized: Aller à gauche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676292618010624
+    m_Localized: Aller en bas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676317192437760
+    m_Localized: Aller à droite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676382061543424
+    m_Localized: Prendre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676433479516160
+    m_Localized: Bâtiment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676468514537472
+    m_Localized: Tourner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676510998642688
+    m_Localized: Continuer à placer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676554946560000
+    m_Localized: Annuler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676590803664896
+    m_Localized: Interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676621430472704
+    m_Localized: Tableaux des scores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679645049700352
+    m_Localized: Élevé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680306936037376
+    m_Localized: Faible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680365551435776
+    m_Localized: Sans bordure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680530597298176
+    m_Localized: Fenêtré
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680575258247168
+    m_Localized: Exclusif
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071103476260864
+    m_Localized: "Récompense quotidienne\r\nDisponible"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5763471824306176
+    m_Localized: Dépensez {a.0} pour acheter {a.1}?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937029723832320
+    m_Localized: Salon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937146153517056
+    m_Localized: Chrono
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937186024570880
+    m_Localized: Conditions de victoire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937228449955840
+    m_Localized: Rejoindre par code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937292417286144
+    m_Localized: Vitesse du chrono
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937552040509440
+    m_Localized: Culture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937598706335744
+    m_Localized: Merveille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937769255124992
+    m_Localized: Rapide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937824313753600
+    m_Localized: Lent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937844387692544
+    m_Localized: Illimité
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7961007884517376
+    m_Localized: Collection de Civilisation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10877044590297088
+    m_Localized: Miroir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51019423330516992
+    m_Localized: Fermer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070410992828416
+    m_Localized: Inviter des amis <sprite name="population">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070905501270016
+    m_Localized: Ajouter une IA <sprite name="ai">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071101756948480
+    m_Localized: Commencer la partie <sprite name="military">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071408788389888
+    m_Localized: Commencer la partie <sprite name="military">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073035977015296
+    m_Localized: Passive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073372351807488
+    m_Localized: Paysan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073406019485696
+    m_Localized: Bourgeois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073449891905536
+    m_Localized: Général
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073522587582464
+    m_Localized: Roi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073526836412416
+    m_Localized: Sorcier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073913639321600
+    m_Localized: Orange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073960359673856
+    m_Localized: Bleu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073995818319872
+    m_Localized: Vert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074030022868992
+    m_Localized: Rouge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074064617488384
+    m_Localized: Violet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074093742735360
+    m_Localized: Jaune
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074118384271360
+    m_Localized: Rose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074141989814272
+    m_Localized: Cyan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074205546102784
+    m_Localized: Marron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074231953440768
+    m_Localized: Caraïbes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074269261774848
+    m_Localized: Gris
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074292393361408
+    m_Localized: Ivoire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51075674533969920
+    m_Localized: "<size=120%>Puissance d'attaque</size>\r\nValeur synthétique représentant la puissance d'attaque maximale disponible."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076035005038592
+    m_Localized: "<size=120%>Puissance Défensive</size>\r\nValeur synthétique qui représente la puissance de défense maximale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076613047238656
+    m_Localized: Tour {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51087953270849536
+    m_Localized: Bandits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088137321103360
+    m_Localized: Vole une {r.food}, {r.wood} ou {r.stone}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088447590547456
+    m_Localized: Affecte votre île.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088646325059584
+    m_Localized: Affecte {a.0} autres îles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088772049321984
+    m_Localized: Affecte toutes les autres îles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089746092539904
+    m_Localized: Maladie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089829185896448
+    m_Localized: 50 % des bâtiments en contact sont malades pendant un tour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089892486332416
+    m_Localized: Foudre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089943392600064
+    m_Localized: Brûle quelques tuiles libres.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089978285015040
+    m_Localized: Incendie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089989337006080
+    m_Localized: Brûle un bâtiment.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090088645541888
+    m_Localized: Orage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090134409592832
+    m_Localized: Brûle quelques tuiles libres.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090185898868736
+    m_Localized: Révolte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090231688085504
+    m_Localized: Perd 50% de {r.military}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090286406975488
+    m_Localized: Tornade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090336109477888
+    m_Localized: Détruit un bâtiment.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090382641086464
+    m_Localized: Peste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090418133286912
+    m_Localized: 50% des bâtiments sont malades pendant un tour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090454812475392
+    m_Localized: Satanisme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090513050386432
+    m_Localized: Transforme une maison en une tour de sorcier.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090535754153984
+    m_Localized: Pirates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090581736308736
+    m_Localized: Vole 50% {r.wood} {r.stone} et {r.gold}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090609599070208
+    m_Localized: Tsunami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090643338051584
+    m_Localized: Un tsunami ravage les cotes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090686891704320
+    m_Localized: Météorite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090724950818816
+    m_Localized: Ne faites pas ça chez vous.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51102295567548416
+    m_Localized: 'Coût : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103386812203008
+    m_Localized: 'Manquant : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103438557331456
+    m_Localized: Pas recherché
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103557994332160
+    m_Localized: Non disponible dans la version de démonstration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103663434940416
+    m_Localized: 'Capacité : + {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103828984119296
+    m_Localized: 'Fournit un dé {o.population}:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104031237652480
+    m_Localized: 'Produit : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104118189768704
+    m_Localized: Débloque la recherche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104178113789952
+    m_Localized: 'Santé: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106798983364608
+    m_Localized: Château
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106845020045312
+    m_Localized: Nécessaire pour gouverner le royaume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106877387489280
+    m_Localized: Maison du roi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106990805663744
+    m_Localized: Mur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107037895114752
+    m_Localized: Un mur pour vous protéger des envahisseurs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107104135757824
+    m_Localized: Ferme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107156153516032
+    m_Localized: Une source fiable de nourriture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107280724344832
+    m_Localized: Chaumière
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107318921871360
+    m_Localized: Maison d'un paysan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107364732059648
+    m_Localized: Église
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107421350969344
+    m_Localized: Maison de prêtre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107476640284672
+    m_Localized: Maison
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107512908431360
+    m_Localized: Maison de bourgeois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107567388246016
+    m_Localized: Casernes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107626234331136
+    m_Localized: Maison du général
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107712137871360
+    m_Localized: Port
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107750721273856
+    m_Localized: Fournit un {o.ship} avec {r.military}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107778680504320
+    m_Localized: Le seul moyen de sortir de l'île
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107827779026944
+    m_Localized: Université
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107882791518208
+    m_Localized: Rechercher {o.research} avec {r.culture}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108024449941504
+    m_Localized: Un lieu de connaissance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108073410052096
+    m_Localized: Stockage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108118779838464
+    m_Localized: Supporte une population plus importante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108171254775808
+    m_Localized: Tour de Guet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108286736547840
+    m_Localized: Tire des flèches sur les envahisseurs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108345330974720
+    m_Localized: Fonctionne bien à l'intérieur des murs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108389358583808
+    m_Localized: Tour de Guet Améliorée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108537530761216
+    m_Localized: Tire des flèches sur les envahisseurs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108566668591104
+    m_Localized: Fonctionne bien à l'intérieur des murs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108622532526080
+    m_Localized: Tour de Sorcier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108724961624064
+    m_Localized: Maison d'un sorcier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108755034783744
+    m_Localized: Hôpital
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108827109703680
+    m_Localized: Protège les voisins et leurs voisins de {d.disease} et {d.plague}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108880163454976
+    m_Localized: Maintient la population en bonne santé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108929970814976
+    m_Localized: Cathédrale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108969128837120
+    m_Localized: Yields {r.culture}{r.culture} par {b.church} fonctionnelle et {r.culture} par {b.church} adjacente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109017426247680
+    m_Localized: Un lieu où les prêtres coordonnent leur travail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109087626313728
+    m_Localized: Moulin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109141833498624
+    m_Localized: Récolte {r.food}{r.food}{r.food} par {b.farm} adjacente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109170379931648
+    m_Localized: Une source de nourriture efficace avec les fermes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109215208652800
+    m_Localized: Archerie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109290722902016
+    m_Localized: Débloque les archers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109311560204288
+    m_Localized: Les archers s'entrainent ici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109367965204480
+    m_Localized: Bateau de pêche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109462936829952
+    m_Localized: Pèche {r.food} pour chaque poisson adjacent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109490724093952
+    m_Localized: Nourriture des mers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109546701275136
+    m_Localized: Phare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109617685676032
+    m_Localized: Double la {r.food} produit par les navires de pêche à portée (ne se cumule pas)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109661482598400
+    m_Localized: Une balise de lumière
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109705069805568
+    m_Localized: Camps de bûcherons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109778218467328
+    m_Localized: Récolte {r.wood} pour chaque arbre adjacent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109808325181440
+    m_Localized: Exploite durablement les forêts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109846363324416
+    m_Localized: Carrière de pierre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109906887131136
+    m_Localized: Récolte {r.stone} pour chaque pierre adjacente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109925358845952
+    m_Localized: Exploite durablement les pierres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109993667280896
+    m_Localized: Marché
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110035580960768
+    m_Localized: Permet d'acheter {r.food} {r.wood} {r.stone} {r.military} {r.hammer} avec {r.gold}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110108687679488
+    m_Localized: Un endroit où les objets de valeur sont échangés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110154229432320
+    m_Localized: Atelier d'expansion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110198403842048
+    m_Localized: Augmente l'espace de construction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110239730319360
+    m_Localized: Une solution désespérée contre les tsunamis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110308550459392
+    m_Localized: Merveille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110341932924928
+    m_Localized: Donne la victoire après un tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110373570560000
+    m_Localized: Beauté architecturale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51111853291651072
+    m_Localized: 'Gain de l''attaquant quand détruit : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112871731576832
+    m_Localized: Fonctionnel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112931055812608
+    m_Localized: 'Désactivé :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727722908663808
+    m_Localized: 'Récompense de Pillage : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727976836022272
+    m_Localized: 'Range : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51728065331642368
+    m_Localized: 'Vitesse d''attaque : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735221569241088
+    m_Localized: Double récolte de case
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735348220444672
+    m_Localized: Le nettoyage des tuiles produit deux fois plus de ressources.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735397335744512
+    m_Localized: Améliorer la Tour de Guet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735480747868160
+    m_Localized: "Portée de la tour : +50%\r\nVitesse d'attaque de la tour : +50%"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735537182228480
+    m_Localized: Templiers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735583596396544
+    m_Localized: Remplace les soldats par des templiers.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735785342418944
+    m_Localized: Démonistes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735823065989120
+    m_Localized: Remplace les archers par des démonistes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735851776000000
+    m_Localized: Débloque le stockage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735903810535424
+    m_Localized: Débloque le bâtiment de stockage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736012002607104
+    m_Localized: Débloque la Carrière de pierre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736084572454912
+    m_Localized: Débloque le bâtiment carrière de pierres.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736116767932416
+    m_Localized: Débloque la Tour de Guet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736173319733248
+    m_Localized: Permet la construction de Tours de Guets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736219620655104
+    m_Localized: Débloque la Tour des Sorciers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736287878758400
+    m_Localized: Permet la construction de Tours de Sorcier.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736325287755776
+    m_Localized: Débloque l'Hôpital
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736429008699392
+    m_Localized: Permet la construction d'hôpitaux.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736467172671488
+    m_Localized: Débloque le Marché
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736507148582912
+    m_Localized: Permet la construction de Marchés.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736543337037824
+    m_Localized: Débloque la Cathédrale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736596709556224
+    m_Localized: Permet la construction de Cathédrales.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736651399086080
+    m_Localized: Débloque le Moulin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736713869049856
+    m_Localized: Permet la construction de Moulins.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736769389051904
+    m_Localized: Débloque l'Archerie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736807351697408
+    m_Localized: Permet la construction d'Archeries.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736854285959168
+    m_Localized: Débloque la Merveille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736884908572672
+    m_Localized: Permet la construction de Merveilles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736912154771456
+    m_Localized: Débloque le Bateau de Pêche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736953368002560
+    m_Localized: Permet la construction de Bateau de Pêche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736978907119616
+    m_Localized: Débloque le Phare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737059903324160
+    m_Localized: Permet la construction de Phares.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737087359238144
+    m_Localized: Débloque l'Atelier d'Expansion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737129570713600
+    m_Localized: Permet la construction d'Atelier d'Expansion.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737872692330496
+    m_Localized: Débloque le Camp de Bucheron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737934755446784
+    m_Localized: Permet la construction de Camp de Bucheron.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737954443509760
+    m_Localized: Lancé supplémentaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51738080717225984
+    m_Localized: Donne un jet de dé supplémentaire pendant la phase de récolte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759585492647936
+    m_Localized: Europe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759624608727040
+    m_Localized: Moyen-Orient
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759666996363264
+    m_Localized: Viking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759691889557504
+    m_Localized: Romain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760811894554624
+    m_Localized: 'Récompense quand tué :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760973626916864
+    m_Localized: 'Récompense quand tué : 2 aléatoires'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761353911877632
+    m_Localized: ou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761731625730048
+    m_Localized: 'Chance de parer : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761899641159680
+    m_Localized: 'Flèches bloquées : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761987352444928
+    m_Localized: 'Vitesse d''attaque : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762004037386240
+    m_Localized: 'Portée : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762036299972608
+    m_Localized: 'Dégâts aux bâtiments : {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762934816358400
+    m_Localized: Tireurs d'élite talentueux dotés d'une précision mortelle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762988989988864
+    m_Localized: Membres riches et influents de la société
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763034246529024
+    m_Localized: Maître stratège et leader inspirant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763121794236416
+    m_Localized: Souverain du royaume, protecteur des ennemis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763145567551488
+    m_Localized: Un pilier de l'industrie agricole, une loyauté sans faille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763188672413696
+    m_Localized: Chef spirituel capable de convertir les ennemis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763235711533056
+    m_Localized: Combattants entraînés, fidèles à leur patrie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763265776304128
+    m_Localized: Jouer avec le feu, pour le meilleur ou pour le pire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763305609609216
+    m_Localized: Guerriers Sacrés avec armure lourde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763347330351104
+    m_Localized: Maîtres de la magie noire, craint par beaucoup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763966493507584
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763999204884480
+    m_Localized: Bourgeois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764031891095552
+    m_Localized: Général
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764059888074752
+    m_Localized: Roi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764085326528512
+    m_Localized: Paysan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764113864572928
+    m_Localized: Prêtre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764140141887488
+    m_Localized: Soldat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764168889647104
+    m_Localized: Sorcier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764202121117696
+    m_Localized: Templiers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764232227831808
+    m_Localized: Démoniste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765930451189760
+    m_Localized: Prêt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767420230221824
+    m_Localized: Tier 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767625855975424
+    m_Localized: Tier 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767730965233664
+    m_Localized: Tier 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51815944963670016
+    m_Localized: Comment jouer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816121564839936
+    m_Localized: Phases de jeu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816288594608128
+    m_Localized: Bâtiments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816412423045120
+    m_Localized: Désastres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816620229836800
+    m_Localized: Unités
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816746247700480
+    m_Localized: Technologies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817039823814656
+    m_Localized: "<size=200%>Introduction</size>\r\nVous commencez avec un roi et 3 paysans. Ils vivent respectivement dans le château et dans 3 chaumières.\r\nÀ chaque tour, vous lancez un dé par villageois : cela vous rapporte des ressources.\r\nUtilisez les ressources pour construire plus de maisons et augmenter votre population (et donc le nombre de dés). \r\nEffectuez des raids ou défendez-vous contre les autres joueurs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817564984229888
+    m_Localized: "<size=200%>Comment gagner</size>\r\nIl y a 2 façons de gagner :\r\n<size=130%>• Merveille</size>\r\nConstruire et défendre une merveille.\r\n<size=130%>• Militaire</size>\r\nDétruire le château de tous les autres joueurs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817666658353152
+    m_Localized: "<size=200%>Phases du jeu</size>\r\nChaque tour se compose de quatre phases :\r\n- Récolte : Collecte des ressources, avec des dés et des bâtiments.\r\n- Catastrophes : Infliger ou recevoir des catastrophes en fonction des faces des dés avec des crânes.\r\n- Construire : Construisez de nouveaux bâtiments pour augmenter la production et débloquer de nouvelles technologies.\r\n- Combat : Déployez des armées pour attaquer les autres joueurs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817928735244288
+    m_Localized: "<size=200%>Récolte</size>\r\nLes bâtiments d'habitation avec des villageois fournissent des dés de ressources et nécessitent de la nourriture. \r\nVous recevez des ressources en fonction des dés de vos villageois et de certains bâtiments. \r\nVous disposez de deux relances, où vous pouvez relancer tout ou une partie de vos dés. \r\nSi vous obtenez une tête de mort, vous ne pouvez plus relancer ce dé."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818160340516864
+    m_Localized: "<size=200%>Désastres</size>\r\nSelon le nombre de crânes que vous possédez, vous infligerez ou recevrez des Désastres.\r\n\r\nLes Désastres vous permettent d'attaquer les autres indirectement, mais peuvent se retourner contre vous si vous jouez trop avec la chance.\r\nÀ gauche, vous trouverez les catastrophes qui vous affectent, et à droite, celles qui affectent les autres joueurs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818408643313664
+    m_Localized: "<size=200%>Construction</size>\r\nConstruire de nouveaux bâtiments et des maisons de villageois pour améliorer\r\nvotre île et votre production.\r\nCertains bâtiments en débloquent d’autres, ainsi que de nouvelles technologies.\r\nLa Merveille vous permet de gagner directement la partie si vous parvenez à la défendre.\r\nChaque bâtiment a un coût de construction.\r\nCela nécessite des ressources et un marteau."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818612763312128
+    m_Localized: "<size=200%>Combat</size>\r\nAvec votre armée, vous pouvez attaquer d'autres îles et vous défendre contre les attaques.\r\nVous pouvez choisir le bâtiment que vous souhaitez attaquer, le nombre d'attaquants, puis la côte où débarquera votre armée. (Il est possible d'attaquer plusieurs îles à la fois.)\r\nLes unités de votre armée restante vous permet de vous défendre contre les attaques.\r\nLors d'une attaque, l'armée votre armée non envoyé en attaque sort du château et de la caserne (De manière égale)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818862785773568
+    m_Localized: "<size=200%>Maisons des villageois (ressources de dés)</size>\r\nLes bâtiments destinés aux villageois sont appelés « Maisons ». Chaque maison est associée à un certain villageois qui a besoin d'être nourri pendant la phase de récolte et de rester en bonne santé. Les maisons fournissent des dés de ressources, qui sont lancés à chaque tour. Les joueurs peuvent construire de nouvelles maisons pour augmenter leur production de ressources. Les maisons sont essentielles pour développer la production de ressources et débloquer de nouveaux bâtiments et technologies."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819012119773184
+    m_Localized: "<size=200%>Défense de Bâtiments</size>\r\nTour de Guet et Murs, fournissent une bonne protection contre les attaques. Les Tours de Guets peuvent être améliorées pour augmenter leurs capacités défensives. Ces bâtiments sont essentiels pour protéger votre royaume des attaques ennemies et doivent être stratégiquement placés pour maximiser leur efficacité."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819141736349696
+    m_Localized: "<size=200%>Effet de proximité des bâtiments</size> \r\nCertains bâtiments ont un effet de proximité, comme l'hôpital qui accorde l'immunité aux maladies des bâtiments adjacents, la cathédrale qui fournit de la culture à chaque église adjacente, et le moulin à vent qui ajoute de la nourriture à chaque ferme adjacente. Ces bâtiments doivent être placés stratégiquement pour maximiser leur effet sur votre royaume."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819328030556160
+    m_Localized: "<size=200%>Autres bâtiments</size> \r\nEnfin, il y a plusieurs bâtiments spéciaux qui servent des objectifs différents. Le bâtiment de stockage permet le stockage des ressources, tandis que le marché permet le trading des ressources. Le quai facilite l'attaque des autres îles en envoyant des navires. L'université déverrouille l'accès aux technologies, et la la construction de la Merveille assure la victoire si elle est défendue avec succès."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819674735919104
+    m_Localized: "<size=200%>Le Thermomètre</size>\r\nLe thermomètre se remplit de chaque crâne collecté depuis les dernières catastrophes.\r\nSelon le nombre de crânes que vous possédez, vous infligerez ou recevrez des désastres.\r\n\r\nLes catastrophes vous permettent d'attaquer les autres indirectement, mais peuvent se retourner contre vous si vous jouez trop avec de la chance.\r\nÀ gauche se trouvent les catastrophes qui vous affectent et à droite, les catastrophes qui affectent les autres joueurs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820586296590336
+    m_Localized: "<size=200%>Villageois</size>\r\nIls vous fournissent des dés en fonction de leur maison. \r\nPendant les combats, les villageois agissent comme des défenseurs. Cependant, ils doivent être nourris à chaque tour pour rester efficaces dans la défense du village et pour que leurs dés restent actifs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820723769098240
+    m_Localized: "Les Soldats <size=200%></size>\r\nLes soldats peuvent être envoyés sur d'autres îles pour attaquer d'autres joueurs. Ils peuvent également rester chez soi pour se défendre contre les envahisseurs potentiels."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820983119691776
+    m_Localized: "<size=200%>Université</size>\r\nVous pouvez accéder à des améliorations par l'intermédiaire de votre université. Les améliorations offrent des avantages permanents à votre civilisation, tels qu'une meilleure défense, une production de ressources plus efficace et d'autres avantages.\r\nL'université consomme vos points de culture pour débloquer les améliorations."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51821168294019072
+    m_Localized: Règles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829225455534080
+    m_Localized: Récolte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829588904558592
+    m_Localized: Relancer {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831098203881472
+    m_Localized: GARDÉ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831181280460800
+    m_Localized: RELANCÉ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831805166403584
+    m_Localized: Composition du Navire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51832211254722560
+    m_Localized: Disponible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833423781871616
+    m_Localized: Aucun navire disponible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833565754867712
+    m_Localized: Aucune unité disponible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833602719268864
+    m_Localized: Cibler un bâtiment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833632859537408
+    m_Localized: Le bâtiment ciblé se trouve sur une l'île alliée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833682838863872
+    m_Localized: Sélectionnez une côte pour débarquer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833736836333568
+    m_Localized: Le bâtiment ciblé se trouve sur une autre île
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833824467927040
+    m_Localized: Impossible de débarquer de ce point
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833881900531712
+    m_Localized: Cliquez pour attaquer le bâtiment sélectionné depuis cette côte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835034822426624
+    m_Localized: Récolte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835085669974016
+    m_Localized: Désastres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835139650666496
+    m_Localized: Construction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835245678477312
+    m_Localized: Combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193591157342208
+    m_Localized: Rotation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193645427441664
+    m_Localized: Miroir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193671801225216
+    m_Localized: Annuler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193704256749568
+    m_Localized: Continuer à placer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197239681728512
+    m_Localized: "La nourriture {r.food} est nécessaire pour nourrir la population {o.population}.\r\nChaque habitant a besoin d'une unité de nourriture par tour pour que ses dés soient actifs et produire des ressources."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197547208097792
+    m_Localized: Le bois {r.wood} est un matériau de construction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197602660990976
+    m_Localized: La pierre {r.stone} est un matériau de construction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197684940652544
+    m_Localized: "Les Soldats {r.military} peuvent être envoyés {o.ship} pour attaquer les autres îles\r\n(pour piller les bâtiments ou même raser le château).\r\nIls peuvent aussi rester et défendre leur île."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197786849656832
+    m_Localized: "La population {o.population} est le nombre total d'habitations\r\n({b.castle} + {b.cottage} + {b.house} + {b.church} + {b.barracks} + {b.sorcerer-tower}).\r\nIl est égal au nombre de {r.food} consommés à chaque tour.\r\nChaque habitation fournit un dé."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197897361178624
+    m_Localized: "Les outils {r.hammer} sont nécessaires pour effectuer des actions durant la phase de construction\r\n(construction {b.cottage}, nettoyage {o.clean-tile}, réparation {r.hammer}, brûlage {d.fire})."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197958400884736
+    m_Localized: L'or {r.gold} est un matériau de construction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53198048263847936
+    m_Localized: La culture {r.culture} peut être utilisée pour la recherche {o.research} dans l'université {b.university}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65930869457731584
+    m_Localized: Collection de Civilisation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66337008699752448
+    m_Localized: Limite d'images par seconde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66345867388567552
+    m_Localized: V-Sync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66349979656175616
+    m_Localized: Interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350276856168448
+    m_Localized: Langues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350376420556800
+    m_Localized: Steam par défaut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350472537227264
+    m_Localized: Anglais
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350560374341632
+    m_Localized: Français
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350601541435392
+    m_Localized: Chinois simplifié
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350683309391872
+    m_Localized: Russe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66352774669058048
+    m_Localized: Recherche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73178715974189056
+    m_Localized: Aucune université disponible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85875426132647936
+    m_Localized: Disponible au tour suivant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96799069489512448
+    m_Localized: Ukrainien
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86995992847736832
+    m_Localized: Équipe {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94155913670320128
+    m_Localized: Équipes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101746089597779968
+    m_Localized: Rejoindre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071534330265600
+    m_Localized: Rituels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071598696054784
+    m_Localized: Envoie {r.disaster} par {b.sorcerer-tower} à chaque tour et à chaque adversaire.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073206595076096
+    m_Localized: Efficacité du commerce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073263964766208
+    m_Localized: Recevez +100% de ressources en achetant dans le {b.market}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073927046479872
+    m_Localized: Optimisation de la cale du bateau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073990602768384
+    m_Localized: Les navires transportent +100% de {r.military} supplémentaires.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089013806972928
+    m_Localized: gagne dans {a.0} tours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089237451456512
+    m_Localized: gagne à la fin du tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105091288151539712
+    m_Localized: Pas assez de stockage {b.storage} pour stocker la nourriture {r.food} pour tout le monde {o.population}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105092465287151616
+    m_Localized: "Construire ici propagera la maladie {d.disease} lors de la catastrophe de la maladie {r.disaster}.\r\nPensez également à placer un hôpital {b.hospital}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105093734936526848
+    m_Localized: Après avoir nettoyé cette case, vous pourriez avoir tellement de {r.disaster} qu'une {d.meteorite} est garanti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094557330489344
+    m_Localized: Être le dernier survivant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094655099715584
+    m_Localized: '{a.0}/{a.1} adversaires vaincus'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095402012983296
+    m_Localized: Besoin {a.0} pour construire une merveille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095460527718400
+    m_Localized: Gagne à la fin du tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095535177940992
+    m_Localized: Manque {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095585786413056
+    m_Localized: Prêt à être construit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095600445505536
+    m_Localized: Désactivé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095822970109952
+    m_Localized: Gagne dans {a.0} tours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106022309478400
+    m_Localized: Victoire Militaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106344033566720
+    m_Localized: Victoire par la Merveille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105114592946077696
+    m_Localized: Gagnez pour obtenir {a.0}{r.gold}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115030613311488
+    m_Localized: Êtes-vous sûr de vouloir quitter le jeu ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115440061267968
+    m_Localized: Construire {r.hammer} {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115551344541696
+    m_Localized: Appuyez sur {a.0} ou cliquez sur {o.scoreboard}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115607351083008
+    m_Localized: Éliminer {r.military} {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115714838511616
+    m_Localized: Attaquer le bâtiment {r.military}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115802944061440
+    m_Localized: Rechercher {r.culture} {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115880391884800
+    m_Localized: Obtenir {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116030321475584
+    m_Localized: Étape terminée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116408307957760
+    m_Localized: "Bienvenue dans l'entraînement !\r\nVoir en bas à droite pour les objectifs.\r\nUtilisez également le bouton {o.question-mark} en haut à droite pour les règles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116550171901952
+    m_Localized: "Il manque {a.0}{r.food} pour nourrir {a.1}{o.population}.\r\nPar conséquent, les maisons {a.2} et leurs dés seront indisponibles pendant un tour."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121856096485376
+    m_Localized: Bâtiments initiaux
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121936056696832
+    m_Localized: Obtenir plus de dés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122001429118976
+    m_Localized: Approvisionnement en nourriture Stables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122065522278400
+    m_Localized: Culture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122181125685248
+    m_Localized: Voir la progression des adversaires
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122256413442048
+    m_Localized: Militaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122317776109568
+    m_Localized: Attaquer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122364379021312
+    m_Localized: Recherche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122389528068096
+    m_Localized: Gagner en éliminant les autres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122912339673088
+    m_Localized: Ne plus afficher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123237024940032
+    m_Localized: Annuler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123368889663488
+    m_Localized: Faire quand même
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123469108363264
+    m_Localized: Compris
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105426943910002688
+    m_Localized: Vous venez de construire une {b.university}. À partir du prochain tour, vous pourrez l'utiliser pour rechercher {o.research} des technologies.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105427746108391424
+    m_Localized: Pour attaquer {r.military}, sélectionnez un bâtiment à cibler sur une autre île et placez vos navires {o.ship} sur une côte pour débarquer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105428978327797760
+    m_Localized: "Les maisons {b.cottage} accueillent des habitants {o.population} qui fournissent chacun un dé.\r\nLes dés rapportent des ressources.\r\nPour relancer les dés, cliquez sur les dés pour les placer dans la zone de relance et cliquez sur \"Relancer\"."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105429026256109568
+    m_Localized: Certaines faces de dé produisent un crâne {r.disaster} qui s'accumule dans le thermomètre des catastrophes, entraînant des événements négatifs qui vous affectent ou affectent d'autres personnes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105742422541254656
+    m_Localized: Appuyez sur Prêt pour entrer en phase de combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757495238246400
+    m_Localized: Multi Meteor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757564721086464
+    m_Localized: Désastres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107589199078801408
+    m_Localized: Lorsque vous attaquez d'autres îles, chaque villageois tué et chaque bâtiment détruit vous rapporte des ressources. Ouvrez le tableau des scores {o.scoreboard} pour voir les résumés des combats.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111603698924437504
+    m_Localized: Maya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114144976513974272
+    m_Localized: "<size=130%>Récolte de case<size=100%>\r\nCoût : {a.0}\r\nEnlève les roches, les arbres, la terre brûlée, la lave ou les ruines de bâtiments."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145126527451136
+    m_Localized: "<size=130%>Recherche<size=100%>\r\nL'université peut être utilisée pour rechercher des technologies."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145262179631104
+    m_Localized: "<size=130%>Réparez le bâtiment<size=100%>\r\nCoût : {a.0}\r\nRépare {a.1} de vie d'un bâtiment endommagé."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145402869170176
+    m_Localized: "<size=130%>Brûle le bâtiment<size=100%>\r\nCoût : {a.0}\r\nBrûle un bâtiment, laissant des ruines."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122137639070646272
+    m_Localized: Allemand
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

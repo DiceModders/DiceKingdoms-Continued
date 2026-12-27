@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Sword Wood
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: a2f60592304ecc948a00a0235b52a4cf, type: 3}
+  - {fileID: 8300000, guid: 328eeadefe5bd014c8e44bd075bc8607, type: 3}
+  - {fileID: 8300000, guid: b831819bff10afb49a409febad502a73, type: 3}
+  - {fileID: 8300000, guid: 5fb6f8b88c274144ba6a58907761200e, type: 3}
+  - {fileID: 8300000, guid: 1d474f54744368340897ad8144bae71e, type: 3}
+  - {fileID: 8300000, guid: 491a580d2db1608479b7793b5b59a10b, type: 3}
+  - {fileID: 8300000, guid: 5c2a3d32384aca649a480e25571fde9d, type: 3}
+  - {fileID: 8300000, guid: c7affab8fbf968f4db76f5f62b6c0d15, type: 3}
+  - {fileID: 8300000, guid: 863549094347f864486b609b01e281ec, type: 3}
+  - {fileID: 8300000, guid: 96ab54d47b1e6654e972e158fac18096, type: 3}
+  mixerGroup: {fileID: 24300000, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 0.01
+  maxVolume: 0.1
+  minPitch: 0.9
+  maxPitch: 1.1
+  loop: 0

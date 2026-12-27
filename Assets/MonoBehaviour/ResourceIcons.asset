@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80e6025fd9a5f7e6833e553a32caefb3, type: 3}
+  m_Name: ResourceIcons
+  m_EditorClassIdentifier:
+  icons:
+  - {fileID: 21300000, guid: c4a61e5acc6ca5749927a2e96f0b9d68, type: 2}
+  - {fileID: 21300000, guid: 4b9ff00815c3f534db4dd088b9875112, type: 2}
+  - {fileID: 21300000, guid: a0f47ec143485ff488a0e4680d52b889, type: 2}
+  - {fileID: 21300000, guid: 7b051b6842a7b964392f938816c1849c, type: 2}
+  - {fileID: 21300000, guid: a302549e8cf8d584984ffff5020c5575, type: 2}
+  - {fileID: 21300000, guid: d3c2d37ebc6a7874995c987588a44c85, type: 2}
+  - {fileID: 21300000, guid: ccb4ad9ff3e396449ab6008a6d53b943, type: 2}
+  - {fileID: 21300000, guid: 19ecbe059fdf9994190714a03871b226, type: 2}

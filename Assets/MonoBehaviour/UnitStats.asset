@@ -1,0 +1,214 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 614e7182d9862e1399bcccdd401ffcc7, type: 3}
+  m_Name: UnitStats
+  m_EditorClassIdentifier:
+  archer:
+    attackPeriod: 9
+    attackDelay: 7
+    agroDistance: 6
+    parryChance:
+      numerator: 1
+      denominator: 2
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 1
+      value:
+        range: 6
+        projectile: 1
+        missChance:
+          numerator: 1
+          denominator: 5
+    killRewardPool:
+    lore: Skilled marksmen with deadly accuracy
+  bourgeois:
+    attackPeriod: 8
+    attackDelay: 4
+    agroDistance: 256
+    parryChance:
+      numerator: 1
+      denominator: 5
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 0
+        missChance:
+          numerator: 0
+          denominator: 0
+    killRewardPool: 0400000002000000
+    lore: Wealthy and influential members of society
+  general:
+    attackPeriod: 6
+    attackDelay: 3
+    agroDistance: 256
+    parryChance:
+      numerator: 4
+      denominator: 5
+    blockArrowChance:
+      numerator: 4
+      denominator: 5
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 1
+        missChance:
+          numerator: 3
+          denominator: 4
+    killRewardPool: 0300000006000000
+    lore: Master strategist and inspiring leader
+  king:
+    attackPeriod: 4
+    attackDelay: 2
+    agroDistance: 256
+    parryChance:
+      numerator: 4
+      denominator: 5
+    blockArrowChance:
+      numerator: 4
+      denominator: 5
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 1
+        missChance:
+          numerator: 1
+          denominator: 2
+    killRewardPool: 0300000004000000
+    lore: Ruler of the kingdom, protector from enemies
+  peasant:
+    attackPeriod: 12
+    attackDelay: 6
+    agroDistance: 256
+    parryChance:
+      numerator: 1
+      denominator: 6
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 0
+        missChance:
+          numerator: 0
+          denominator: 0
+    killRewardPool: 0000000001000000
+    lore: Backbone of the agricultural industry, fiercely loyal
+  priest:
+    attackPeriod: 15
+    attackDelay: 6
+    agroDistance: 256
+    parryChance:
+      numerator: 1
+      denominator: 5
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 0
+        missChance:
+          numerator: 0
+          denominator: 0
+    killRewardPool: 05000000
+    lore: Spiritual leader with ability to convert enemies
+  soldier:
+    attackPeriod: 6
+    attackDelay: 3
+    agroDistance: 6
+    parryChance:
+      numerator: 2
+      denominator: 3
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 0
+        missChance:
+          numerator: 0
+          denominator: 0
+    killRewardPool:
+    lore: Trained fighters, loyal to their homeland
+  sorcerer:
+    attackPeriod: 10
+    attackDelay: 4
+    agroDistance: 184
+    parryChance:
+      numerator: 1
+      denominator: 3
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 1
+      value:
+        range: 6
+        projectile: 2
+        missChance:
+          numerator: 1
+          denominator: 2
+    killRewardPool: 07000000
+    lore: Playing with fire, for better or worse
+  templar:
+    attackPeriod: 6
+    attackDelay: 3
+    agroDistance: 6
+    parryChance:
+      numerator: 3
+      denominator: 4
+    blockArrowChance:
+      numerator: 2
+      denominator: 3
+    rangedOpt:
+      hasValue: 0
+      value:
+        range: 0
+        projectile: 0
+        missChance:
+          numerator: 3
+          denominator: 4
+    killRewardPool:
+    lore: Holy warriors with heavy armor
+  warlock:
+    attackPeriod: 9
+    attackDelay: 3
+    agroDistance: 6
+    parryChance:
+      numerator: 1
+      denominator: 2
+    blockArrowChance:
+      numerator: 0
+      denominator: 0
+    rangedOpt:
+      hasValue: 1
+      value:
+        range: 6
+        projectile: 2
+        missChance:
+          numerator: 1
+          denominator: 5
+    killRewardPool:
+    lore: Masters of dark magic, feared by many

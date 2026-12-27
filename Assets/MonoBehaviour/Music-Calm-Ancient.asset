@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Music-Calm-Ancient
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: d2c26168b21657a438cd5ca55de744fa, type: 3}
+  - {fileID: 8300000, guid: 4dc4f54f029ac6b499795fc7789a0551, type: 3}
+  - {fileID: 8300000, guid: 646f1b339c8b4a0429b3011dd7a3ddc7, type: 3}
+  - {fileID: 8300000, guid: 9424884df1b408448b920dd8de2770e6, type: 3}
+  - {fileID: 8300000, guid: 2f15f2d37c9194d41a08b0629239f8e2, type: 3}
+  - {fileID: 8300000, guid: da049b8afd634e94fb89aadf60837138, type: 3}
+  - {fileID: 8300000, guid: eed98779bdcbdfe4197970ec317cc57e, type: 3}
+  - {fileID: 8300000, guid: 842fe766c4720aa4ba1c3f7ffa63a1c1, type: 3}
+  - {fileID: 8300000, guid: 2ab5bd0f8faf1a945a31885c8da71493, type: 3}
+  mixerGroup: {fileID: 24300012, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 1
+  maxVolume: 1
+  minPitch: 1
+  maxPitch: 1
+  loop: 0

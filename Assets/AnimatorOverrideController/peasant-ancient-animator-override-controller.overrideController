@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: peasant-ancient-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 80283966b24248e418876df4f4d0b045, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c0c8fcc38f871984d91b56423b545d5e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3c61689687398f947889f8730dcc3ffa, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4d4aff3090c909347a9d05d2245eb360, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e3886189e95840045a4c37fc28b39ca6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 028ebc67e4efff44c9ca9148f3cdb4a5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8159afb79e906574a86f6b0b71561560, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf24256f80f67ec4e94a778a3da0c3bc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9a0a587fc50aea348bd6851825971419, type: 2}

@@ -1,0 +1,17 @@
+<!--
+  What the code stripper must keep although nothing calls it directly: network calls ([ServerRPC] / [ClientRPC] methods and NetworkedVar
+  fields are found by name), console commands ([RegisterCommand]), the settings (read field by field, saved as JSON), the Steam
+  callback structures and the text formatters, which are listed by name in the localization settings.
+-->
+<linker>
+  <assembly fullname="DiceKingdoms" preserve="all"/>
+  <assembly fullname="MLAPI.Runtime" preserve="all"/>
+  <assembly fullname="CommandTerminal" preserve="all"/>
+  <assembly fullname="Utility" preserve="all"/>
+  <assembly fullname="Utility.SoftFloat" preserve="all"/>
+  <assembly fullname="Fivemid.FiveSteam" preserve="all"/>
+  <assembly fullname="Fivemid.FiveTime" preserve="all"/>
+  <assembly fullname="Tayx.Graphy" preserve="all"/>
+  <assembly fullname="DKRebuild.Rendering" preserve="all"/>
+  <assembly fullname="Unity.Localization" preserve="all"/>
+</linker>

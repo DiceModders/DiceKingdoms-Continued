@@ -1,0 +1,308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7cb6218b1d1590acd66c0fcf21575d6, type: 3}
+  m_Name: Technologies
+  m_EditorClassIdentifier:
+  additionalRoll:
+    name: 0
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 8
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: fec72fc6cfd60294f9dfa5292f8d4662, type: 2}
+    addedRolls: 1
+  doubleCleanTile:
+    name: 1
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 12
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: 757c335b7241d4c4c9ee4f6a43c6a94e, type: 2}
+  upgradeGuardTower:
+    name: 2
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 40
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    baseBuildingType: 8
+    upgradedBuildingType: 9
+  templars:
+    name: 3
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 35
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: 462e84828b4165d4e800dabb085c31b6, type: 2}
+    unitFamily: 1
+    unitType: 8
+  warlocks:
+    name: 4
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 180
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: b40a86fa4c04fe54ea95092906b0dbb0, type: 2}
+    unitFamily: 2
+    unitType: 9
+  unlockStorage:
+    name: 5
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 5
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 16
+  unlockLumberCamp:
+    name: 6
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 8
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 12
+  unlockStoneQuarry:
+    name: 7
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 8
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 15
+  unlockGuardTower:
+    name: 8
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 5
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 8
+  unlockSorcererTower:
+    name: 9
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 3
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 14
+  unlockHospital:
+    name: 10
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 3
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 10
+  unlockMarket:
+    name: 11
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 5
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 13
+  unlockCathedral:
+    name: 12
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 10
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 3
+  unlockWindmill:
+    name: 13
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 5
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 19
+  unlockArcheryRange:
+    name: 14
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 5
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 0
+  unlockWonder:
+    name: 15
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 30
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 20
+  unlockFishingShip:
+    name: 16
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 3
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 21
+  unlockLighthouse:
+    name: 17
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 8
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 22
+  unlockLandCamp:
+    name: 18
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 10
+      military: 0
+      disaster: 0
+    buildingTypes: {fileID: 11400000, guid: 9641a0c9492fb3142a7838ddaefefbbd, type: 2}
+    buildingTypeName: 23
+  rituals:
+    name: 19
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 150
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: 96d41e3e0c903fd42b079be602c56d4d, type: 2}
+    skullPerSorcererTower: 1
+  shipHoldOptimization:
+    name: 20
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 80
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: 4fd181bfbe7de904999015c696150bee, type: 2}
+    addedFactor: 1
+  tradeEfficiency:
+    name: 21
+    cost:
+      food: 0
+      wood: 0
+      stone: 0
+      gold: 0
+      hammer: 0
+      culture: 50
+      military: 0
+      disaster: 0
+    icon: {fileID: 21300000, guid: 363ad10a3d05c9d4eb66b9de8f3daa0d, type: 2}
+    addedFactor: 1
+  techTrees:
+  - {fileID: 11400000, guid: 848b08e114342074aba20f3efdbd7596, type: 2}
+  - {fileID: 11400000, guid: 2d10cee1b9059bf4bba1c1664992f61d, type: 2}
+  - {fileID: 11400000, guid: d2aca6dce1b4e6a4da9fdd0af23dbebb, type: 2}
+  - {fileID: 11400000, guid: b5a584ab21483f445a565949c8e03f24, type: 2}
+  - {fileID: 11400000, guid: 4f04fa8d69aae7145be21d0a89e91a3c, type: 2}

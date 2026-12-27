@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Die
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 7f8e86ccaefcc2445b58dae57d6affbf, type: 3}
+  - {fileID: 8300000, guid: a78564980fb5603459b7efa9a51c8a28, type: 3}
+  - {fileID: 8300000, guid: 95da8251f73d46040a5f033de5b1a04b, type: 3}
+  - {fileID: 8300000, guid: 5e15c91af7acb2e4185d821a4dff7943, type: 3}
+  - {fileID: 8300000, guid: b5c2085b47193f1418e3924441f371e8, type: 3}
+  - {fileID: 8300000, guid: 4c6b623a20b91014fb52afdf26c27277, type: 3}
+  - {fileID: 8300000, guid: 5dcb982fd53b43a4e8e41e8ddac6234f, type: 3}
+  - {fileID: 8300000, guid: 0e74415af9f77bc479f785ae1a84c2c7, type: 3}
+  - {fileID: 8300000, guid: 45898d98e687b0746bfb67c973d7ee9c, type: 3}
+  mixerGroup: {fileID: 24300000, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 0.8
+  maxVolume: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  loop: 0

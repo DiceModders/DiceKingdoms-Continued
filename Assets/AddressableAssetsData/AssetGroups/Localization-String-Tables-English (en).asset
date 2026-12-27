@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-English (en)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-English (en)
+  m_GUID: a4debff87d0581848a919f0b5ca96dc0
+  m_SerializeEntries:
+  - m_GUID: 5e8ff92094656b74390b954da58f876f
+    m_Address: Strings_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: cf7b463b878a3c646ae23552e4b2df93, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 0d5cce2c88771bf43a74d756c645e10c, type: 2}
+    - {fileID: 11400000, guid: 0f6155c927083c24298cfa937a627d21, type: 2}
+    - {fileID: 11400000, guid: 9e51cb49637b2ec4e877b64c96e45562, type: 2}
+    m_SchemaDisplayOrder:
+    - Localization-String-Tables-English (en)_BundledAssetGroupSchema
+    - Localization-String-Tables-English (en)_ContentUpdateGroupSchema
+    - Localization-String-Tables-English (en)_LocalizationGroupSchema
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

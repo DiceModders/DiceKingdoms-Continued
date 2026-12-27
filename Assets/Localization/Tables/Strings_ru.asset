@@ -1,0 +1,1683 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Strings_ru
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru
+  m_SharedData: {fileID: 11400000, guid: 37fcc80dd3789f84eadfdaf584c2a5fa, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5458229354496
+    m_Localized: Тренировка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768918228992
+    m_Localized: "Рекомендуем\r\n<size=84%>Для новых игроков"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7744989061120
+    m_Localized: Книга правил
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7924836622336
+    m_Localized: Быстрый матч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8011985870848
+    m_Localized: Одиночная игра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8129980030976
+    m_Localized: Кастомная игра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289022636351488
+    m_Localized: Остановить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289032954339328
+    m_Localized: игроков в очереди
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325145576235008
+    m_Localized: "Кастомная\r\nИгра"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325553514242048
+    m_Localized: Создать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325777842397184
+    m_Localized: Пригласить друга
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326064464355328
+    m_Localized: Код
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326263114981376
+    m_Localized: Присоединиться по коду
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329651496050688
+    m_Localized: В лобби
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329723608719360
+    m_Localized: В игре
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329779179053056
+    m_Localized: В сети
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330609462501376
+    m_Localized: Заполнить ботами
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331692926722048
+    m_Localized: Все равно начать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332494365941760
+    m_Localized: Поиск
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332566663159808
+    m_Localized: Запуск
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356563685629952
+    m_Localized: ИИ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356586762690560
+    m_Localized: Главное меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357001298337792
+    m_Localized: Поиск матча
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357061566291968
+    m_Localized: Лобби
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357159163551744
+    m_Localized: Ход
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357334321881088
+    m_Localized: Соло
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357663360835584
+    m_Localized: Тренировка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357692792266752
+    m_Localized: Быстрый матч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357730738135040
+    m_Localized: Кастомная игра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359110504767488
+    m_Localized: Не в сети
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359175248044032
+    m_Localized: В сети
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359235021070336
+    m_Localized: Занят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359253450842112
+    m_Localized: Отсутствует
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359303560192000
+    m_Localized: Отложить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359345964605440
+    m_Localized: Другое
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672326601588736
+    m_Localized: Видео
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672671385960448
+    m_Localized: Аудио
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672754680643584
+    m_Localized: Ввод
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672859206893568
+    m_Localized: Игра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675019265064960
+    m_Localized: Качество
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675080657092608
+    m_Localized: Качество
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675138718842880
+    m_Localized: Экран
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675223032741888
+    m_Localized: Полноэкранный режим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675315705888768
+    m_Localized: Разрешение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675484128165888
+    m_Localized: Громкость
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675578265124864
+    m_Localized: Главное
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675616924024832
+    m_Localized: Эффекты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675657608773632
+    m_Localized: Музыка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675690383065088
+    m_Localized: Эмбиент
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675741725540352
+    m_Localized: Интерфейс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676177597612032
+    m_Localized: Камера
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676229221105664
+    m_Localized: Вверх
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676262859423744
+    m_Localized: Влево
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676292618010624
+    m_Localized: Вниз
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676317192437760
+    m_Localized: Вправо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676382061543424
+    m_Localized: Схватить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676433479516160
+    m_Localized: Здание
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676468514537472
+    m_Localized: Вращать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676510998642688
+    m_Localized: Продолжить размещение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676554946560000
+    m_Localized: Отменить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676590803664896
+    m_Localized: Интерфейс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676621430472704
+    m_Localized: Табло
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679645049700352
+    m_Localized: Высокое
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680306936037376
+    m_Localized: Низкое
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680365551435776
+    m_Localized: Окно без рамки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680530597298176
+    m_Localized: Оконный режим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680575258247168
+    m_Localized: Эксклюзивный
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071103476260864
+    m_Localized: Доступна ежедневная награда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5763471824306176
+    m_Localized: Потратить {a.0} для покупки {a.1}?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937029723832320
+    m_Localized: Лобби
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937146153517056
+    m_Localized: Таймер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937186024570880
+    m_Localized: Условия для победы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937228449955840
+    m_Localized: Войти по коду
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937292417286144
+    m_Localized: Скорость таймера
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937552040509440
+    m_Localized: Культура
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937598706335744
+    m_Localized: Чудо света
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937769255124992
+    m_Localized: Быстро
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937824313753600
+    m_Localized: Медленно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937844387692544
+    m_Localized: Неограниченно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7961007884517376
+    m_Localized: Магазин цивилизации
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10877044590297088
+    m_Localized: Зеркально
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51019423330516992
+    m_Localized: Закрыть
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070410992828416
+    m_Localized: Пригласить друзей <sprite name="population">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070905501270016
+    m_Localized: Добавить ИИ <sprite name="ai">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071101756948480
+    m_Localized: Начать игру <sprite name="military">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071408788389888
+    m_Localized: Начать игру <sprite name="military">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073035977015296
+    m_Localized: Пассивный
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073372351807488
+    m_Localized: Крестьянин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073406019485696
+    m_Localized: Буржуй
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073449891905536
+    m_Localized: Генерал
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073522587582464
+    m_Localized: Король
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073526836412416
+    m_Localized: Колдун
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073913639321600
+    m_Localized: Оранжевый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073960359673856
+    m_Localized: Синий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073995818319872
+    m_Localized: Зеленый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074030022868992
+    m_Localized: Красный
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074064617488384
+    m_Localized: Фиолетовый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074093742735360
+    m_Localized: Желтый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074118384271360
+    m_Localized: Розовый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074141989814272
+    m_Localized: Бирюзовый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074205546102784
+    m_Localized: Коричневый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074231953440768
+    m_Localized: Зелёный
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074269261774848
+    m_Localized: Серый
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074292393361408
+    m_Localized: Слоновая кость
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51075674533969920
+    m_Localized: "<size=120%>Сила атаки</size>\r\nВеличина, представляющая собой максимальную силу атаки."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076035005038592
+    m_Localized: "<size=120%>Сила защиты</size>\r\nВеличина, представляющая максимальную силу защиты."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076613047238656
+    m_Localized: Ход {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51087953270849536
+    m_Localized: Грабитель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088137321103360
+    m_Localized: Украсть {r.food} {r.wood} или {r.stone}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088447590547456
+    m_Localized: Влияет на ваш остров.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088646325059584
+    m_Localized: Влияет на {a.0} других островов.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088772049321984
+    m_Localized: Влияет на все другие острова.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089746092539904
+    m_Localized: Болезнь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089829185896448
+    m_Localized: 50% соприкасающихся зданий заболевают на один ход.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089892486332416
+    m_Localized: Молния
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089943392600064
+    m_Localized: Сжигает несколько квадратов травы.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089978285015040
+    m_Localized: Огонь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089989337006080
+    m_Localized: Сжигает здание.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090088645541888
+    m_Localized: Гроза
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090134409592832
+    m_Localized: Сжигает несколько плиток травы.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090185898868736
+    m_Localized: Восстание
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090231688085504
+    m_Localized: Сбегает 50% {r.military}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090286406975488
+    m_Localized: Торнадо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090336109477888
+    m_Localized: Уничтожает здания.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090382641086464
+    m_Localized: Чума
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090418133286912
+    m_Localized: 50% зданий заболевают на один ход.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090454812475392
+    m_Localized: Сатанизм
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090513050386432
+    m_Localized: Превращает один дом в колдовскую башню.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090535754153984
+    m_Localized: Пираты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090581736308736
+    m_Localized: Украсть 50% {r.wood} {r.stone} и {r.gold}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090609599070208
+    m_Localized: Цунами
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090643338051584
+    m_Localized: Волна огромных размеров, уничтожающая квадраты и здания на своем пути.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090686891704320
+    m_Localized: Метеорит
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090724950818816
+    m_Localized: Не повторяйте это в домашних условиях.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51102295567548416
+    m_Localized: 'Цена: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103386812203008
+    m_Localized: 'Отсутствует: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103438557331456
+    m_Localized: Не исследовано
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103557994332160
+    m_Localized: Недоступно в пробной версии
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103663434940416
+    m_Localized: 'Магазины: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103828984119296
+    m_Localized: 'Предоставляет кубики {o.population}:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104031237652480
+    m_Localized: 'Урожайность: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104118189768704
+    m_Localized: Открывает исследование
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104178113789952
+    m_Localized: 'Здоровье: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106798983364608
+    m_Localized: Замок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106845020045312
+    m_Localized: Требуется для управления королевством
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106877387489280
+    m_Localized: Дом короля
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106990805663744
+    m_Localized: Стена
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107037895114752
+    m_Localized: Стена для защиты от вражеских воинов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107104135757824
+    m_Localized: Ферма
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107156153516032
+    m_Localized: Надежный источник питания
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107280724344832
+    m_Localized: Коттедж
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107318921871360
+    m_Localized: Дом крестьянина
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107364732059648
+    m_Localized: Церковь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107421350969344
+    m_Localized: Дом священника
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107476640284672
+    m_Localized: Дом
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107512908431360
+    m_Localized: Дом буржуя
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107567388246016
+    m_Localized: Казармы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107626234331136
+    m_Localized: Дом генерала
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107712137871360
+    m_Localized: Порт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107750721273856
+    m_Localized: Вмещает 8 {r.military} в себе {o.ship}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107778680504320
+    m_Localized: Единственный выход с острова
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107827779026944
+    m_Localized: Университет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107882791518208
+    m_Localized: Исследовать {o.research} с помощью {r.culture}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108024449941504
+    m_Localized: Место знаний
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108073410052096
+    m_Localized: Склад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108118779838464
+    m_Localized: Поддержка большего населения
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108171254775808
+    m_Localized: Сторожевая башня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108286736547840
+    m_Localized: Расстреливает вражеских воинов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108345330974720
+    m_Localized: Хорошо работает внутри стен
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108389358583808
+    m_Localized: Улучшенная Сторожевая башня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108537530761216
+    m_Localized: Расстреливает вражеских воинов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108566668591104
+    m_Localized: Хорошо работает внутри стен
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108622532526080
+    m_Localized: Колдовская башня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108724961624064
+    m_Localized: Дом колдуна
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108755034783744
+    m_Localized: Больница
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108827109703680
+    m_Localized: Защищает соседние здания и их соседей от {d.disease} и {d.plague}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108880163454976
+    m_Localized: Сохранение здоровья населения
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108929970814976
+    m_Localized: Собор
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108969128837120
+    m_Localized: Урожайность {r.culture}{r.culture} на функциональную {b.church} плюс {r.culture} на соседнюю {b.church}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109017426247680
+    m_Localized: Место, где священники координируют свою работу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109087626313728
+    m_Localized: Ветряная мельница
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109141833498624
+    m_Localized: Урожайность плюс  {r.food}{r.food}{r.food} на соседней {b.farm}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109170379931648
+    m_Localized: Эффективный источник питания
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109215208652800
+    m_Localized: Казарма лучников
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109290722902016
+    m_Localized: Открывает лучников
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109311560204288
+    m_Localized: Здесь тренируются лучники
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109367965204480
+    m_Localized: Рыбацкое судно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109462936829952
+    m_Localized: Приносит {r.food} за каждую соседнюю клетку с рыбой
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109490724093952
+    m_Localized: Продукты питания с моря
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109546701275136
+    m_Localized: Маяк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109617685676032
+    m_Localized: Удваивает {r.food}, производимое рыболовными судами в радиусе действия (не складывается)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109661482598400
+    m_Localized: Маяк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109705069805568
+    m_Localized: Лесопилка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109778218467328
+    m_Localized: Дает {r.wood} за каждое соседнее дерево
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109808325181440
+    m_Localized: Стабильная добыча дерева
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109846363324416
+    m_Localized: Карьер для добычи камня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109906887131136
+    m_Localized: Дает {r.stone} за каждый соседний камень
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109925358845952
+    m_Localized: Стабильная добыча камня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109993667280896
+    m_Localized: Рынок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110035580960768
+    m_Localized: "Позволяет покупать {r.food} {r.wood} {r.stone} {r.military} {r.hammer} за {r.gold}\r\nТакже позволяет отправлять ресурсы другим игрокам"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110108687679488
+    m_Localized: Место, где происходит обмен ценностями
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110154229432320
+    m_Localized: Земельный лагерь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110198403842048
+    m_Localized: Расширяет пространство для строительства
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110239730319360
+    m_Localized: Отчаянное решение против цунами
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110308550459392
+    m_Localized: Чудо света
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110341932924928
+    m_Localized: Обеспечивает победу после одного хода
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110373570560000
+    m_Localized: Архитектурная красота
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51111853291651072
+    m_Localized: 'Прирост атакующего при сжигании: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112871731576832
+    m_Localized: Функциональное
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112931055812608
+    m_Localized: 'Отключено:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727722908663808
+    m_Localized: 'Награда за грабеж: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727976836022272
+    m_Localized: 'Дистанция: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51728065331642368
+    m_Localized: 'Скорость атаки: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735221569241088
+    m_Localized: Двойная очистка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735348220444672
+    m_Localized: Очистка плиток даёт вдвое больше ресурсов.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735397335744512
+    m_Localized: Улучшить Сторожевую Башню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735480747868160
+    m_Localized: "Дальность башни: +50%\r\nСкорость атаки башни: +50%"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735537182228480
+    m_Localized: Тамплиеры
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735583596396544
+    m_Localized: Заменяет солдат на тамплиеров.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735785342418944
+    m_Localized: Чернокнижники
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735823065989120
+    m_Localized: Заменяет лучников на чернокнижников.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735851776000000
+    m_Localized: Открытие Склада
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735903810535424
+    m_Localized: Открывает складское здание.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736012002607104
+    m_Localized: Открытие Каменного карьера
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736084572454912
+    m_Localized: Открывает Каменный карьер.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736116767932416
+    m_Localized: Открытие Сторожевой башни
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736173319733248
+    m_Localized: Открывает Сторожевую башню.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736219620655104
+    m_Localized: Открытие Колдовской башни
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736287878758400
+    m_Localized: Открывает Колдовскую башню.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736325287755776
+    m_Localized: Открытие Больницы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736429008699392
+    m_Localized: Открывает здание больница.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736467172671488
+    m_Localized: Открытие Рынка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736507148582912
+    m_Localized: Открывает здание рынок.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736543337037824
+    m_Localized: Открытие Собора
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736596709556224
+    m_Localized: Открывает здание собор.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736651399086080
+    m_Localized: Открыть Ветряную мельницу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736713869049856
+    m_Localized: Открывает Ветряную мельницу.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736769389051904
+    m_Localized: Открыть Стрельбище лучников
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736807351697408
+    m_Localized: Открывает Стрельбище лучников.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736854285959168
+    m_Localized: Открытие Чуда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736884908572672
+    m_Localized: Открывает Чудо.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736912154771456
+    m_Localized: Открытие Рыболовного корабля
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736953368002560
+    m_Localized: Открывает Рыболовный корабль.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736978907119616
+    m_Localized: Открыть Маяк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737059903324160
+    m_Localized: Открывает Маяк.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737087359238144
+    m_Localized: Открыть Земельный лагерь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737129570713600
+    m_Localized: Открывает Земельный лагерь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737872692330496
+    m_Localized: Открыть Лесопильню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737934755446784
+    m_Localized: Открывает Лесопильню.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737954443509760
+    m_Localized: Дополнительный бросок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51738080717225984
+    m_Localized: Предоставляет дополнительный бросок во время фазы сбора урожая.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759585492647936
+    m_Localized: Европа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759624608727040
+    m_Localized: Ближний Восток
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759666996363264
+    m_Localized: Викинг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759691889557504
+    m_Localized: Римлянин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760811894554624
+    m_Localized: 'Награда за убийство:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760973626916864
+    m_Localized: 'Награда за убийство: 2 случайных'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761353911877632
+    m_Localized: или
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761731625730048
+    m_Localized: 'Шанс парирования: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761899641159680
+    m_Localized: 'Блок стрел: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761987352444928
+    m_Localized: 'Скорость атаки: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762004037386240
+    m_Localized: 'Дальность: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762036299972608
+    m_Localized: 'Урон по зданиям: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762934816358400
+    m_Localized: Опытные стрелки с лучшей точностью
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762988989988864
+    m_Localized: Богатые и влиятельные члены общества
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763034246529024
+    m_Localized: Мастер-стратег и вдохновляющий лидер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763121794236416
+    m_Localized: Правитель королевства, защитник от врагов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763145567551488
+    m_Localized: Опора агропромышленного комплекса, яростная преданность
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763188672413696
+    m_Localized: Духовный лидер, способный обращать врагов в свою веру
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763235711533056
+    m_Localized: Обученные бойцы, преданные своей родине
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763265776304128
+    m_Localized: Игра с огнем, к лучшему или худшему
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763305609609216
+    m_Localized: Святые воины в тяжелых доспехах
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763347330351104
+    m_Localized: Тёмные маги, которых многие боятся
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763966493507584
+    m_Localized: Лучник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763999204884480
+    m_Localized: Буржуй
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764031891095552
+    m_Localized: Генерал
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764059888074752
+    m_Localized: Король
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764085326528512
+    m_Localized: Крестьянин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764113864572928
+    m_Localized: Священник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764140141887488
+    m_Localized: Солдат
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764168889647104
+    m_Localized: Колдун
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764202121117696
+    m_Localized: Тамплиер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764232227831808
+    m_Localized: Чернокнижник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765930451189760
+    m_Localized: Готов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767420230221824
+    m_Localized: УР. I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767625855975424
+    m_Localized: УР. II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767730965233664
+    m_Localized: УР. III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51815944963670016
+    m_Localized: Как играть
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816121564839936
+    m_Localized: Фазы игры
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816288594608128
+    m_Localized: Здания
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816412423045120
+    m_Localized: Катастрофы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816620229836800
+    m_Localized: Существа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816746247700480
+    m_Localized: Технологии
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817039823814656
+    m_Localized: "<size=200%>Введение</size>\r\nВ начале игры у вас есть король и 3 крестьянина. Они живут соответственно в замке и 3 коттеджах.\r\nКаждый ход вы будете бросать по одной кости на каждого крестьянина: это дает вам ресурсы.\r\nИспользуйте ресурсы для строительства новых домов и увеличения численности населения (а значит, и количества кубиков). \r\nСовершайте набеги или защищайтесь от других игроков."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817564984229888
+    m_Localized: "<size=200%>Как победить</size>\r\nСуществует 2 способа достижения победы:\r\n<size=130%>• Чудо</size>\r\nПостроить и защитить чудо.\r\n<size=130%>• Военный</size>\r\nСожгите замки всех других игроков."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817666658353152
+    m_Localized: "<size=200%>Фазы игры</size>\r\nКаждый раунд состоит из четырех фаз:\r\n• Сбор урожая: Собирайте ресурсы, используя кубики и здания.\r\n• Катастрофы: Наносите или получайте катастрофы, основываясь на гранях кубиков с черепами.\r\n• Строительство: Стройте новые здания, чтобы увеличить производство и открыть новые технологии.\r\n• Бой: Разворачивайте армии для нападения и защиты от других игроков."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817928735244288
+    m_Localized: "<size=200%>Урожай</size>\r\nЗдания, в которых живут жители деревень, дают кубики и требуют пищи. \r\nВы получаете ресурсы на основе кубиков ваших жителей и некоторых зданий. \r\nУ вас есть два переброса, с помощью которых вы можете перебросить все или часть своих кубиков. \r\nЕсли вам выпал череп, вы больше не можете перебросить этот кубик."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818160340516864
+    m_Localized: "<size=200%>Катастрофы</size>\r\nВ зависимости от количества имеющихся у Вас черепов, Вы будете наносить или получать катастрофы.\r\n\r\nКатастрофы позволяют косвенно атаковать других, но могут привести к обратному результату, если вы слишком сильно играете на удачу.\r\nСлева расположены катастрофы, которые влияют на Вас, а справа - катастрофы, которые влияют на других игроков."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818408643313664
+    m_Localized: "<size=200%>Строительство</size>\r\nCтройте новые здания и дома для жителей, чтобы улучшить \r\nсвой остров и производство. \r\nНекоторые здания открывают другие, а также новые технологии.\r\nЧудо позволяет одержать победу, если вы сможете его защитить.\r\nКаждое здание имеет стоимость строительства. \r\nДля этого требуются ресурсы и один молоток."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818612763312128
+    m_Localized: "<size=200%>Бой</size>\r\nС помощью своей армии вы можете атаковать другие острова и защищаться от нападений. \r\nВы можете выбрать здание, которое хотите атаковать, количество атакующих, а затем побережье, где высадится ваша армия. (Можно атаковать несколько островов одновременно). \r\nОставшаяся армия позволяет защищаться от нападения. \r\nВо время атаки армия защиты выходит из замка и казарм (поровну из каждой)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818862785773568
+    m_Localized: "<size=200%>Дома жителей (ресурсы: кубики)</size>\r\nЗдания для сельских жителей называются \"домами\". Каждый дом связан с определенным жителем, которого необходимо кормить в фазе сбора урожая и поддерживать его здоровье. Дома предоставляют кубики, которые бросаются каждый ход. Игроки могут строить новые дома, чтобы увеличить производство ресурсов. Дома необходимы для развития производства ресурсов и открытия новых зданий и технологий."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819012119773184
+    m_Localized: "<size=200%>Оборонительные здания</size>\r\nСторожевая башня и стены обеспечивают надежную защиту от нападений. Сторожевые башни можно улучшить, чтобы повысить их обороноспособность. Эти здания играют важнейшую роль в защите королевства от вражеских атак и должны быть стратегически правильно расположены, чтобы максимально повысить их эффективность."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819141736349696
+    m_Localized: "<size=200%>Здания с эффектом близости</size> \r\nНекоторые здания обладают эффектом воздействия на ближние постройки , например больница которая дает иммунитет к болезням у соседних зданий, а так же собор который повышает  культуру у каждой соседней церкви и ветряная мельница которая обеспечивает продовольствием каждую соседнюю ферму. Эти здания должны быть расположены стратегически верно для того чтобы максимально увеличить их влияние на ваше королевство."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819328030556160
+    m_Localized: "<size=200%>Другие здания</size>\r\nНаконец, есть несколько специальных зданий, которые служат для различных целей. Здание склада позволяет накапливать ресурсы, а рынок - торговать ими. Док позволяет атаковать другие острова, отправляя туда корабли. Университет открывает второй уровень технологий, а чудо здание обеспечивает мгновенную победу при успешной обороне."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819674735919104
+    m_Localized: "<size=200%>Термометр</size>\r\nТермометр заполняется с каждым черепом, собранным с момента последнего бедствия.\r\nВ зависимости от количества черепов вы будете наносить или получать бедствия.\r\n\r\nКатастрофы позволяют косвенно атаковать других, но могут привести к обратному результату, если вы будете слишком сильно играть на удачу.\r\nСлева расположены катастрофы, которые влияют на Вас, а справа - катастрофы, которые влияют на других игроков."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820586296590336
+    m_Localized: "<size=200%>Жители</size>\r\nОни предоставляют вам кубики в зависимости от своего дома. \r\nВо время боя жители выступают в роли защитников. Однако для того, чтобы они могли эффективно защищать деревню и чтобы их кубики оставались активными, их необходимо кормить каждый ход."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820723769098240
+    m_Localized: "<size=200%>Солдаты</size>\r\nСолдаты могут быть отправлены на другие острова для нападения на других игроков. Они также могут оставаться дома для защиты от возможных захватчиков."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820983119691776
+    m_Localized: "<size=200%>Университет</size>\r\nЧерез университет можно получить доступ к улучшениям. Модернизации дают постоянную выгоду вашей цивилизации, например, улучшают оборону, повышают эффективность производства ресурсов и дают другие преимущества.\r\nУниверситет расходует очки культуры, чтобы разблокировать улучшения."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51821168294019072
+    m_Localized: Правила
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829225455534080
+    m_Localized: Урожайность
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829588904558592
+    m_Localized: 'Осталось бросков: {a.0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831098203881472
+    m_Localized: ОСТАВИТЬ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831181280460800
+    m_Localized: КРУТИТЬ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831805166403584
+    m_Localized: Состав корабля
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51832211254722560
+    m_Localized: Доступно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833423781871616
+    m_Localized: Нет доступного корабля
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833565754867712
+    m_Localized: "Нет доступных войск\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833602719268864
+    m_Localized: Выберите цель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833632859537408
+    m_Localized: Выбранное здание находится на дружественном острове
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833682838863872
+    m_Localized: Выберите клетку для высадки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833736836333568
+    m_Localized: Выбранное здание находится на другом острове
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833824467927040
+    m_Localized: Не удается высадиться с этой клетки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833881900531712
+    m_Localized: Нажмите, чтобы атаковать выбранное здание с этой клетки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835034822426624
+    m_Localized: Сбор урожая
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835085669974016
+    m_Localized: Катастрофы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835139650666496
+    m_Localized: Стройка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835245678477312
+    m_Localized: Сражение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193591157342208
+    m_Localized: Вращать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193645427441664
+    m_Localized: Отразить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193671801225216
+    m_Localized: Отменить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193704256749568
+    m_Localized: Продолжить размещение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197239681728512
+    m_Localized: "Для пропитания населения {o.population} требуется пища {r.food}.\r\nКаждому жителю требуется одна еда за ход, чтобы его кубики были активны\r\nи производили ресурсы."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197547208097792
+    m_Localized: Древесина {r.wood} - строительный материал.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197602660990976
+    m_Localized: Камень {r.stone} - строительный материал.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197684940652544
+    m_Localized: "Солдаты {r.military} могут быть отправлены {o.ship} для нападения на другие острова\r\n(грабить здания или даже разрушать замок).\r\nОни также могут оставаться и защищать свой остров."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197786849656832
+    m_Localized: "Население {o.population} - это общее количество жилых помещений\r\n({b.castle} + {b.cottage} + {b.house} + {b.church} + {b.barracks} + {b.sorcerer-tower}).\r\nОно равно количеству {r.food}, потребляемому каждый ход.\r\nКаждое жилище дает кубик."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197897361178624
+    m_Localized: "Инструменты {r.hammer} необходимы для выполнения действий на этапе строительства\r\n(строительство {b.cottage}, уборка {o.clean-tile}, ремонт {r.hammer}, сжигание {d.fire})."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197958400884736
+    m_Localized: Золото {r.gold} - строительный материал.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53198048263847936
+    m_Localized: Культура {r.culture} может быть использована для проведения исследований {o.research} в университете {b.university}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65930869457731584
+    m_Localized: Коллекция цивилизаций
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66337008699752448
+    m_Localized: Предел частоты кадров
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66345867388567552
+    m_Localized: Верт. синхронизация
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66349979656175616
+    m_Localized: Интерфейс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350276856168448
+    m_Localized: Язык
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350376420556800
+    m_Localized: Такой же как и в Steam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350472537227264
+    m_Localized: Английский
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350560374341632
+    m_Localized: Французский
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350601541435392
+    m_Localized: Упрощенный Китайский
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350683309391872
+    m_Localized: Русский
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66352774669058048
+    m_Localized: Исследования
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73178715974189056
+    m_Localized: Нет доступного университета
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85875426132647936
+    m_Localized: Доступный следующий ход
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96799069489512448
+    m_Localized: Украинский
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86995992847736832
+    m_Localized: Команда {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94155913670320128
+    m_Localized: Команды
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101746089597779968
+    m_Localized: Присоединиться
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071534330265600
+    m_Localized: Ритуалы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071598696054784
+    m_Localized: Каждый ход отправляет {r.disaster} за {b.sorcerer-tower} каждый ход каждому противнику.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073206595076096
+    m_Localized: Эффективность торговли
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073263964766208
+    m_Localized: Получите +100% ресурсов при покупке в {b.market}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073927046479872
+    m_Localized: Оптимизация корабельных трюмов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073990602768384
+    m_Localized: Корабли перевозят на +100% больше {r.military}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089013806972928
+    m_Localized: побеждает за {a.0} ходов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089237451456512
+    m_Localized: побеждает в конце хода
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105091288151539712
+    m_Localized: Недостаточно складов {b.storage} для хранения еды {r.food} для всех {o.population}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105092465287151616
+    m_Localized: "Здание здесь будет распространять болезни {d.disease} при получении болезни-катастрофы {r.disaster}.\r\nТакже рассмотрите возможность размещения больницы {b.hospital}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105093734936526848
+    m_Localized: После очистки этой плитки у вас может быть столько {r.disaster}, что {d.meteorite} гарантирован.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094557330489344
+    m_Localized: Остаться последним выжившим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094655099715584
+    m_Localized: '{a.0}/{a.1} противников побеждено'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095402012983296
+    m_Localized: Нужно построить {a.0} чудо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095460527718400
+    m_Localized: Победа в конце хода
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095535177940992
+    m_Localized: Отсутствует {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095585786413056
+    m_Localized: Готово к строительству
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095600445505536
+    m_Localized: Отключено
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095822970109952
+    m_Localized: Победа за {a.0} ходов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106022309478400
+    m_Localized: Военная победа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106344033566720
+    m_Localized: Победа чудом
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105114592946077696
+    m_Localized: Победите, чтобы получить {a.0}{r.gold}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115030613311488
+    m_Localized: Желаете выйти из этой игры?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115440061267968
+    m_Localized: Построить {r.hammer} {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115551344541696
+    m_Localized: Нажмите {a.0} или щелкните {o.scoreboard}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115607351083008
+    m_Localized: Ликвидировать {r.military} {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115714838511616
+    m_Localized: Напасть на {r.military} здание
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115802944061440
+    m_Localized: Исследования {r.culture} {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115880391884800
+    m_Localized: Получите {a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116030321475584
+    m_Localized: Шаг выполнен
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116408307957760
+    m_Localized: "Добро пожаловать в обучение!\r\nПошаговые шаги смотрите справа внизу.\r\nТакже используйте кнопку {o.question-mark} в правом верхнем углу, чтобы узнать правила."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116550171901952
+    m_Localized: "Недостаточно {a.0}{r.food} чтобы прокормить {a.1}{o.population}.\r\nПоэтому {a.2} домов и их кубики будут недоступны в течение одного хода."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121856096485376
+    m_Localized: Первоначальные здания
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121936056696832
+    m_Localized: Получить больше кубиков
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122001429118976
+    m_Localized: Стабильное обеспечение едой
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122065522278400
+    m_Localized: Культура
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122181125685248
+    m_Localized: Наблюдать за прогрессом противников
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122256413442048
+    m_Localized: Военные
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122317776109568
+    m_Localized: Атака
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122364379021312
+    m_Localized: Исследования
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122389528068096
+    m_Localized: Победите, уничтожая других
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122912339673088
+    m_Localized: Не показывать снова
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123237024940032
+    m_Localized: Отмена
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123368889663488
+    m_Localized: Все равно делать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123469108363264
+    m_Localized: Понятно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105426943910002688
+    m_Localized: Вы построили {b.university}. Начиная со следующего хода, вы сможете использовать его для исследования {o.research} технологий.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105427746108391424
+    m_Localized: Для атаки {r.military} выберите здание на другом острове и поставьте корабли {o.ship} на берег для высадки.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105428978327797760
+    m_Localized: "В домах {b.cottage} живут жители {o.population}, каждый из которых дает кубик.\r\nКубики приносят ресурсы.\r\nЧтобы перебросить кубики, нажмите на них, чтобы поместить их в область переброса, и нажмите «Перебросить»."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105429026256109568
+    m_Localized: Некоторые грани кубика дают череп {r.disaster}, который накапливается в термометре бедствий, приводя к негативным событиям, влияющим на вас или окружающих.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105742422541254656
+    m_Localized: Нажмите «Готов», чтобы перейти в боевую фазу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757495238246400
+    m_Localized: Мультиметеоры
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757564721086464
+    m_Localized: Бедствия
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107589199078801408
+    m_Localized: При нападении на другие острова за каждого убитого жителя и каждое разрушенное здание будут начисляться ресурсы. Откройте табло {o.scoreboard}, чтобы посмотреть итоги боев.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111603698924437504
+    m_Localized: Майя
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114144976513974272
+    m_Localized: "<size=130%>Очистить плитку<size=100%>\r\nСтоимость: {a.0}\r\nУдаляет камни, деревья, выжженную землю, лаву или остатки зданий."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145126527451136
+    m_Localized: "<size=130%>Исследования<size=100%>\r\nУниверситет может быть использован для исследования технологий."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145262179631104
+    m_Localized: "<size=130%>Ремонт здания<size=100%>\r\nСтоимость: {a.0}\r\nВосстанавливает {a.1} здоровья поврежденного здания."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145402869170176
+    m_Localized: "<size=130%>Сжечь здание<size=100%>\r\nСтоимость: {a.0}\r\nСжигает здание, оставляя остатки."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122137639070646272
+    m_Localized: Немецкий
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

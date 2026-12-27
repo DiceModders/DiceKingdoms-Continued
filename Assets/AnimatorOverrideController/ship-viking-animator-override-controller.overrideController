@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ship-viking-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 23e17625fa74dd74f912e7bfc8172230, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 80134a67339466242b1e4c47b8606cd7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: dc9ede9c3edc258429a5b720bb7a122e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c1eacb81ba65aec4786fea6afc64503c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d0888cbaf0fb70443a111bb74c23bc00, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 967bf0846fd751b429aa40ff024c5fca, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1375616406200bf4091c225fbde3f8ae, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f82e0d7372be5b041bf25b3238238808, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 050ecd5fbaf166348ac42523fc895ac0, type: 2}

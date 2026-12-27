@@ -1,0 +1,991 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84a92b25f83d49b9bc132d206b370281, type: 3}
+  m_Name: Units Maya Text
+  m_EditorClassIdentifier:
+  hashCode: 1293883047
+  material: {fileID: 2100000, guid: 790fe09961fe41d4a82972d132780d41, type: 2}
+  materialHashCode: 0
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName:
+    m_StyleName:
+    m_PointSize: 0
+    m_Scale: 0
+    m_UnitsPerEM: 0
+    m_LineHeight: 0
+    m_AscentLine: 0
+    m_CapLine: 0
+    m_MeanLine: 0
+    m_Baseline: 0
+    m_DescentLine: 0
+    m_SuperscriptOffset: 0
+    m_SuperscriptSize: 0
+    m_SubscriptOffset: 0
+    m_SubscriptSize: 0
+    m_UnderlineOffset: 0
+    m_UnderlineThickness: 0
+    m_StrikethroughOffset: 0
+    m_StrikethroughThickness: 0
+    m_TabWidth: 0
+  spriteSheet: {fileID: 2800000, guid: aa25f8277641433468f53163dfed8e93, type: 3}
+  m_SpriteCharacterTable:
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 0
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-pink
+    m_HashCode: 1815324650
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 1
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-carribean
+    m_HashCode: -602040843
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 2
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-pink
+    m_HashCode: -2108543690
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 3
+    m_Scale: 1
+    m_Name: unit-icon-sorcerer-maya-red
+    m_HashCode: -415571385
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 4
+    m_Scale: 1
+    m_Name: unit-icon-priest-maya-red
+    m_HashCode: -600623005
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 5
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-orange
+    m_HashCode: 1993930502
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 6
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-blue
+    m_HashCode: 1815955400
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 7
+    m_Scale: 1
+    m_Name: unit-icon-bourgeois-maya-red
+    m_HashCode: 558884823
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 8
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-red
+    m_HashCode: -1767095835
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 9
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-orange
+    m_HashCode: 1484371622
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 10
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-yellow
+    m_HashCode: 1269898094
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 11
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-brown
+    m_HashCode: -97991920
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 12
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-blue
+    m_HashCode: -2109324524
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 13
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-grey
+    m_HashCode: -2109195357
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 14
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-pink
+    m_HashCode: -1304811894
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 15
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-ivory
+    m_HashCode: -891218223
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 16
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-green
+    m_HashCode: -209361747
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 17
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-purple
+    m_HashCode: 1208198904
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 18
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-brown
+    m_HashCode: -203509584
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 19
+    m_Scale: 1
+    m_Name: unit-icon-king-maya-red
+    m_HashCode: 749025025
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 20
+    m_Scale: 1
+    m_Name: unit-icon-general-maya-red
+    m_HashCode: -626319748
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 21
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-ivory
+    m_HashCode: -82942995
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 22
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-orange
+    m_HashCode: 580848730
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 23
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-cyan
+    m_HashCode: -1304226365
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 24
+    m_Scale: 1
+    m_Name: unit-icon-peasant-maya-red
+    m_HashCode: 1243006934
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 25
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-carribean
+    m_HashCode: 894819529
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 26
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-green
+    m_HashCode: -883969039
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 27
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-green
+    m_HashCode: -94652659
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 28
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-red
+    m_HashCode: -974954951
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 29
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-grey
+    m_HashCode: 1815763071
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 30
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-blue
+    m_HashCode: -1304451224
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 31
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-cyan
+    m_HashCode: 1815909923
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 32
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-purple
+    m_HashCode: 1598813732
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 33
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-purple
+    m_HashCode: 698631320
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 34
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-yellow
+    m_HashCode: 1458848050
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 35
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-cyan
+    m_HashCode: -2109344385
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 36
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-carribean
+    m_HashCode: 853983893
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 37
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-grey
+    m_HashCode: -1304373473
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 38
+    m_Scale: 1
+    m_Name: unit-icon-templar-maya-brown
+    m_HashCode: -887597332
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 39
+    m_Scale: 1
+    m_Name: unit-icon-warlock-maya-ivory
+    m_HashCode: -197652339
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 40
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-red
+    m_HashCode: 741356613
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 41
+    m_Scale: 1
+    m_Name: unit-icon-soldier-maya-red
+    m_HashCode: -1400960960
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 42
+    m_Scale: 1
+    m_Name: unit-icon-archer-maya-yellow
+    m_HashCode: 949559506
+  m_SpriteGlyphTable:
+  - m_Index: 0
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 1784
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 179b79d77ca549d4eb6bae1e72fc8dc1, type: 2}
+  - m_Index: 1
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 1784
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: b34d445ead33b5d4494d391a0683eb7a, type: 2}
+  - m_Index: 2
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 1784
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: f2b4cb3b6a1668d4989ed737033cdce0, type: 2}
+  - m_Index: 3
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 1488
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 5fdbc37b4cfddbe4880d77cfd7e3c062, type: 2}
+  - m_Index: 4
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 1488
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 53296fc247857804a8c69e665d15fea8, type: 2}
+  - m_Index: 5
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 1488
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 8ce8313b54fef204ab85b21fb7bc7c06, type: 2}
+  - m_Index: 6
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 824
+      m_Y: 1488
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: d00b0567cb340834aadcfc09508bb46c, type: 2}
+  - m_Index: 7
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1096
+      m_Y: 1488
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 61f6c37d355087e4ea1a55ed20d94680, type: 2}
+  - m_Index: 8
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1368
+      m_Y: 1488
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: b9d5c37df30f59a46beee87cb6d3bbad, type: 2}
+  - m_Index: 9
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 1192
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 720ea9a63f3c2804e8d3cfb520460da9, type: 2}
+  - m_Index: 10
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 1192
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 957cd8d9bc429574b8a79dfd75ed9bd9, type: 2}
+  - m_Index: 11
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 1192
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: a4f3eb5c11065ba44bccf43a8fb29829, type: 2}
+  - m_Index: 12
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 824
+      m_Y: 1192
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 8c1be670b85b1344e9e1ac418a7363d1, type: 2}
+  - m_Index: 13
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1096
+      m_Y: 1192
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: e510f74f6cd19074fbe8c9c7f163156e, type: 2}
+  - m_Index: 14
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1368
+      m_Y: 1192
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: b4e2ebc4d57c03741bb87b1f1eddcde9, type: 2}
+  - m_Index: 15
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 9914f293dbcda644ab37c109b00c816b, type: 2}
+  - m_Index: 16
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 0c2e8d38189ac0c4bad4bf6700ec9843, type: 2}
+  - m_Index: 17
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 1d9967a69ea1de742825d9b60bd09eac, type: 2}
+  - m_Index: 18
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 824
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 1e9ab883022fe3148b5f8d0f890ad572, type: 2}
+  - m_Index: 19
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1096
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 565f9cdbc8207264ba9d8123e8c2efa0, type: 2}
+  - m_Index: 20
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1368
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: e61329286899fb74d9269a6c1a984300, type: 2}
+  - m_Index: 21
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1640
+      m_Y: 896
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: f0c381c4995abba459ff40c26e73c358, type: 2}
+  - m_Index: 22
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 96f7dfa96ba27904887ec697bcc24b60, type: 2}
+  - m_Index: 23
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: ef458ebbd059b114ebdbe678fb483da6, type: 2}
+  - m_Index: 24
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 3218dc38f03840a4c9d7cdcc4d29a984, type: 2}
+  - m_Index: 25
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 824
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: d48d61e7d32ff3944a6d42b3efb0ba61, type: 2}
+  - m_Index: 26
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1096
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 264f4cdfdb81f634d9d4a511ab29621f, type: 2}
+  - m_Index: 27
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1368
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 23499d3a781796f4fa849dacf180c9d5, type: 2}
+  - m_Index: 28
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1640
+      m_Y: 600
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: e0294271a040ed344ad13a53d25ccc37, type: 2}
+  - m_Index: 29
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 49c3a446cdb7d3a4f8fb90464e15acd9, type: 2}
+  - m_Index: 30
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: ac02492acf0cb6a4b86f3db70a428770, type: 2}
+  - m_Index: 31
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: ef6bdfc6481125f479a441be200b9bdb, type: 2}
+  - m_Index: 32
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 824
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 7d99a5af92358124a884a67869620438, type: 2}
+  - m_Index: 33
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1096
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 76ddbee1b72e7974faf8122788b7da4a, type: 2}
+  - m_Index: 34
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1368
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: c7c9d929976d88947ba7af919b9aa74e, type: 2}
+  - m_Index: 35
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1640
+      m_Y: 304
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 665a753b5bfb34e4a90dffdecd9b8bdc, type: 2}
+  - m_Index: 36
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 8
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: a05e18d718663954bbc6d969a659f513, type: 2}
+  - m_Index: 37
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 280
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: e69bc201e1e1bb04d8959d17b7ab3f3a, type: 2}
+  - m_Index: 38
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 552
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 077211e70953ec346a1be70decbce4db, type: 2}
+  - m_Index: 39
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 824
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: a6ebf3c2a22ac524dbd208d79d673b62, type: 2}
+  - m_Index: 40
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1096
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 5fceb48d4dda8a94bbc926ba39ec1d9b, type: 2}
+  - m_Index: 41
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1368
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: 4462f4526a1895c4785900e733d9ea6d, type: 2}
+  - m_Index: 42
+    m_Metrics:
+      m_Width: 256
+      m_Height: 280
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 190
+      m_HorizontalAdvance: 256
+    m_GlyphRect:
+      m_X: 1640
+      m_Y: 8
+      m_Width: 256
+      m_Height: 280
+    m_Scale: 1.8
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 21300000, guid: fa165c8c79992f04bbcc3f8348911cb4, type: 2}
+  spriteInfoList: []
+  fallbackSpriteAssets: []

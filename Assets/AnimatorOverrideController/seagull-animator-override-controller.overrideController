@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: seagull-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: afa8d3e54dc020448ab6eeeaf67379ca, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 9c0c9e297051c2f438ed360cb55322aa, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fbbb45034b78bf1468a803043b693eae, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bd3058fdbfdf91e4c97d17dacebe6255, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9f845fcd48757fb4b945b609ffdc3fef, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6cbdc8064bb50e541828757542669fec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 49b449f4d918ae04c8826260af33739a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 19f2c8d3512f8364e827c2dfccd9472a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8da82657ef213f142ae350cb44e152e7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d561f4cd5e1333d49844d19845b9959c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 64ab90c38c7c4ad45ac645120e426a20, type: 2}

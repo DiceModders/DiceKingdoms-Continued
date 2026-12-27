@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 363ac074a94c99734ce891c5c9b193a4, type: 3}
+  m_Name: PowerConstants
+  m_EditorClassIdentifier:
+  archer: 1.2
+  bourgeois: 0.2
+  general: 1.5
+  king: 1.6
+  peasant: 0.2
+  priest: 1.2
+  soldier: 1
+  sorcerer: 2
+  templar: 2
+  warlock: 3
+  castle: 4
+  guardTower: 8
+  guardTowerUp: 16
+  wall: 0.1

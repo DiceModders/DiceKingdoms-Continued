@@ -1,0 +1,2406 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27a450fd18888c2fd0a4a837d7c8cf73, type: 3}
+  m_Name: SkinRegistry
+  m_EditorClassIdentifier:
+  defaultPrefabs: {fileID: 11400000, guid: 85db34257882faf4ea9dc3db6c8d9a44, type: 2}
+  entries:
+  - key:
+      original: {fileID: 1709254077376921, guid: ac04b88e08f8d0744aa4a802a6e00540, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: aa2212b7c1c7eee43b48ccbe76323a90, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f8022c9e3baf8144abeaf8f988c7de83, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 56941d3584b459348a985481e1e867e0, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 42a95b8d9a32fdd498ad4f670dc09c85, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 8c3a3450e4944e14b8b240fb64f2ea65, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 43caef740313f5840929d6dfbe359968, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 6242a6a97eaf6904a8c6b21dfd60a782, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4f738a2d7f10174ca395c95632aab6c, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: bccf1e5a6bea2d147b5817dd2cafafec, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3358ffc76bff3f44888856967b0e05c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 21b3d5fae3ae4da429c6d66cb1f836f9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 48802398153d5bb40ad0d694d9a800c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 0f6c5214c92223948af2d14cc395aab1, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05830b3defa7cb642b5836c20c3b7b17, type: 2}
+      biome:
+        hasValue: 1
+        value: 1
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 46fa2c6a9ba88bb4097eed1d78d3854b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: ac04b88e08f8d0744aa4a802a6e00540, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: a4bd5e585f5b219419fedeed766dff4a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f8022c9e3baf8144abeaf8f988c7de83, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: f85e360515d6cb74fb21c630f89e5555, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 42a95b8d9a32fdd498ad4f670dc09c85, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: da183d0590121cd469516bd7579b93db, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 43caef740313f5840929d6dfbe359968, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: fdf32ec097c0bd94aa3ddd59975a898a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4f738a2d7f10174ca395c95632aab6c, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 125e4e2797e751146ab2ae6e5d2cb5bc, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3358ffc76bff3f44888856967b0e05c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 43f6bb00abf2da64488f79511de7c127, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 48802398153d5bb40ad0d694d9a800c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 9ad1189dbb4bac44592f25ce0c6add5d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05830b3defa7cb642b5836c20c3b7b17, type: 2}
+      biome:
+        hasValue: 1
+        value: 4
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 202424a59c0653f4aa0f7f2bb8552244, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: ac04b88e08f8d0744aa4a802a6e00540, type: 2}
+      biome:
+        hasValue: 1
+        value: 3
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 67745efd0c7215c468117b3bcb1b7d39, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05830b3defa7cb642b5836c20c3b7b17, type: 2}
+      biome:
+        hasValue: 1
+        value: 3
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 92058215cfc0b074092e55311089655d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 69a916d9b3a8dc845a0284250ffd989c, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 69a916d9b3a8dc845a0284250ffd989c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: ac04b88e08f8d0744aa4a802a6e00540, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: ac04b88e08f8d0744aa4a802a6e00540, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f8022c9e3baf8144abeaf8f988c7de83, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: f8022c9e3baf8144abeaf8f988c7de83, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 42a95b8d9a32fdd498ad4f670dc09c85, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 42a95b8d9a32fdd498ad4f670dc09c85, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 43caef740313f5840929d6dfbe359968, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 43caef740313f5840929d6dfbe359968, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4f738a2d7f10174ca395c95632aab6c, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: b4f738a2d7f10174ca395c95632aab6c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3358ffc76bff3f44888856967b0e05c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 3358ffc76bff3f44888856967b0e05c4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 48802398153d5bb40ad0d694d9a800c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 48802398153d5bb40ad0d694d9a800c4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05830b3defa7cb642b5836c20c3b7b17, type: 2}
+      biome:
+        hasValue: 1
+        value: 0
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 05830b3defa7cb642b5836c20c3b7b17, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: ac04b88e08f8d0744aa4a802a6e00540, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 7792e2f0f0e068d44b014b9b412ed57a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f8022c9e3baf8144abeaf8f988c7de83, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 1ab9b777f73588648a24b194a30c973b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 42a95b8d9a32fdd498ad4f670dc09c85, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: faf18f312087f38478327fdab6c866c0, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 43caef740313f5840929d6dfbe359968, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 748c27d12db91524e9841dd14285b4b8, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4f738a2d7f10174ca395c95632aab6c, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 886eb33a039c48e4dafa03f129472d8a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3358ffc76bff3f44888856967b0e05c4, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: cc238b12843068043a80c414a94ffae4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05830b3defa7cb642b5836c20c3b7b17, type: 2}
+      biome:
+        hasValue: 1
+        value: 2
+      civilization:
+        hasValue: 0
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 3f1b52aa11acee34da7994900932257d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 3fe99197267ec5146a1cf025dd8808ec, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 3d16bdd1227e06944a3cb210f954cd40, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: b07d7c6776cf89248b6075c069afa4b9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: b5001ca6421c0204aa9aaaf35ed6809d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 5d3fe3d0fa18c5748a1fc04878df246c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: d9842e656990e7b4787ce95f3cc7faf0, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 646ef291065ad7b47a46c5b3b4cbc848, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: bae67903979027646b9b7994bdafd65c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: d1facf7b70004fb418b9cd426a708733, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 0b6e6501d6d1e6d46a2209d8e66c321d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 675e37bf6dafacd4cad28926046eee31, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 15a7a121f26d0a34688869db8f766e48, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 6c08ff0e05aa9a648b1f27749b860afa, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7d869a48d54d2e54483aaaac2d605ccd, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 07b3fb0d0e34fd545b7c302df4ac9be8, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0e9a3bffbece4724db0d2ee72f800f06, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: ea079abc732a7d749be4ab12e6384044, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b335b64bb9e63bd4b9c207bed3dd1600, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 9d90d869c7973c243ab443cfc665c795, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d1481901c5df0554f912e94335580d37, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: aebf7016d988cb743b9a06b3bcfcb7d2, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bfefb5afcc47ace43bbc6ac1b3ce5e67, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: b2fabc55f1542f7479548e787d77bbe8, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e26becd14c14dd14e9c8c85a399dcf45, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 379e4483f45613a4fb4dd82c7e0ef7f8, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: f93bbdf81510f004180a15de55eaf10e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 1f5a4a8b50311694e8b8ac004e690cbf, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: e2b63d45b7376ed4ba9850ac086cb085, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: cd9002eb9a858da42a55291093b836ec, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: ae0db9cbbb35c8a44b1424a3ce82c6b4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 0becb98917bb033458d7cd9d1a73d38e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: a59321d29cf248b47ad35560d8d38359, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: ff603a09acc7d0a4f891aa950aa7d25e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 6651cc91ffda49247bf89e8bfb25e471, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 0ba8bfc5581ad9c409fca0ee823fd765, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 1125a5c9964e2a644af9b01a634ff773, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 2fa59283955f08f4eb26c14def2c2135, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 1a65dfa012dff84419011c7090a676df, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 7f465933f6ef013418a7e8d6737e2e7a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 1cebe7886b331b64b9629680b8e5fae0, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 6b55643385318064eba8ceccb17ccf03, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 42501a809088ec747a28d57c7d80db1f, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 263ca4706f059b44485ecbace7447b69, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 2fc2297238d76a24bba71b5b31f3015c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 7419d41ea3edcee4dbc68acf88a01411, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 870b5498fa35dc6459bbc81ca62d9356, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 3
+      variant:
+    value: {fileID: 1709254077376921, guid: 41fe0af2f80986f48912b58c9d1877e4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7d869a48d54d2e54483aaaac2d605ccd, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 7d869a48d54d2e54483aaaac2d605ccd, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0e9a3bffbece4724db0d2ee72f800f06, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 0e9a3bffbece4724db0d2ee72f800f06, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b335b64bb9e63bd4b9c207bed3dd1600, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: b335b64bb9e63bd4b9c207bed3dd1600, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d1481901c5df0554f912e94335580d37, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: d1481901c5df0554f912e94335580d37, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bfefb5afcc47ace43bbc6ac1b3ce5e67, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: bfefb5afcc47ace43bbc6ac1b3ce5e67, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e26becd14c14dd14e9c8c85a399dcf45, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: e26becd14c14dd14e9c8c85a399dcf45, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 0
+      variant:
+    value: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 5c3dd912c58e295478983173acd95da1, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 8d79fb2438effd8459c1c3956d7865fb, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 9f03ba922bc89364d8d3a181aa925ec2, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: b084e8e721ead6945b2317228d0ae3c7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 28ed30a723db1094b9c0ae357fbd6388, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 98fbbfd164279234d90fbcfcfb441a7a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 1497ad8edde3d6d4ebaed7fb6729a77f, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 0029bed3e1017514189421398706cacf, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 297192347b14ad5429caf2ae0dcd446a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 266ffb9a836d4504a9595af259e45018, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: c2106e0e2005a9344a093c354386dc94, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 236ae8eaf9700614eb9ccf7bca3dbf06, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: abcae9b8115696840a6ab72ec2c6ae2d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7d869a48d54d2e54483aaaac2d605ccd, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 2d2de8c116323e94fadbbe8e5ae51615, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0e9a3bffbece4724db0d2ee72f800f06, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: d7cfa33fa4cb02843965b5e2dbd5bff5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b335b64bb9e63bd4b9c207bed3dd1600, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: a192ccf8710cc744aade3a7d8f38aa1c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d1481901c5df0554f912e94335580d37, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: b7af3ed83bf99c44fab0236501ba3f36, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bfefb5afcc47ace43bbc6ac1b3ce5e67, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 903d4c4c4581efe4599690df1d9f0534, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e26becd14c14dd14e9c8c85a399dcf45, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 7c563d9bcb4219346be460777a1e0c45, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: a1f3a636fb3b6774caf8ad4af13de86d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: de25dfc3a4dc29546b221484fa94e006, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 1c858f026ee7e3e4186eeaf1add7c0fb, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 6f481f34d6bf6d747b0c6f5c9739b1f9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: c0bf2adad6b24fe469f4bb8f4e6c9d55, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 5d1a4452db22ca045bcfc9c96ab92cae, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: eeb41aab6ba5e2343aa7615427da80e2, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 12ee7afba2c23624183937c59020aa67, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 6d745aef8bee4184fb8c404157e1f5ef, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 6c588b8ba2025314d86fb0ce5fea796c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 33a49b6ec7af2a44d996d9b9eb590b33, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 91796b84a8de56c4e9e6f335a4b5f059, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 72bc46e40edfcd3459a555417ddcef3e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: c2c6523315e21c049a51bbb715f5dc69, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 5f054d93aa65e8944892d4749cc367f7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 6effbe76529c4e94cb313cdbd96d323b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 9845225ddb2ee884e9888eb48f6022a7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: d3e07b9ce5191214c9c6c0916f96dfd2, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 4090b54d18932844882123e3fcfe4c73, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: dc7f5bf4f565d5f408e4ed2f638f1c8d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: 19d7275d7f3439044abee4eae78c5650, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 4
+      variant:
+    value: {fileID: 1709254077376921, guid: d7409fa34055fa7498fbba3fb6521064, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 00a9416792087e847a10f4c425669c3a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 4dbd2723cbb556049baa014226b74210, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 9804935b85aebf047aee713014fe27d8, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 6b2b3d105f58ff643a41ea0c93aaf24d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 18d317bea8ca3bf46a27e31bf87e1555, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: bacd57cfdb5919440a6d9635545926b5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 3eef756dc6b33364a9bbbd599d392e18, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 60698c37722f4bd40890d0c60332cfe5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: e2df44b1bc8ce6546aee1a1aab950c71, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 28f601e4373fbed409b52cf05a8c1bb8, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 94790575f6a0f56439cdca0405dadc34, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: c786b0d649886294d95ac52783386803, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: e2317668c2e94bc4abc1a56d4f9fd00a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7d869a48d54d2e54483aaaac2d605ccd, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: e87e5ccad1f75234bb5d6fc9c6f98e73, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0e9a3bffbece4724db0d2ee72f800f06, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 1782e0eafbbd24e4681f4e88a53513ca, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b335b64bb9e63bd4b9c207bed3dd1600, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 02456d90d18e71d4ebddf8b79e7653ea, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d1481901c5df0554f912e94335580d37, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 906f5b4bef70b22488eb8f3e34adbedc, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bfefb5afcc47ace43bbc6ac1b3ce5e67, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 8af967039d17f6c40963f3198645cc24, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e26becd14c14dd14e9c8c85a399dcf45, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 3ee588ae67a99e34e955227eb8c0d6b9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 35b92942f20416a40ab44eab29c3cde5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 6a9ee744cadef254b8e95ab1d9d6546d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 0d841310e6698ae4fa27ad51b20322f7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 8d5cdbfb8424b2b4db63976dae017ef6, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: f1522750ff9e60e43937386450616482, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 8604e00a83619e34281d7cde6642eaa9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 2c5cfcc36f579224db12d1a389536348, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 14367ccccbb970c42b3290532fc9a92e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: dce7e177bbb798446b56d85a117ebe6a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 1d6254dc09f55bc438933bfb8c42bb26, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: a2f1e4177c8b01343b37a8cba9b44776, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: c6d71d98ebc7a9c40b7e57ac21213e68, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 0e58b01fa19bad94ab10e0c890482817, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: ad6747bf604c31c4ba36fed9c9411823, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 999b7ff9d0e9e3f43a4e2e58739feb5d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 8896e1c84dbc0c341adeb5f695e95b61, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 9929b742e7035494db5bbc5f5d22a07d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 7ff1b8b55590319479773bd36254a9b3, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: c971de286f33ee44ab18ea4788adba13, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 4011272c4a430fe43bcbdc7fc47e29b5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: d0b2525e9abd04d43a44ac16386d7d78, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 1
+      variant:
+    value: {fileID: 1709254077376921, guid: 0cea705921cbb494bb2c9508170ca010, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 5c80d33bb95a8934d8b5d0be20c13de3, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 42189dffbef55ef4287df08ce03110ef, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 451e613910cdc124a964803ad5124f7e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: b9c767c9970b25e45a802ff88717f014, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 42ac8fb840b363a44a5dac81ab9eaee7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 49ec416c18f61c347b1f76a89fd387e5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: ee4f8c64b76c1754d94ee020c300070c, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: a512ad5dac659f847b00cda4eebf31b7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 36121d4954985cd4690a21a9700dff2e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 405b77ce14bdff14e9a09058878fb95f, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 7648c72797d83034dae27136b8e4de40, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 14d9a8ee9e5678f468213ae82530124d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: b6b4a10ee5c6df2428e19e48534382a9, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 7d869a48d54d2e54483aaaac2d605ccd, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 7fd4b0423bafc80479b3dc0197922046, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0e9a3bffbece4724db0d2ee72f800f06, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: d06a48e208a4de645a979c03706fc616, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b335b64bb9e63bd4b9c207bed3dd1600, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: a970a391e407aeb429714415784a4a63, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d1481901c5df0554f912e94335580d37, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: da6be3e18428e5049b72c0827bdb2d73, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bfefb5afcc47ace43bbc6ac1b3ce5e67, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 8dbfb7b0bbec5f9419b6ab097450362a, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e26becd14c14dd14e9c8c85a399dcf45, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 59137cbe51dbd474db6a68e6e85a6004, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: f8c4ad3e53a6261408efd986a9aa3a58, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: bd1cb2d593383d241ac1950f0be10ea4, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: cb387e97c375e6445b1156f3f7c00df6, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: b58831a357f6ead42b1079484b3f2328, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 0d25c45b2f8f088438c5b0b3a7bdf0ef, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: ff573bd08dc356a4e9cea73b81b2f501, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 366ee4a1d532e9a4ca60beea56f8e1e7, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 292b09d9d1cc0b3429b9472dea11b142, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 13ef927541424024d82fdf417b4f806e, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: cbc65515c07a686429dd7cbe2a44637d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 55b7ace69d13d164a861fae2c3cb586d, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: bdaac3f855ba0ef4194307c25d0f8e43, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 521c1fb58a9c00d419d00d35bb844ed6, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: ee802b681c0c651448f4c7bd6273ec74, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 9dc869f1b9bc4fe4cbb0406e5ec45fe5, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: c4af06d1d7c63ba48a0d12ea4c0c7318, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 5a370e4530a6ed343a777af35d5d9808, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: bdd49d855198925488bb65a830601b79, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: f5b00d403ec16034b9a1a884c3c8308b, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 29721f4edf7d0214fadf3dcac099d632, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: da054545b6ba6ad44843e04412dc8228, type: 2}
+  - key:
+      original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 2}
+      biome:
+        hasValue: 0
+        value: 0
+      civilization:
+        hasValue: 1
+        value: 2
+      variant:
+    value: {fileID: 1709254077376921, guid: 0749330bac5264b489c22111218fd94d, type: 2}

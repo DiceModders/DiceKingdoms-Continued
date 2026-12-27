@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Woosh
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 638c22b33eff8b24abe741afe4d507cf, type: 3}
+  - {fileID: 8300000, guid: b48ee4666c6e65e41b2f6ec4e7143103, type: 3}
+  - {fileID: 8300000, guid: a863ac42c4727c6469695c23ed5749a5, type: 3}
+  mixerGroup: {fileID: 24300004, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 0.05
+  maxVolume: 0.1
+  minPitch: 0.9
+  maxPitch: 1.1
+  loop: 0

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: bourgeois-europe-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 80283966b24248e418876df4f4d0b045, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c0c8fcc38f871984d91b56423b545d5e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6387cbc5750d25640bddd2e5f52ca802, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4d4aff3090c909347a9d05d2245eb360, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 373acad02788d7b4a9d0a4c358ea375c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 028ebc67e4efff44c9ca9148f3cdb4a5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5622d60698c0310498c6d78e865e072f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf24256f80f67ec4e94a778a3da0c3bc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e012f17fa1a07e34f9cff4eb70ba4188, type: 2}

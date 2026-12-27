@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Sail
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: a3d76ee6b522b0a42a592d6c8ba2e710, type: 3}
+  - {fileID: 8300000, guid: 24a9886bfb17b5e438577366c30c7840, type: 3}
+  - {fileID: 8300000, guid: c92fd0de6eac7d14c877dc046b2c30b3, type: 3}
+  - {fileID: 8300000, guid: 9454ef2b98a993244a3592de5d804ada, type: 3}
+  mixerGroup: {fileID: 24300000, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 0.05
+  maxVolume: 0.1
+  minPitch: 0.9
+  maxPitch: 1.1
+  loop: 0

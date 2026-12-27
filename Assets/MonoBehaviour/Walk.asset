@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Walk
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: a97d8ad34428dd546b9f51840d947bf9, type: 3}
+  - {fileID: 8300000, guid: 8d62d5d7d053f984dac434b2ff55fa2a, type: 3}
+  - {fileID: 8300000, guid: a1765cd590f7ffe4bbf2cc923ca84550, type: 3}
+  - {fileID: 8300000, guid: 3488b3baf2a8de8459cdf7f844050894, type: 3}
+  - {fileID: 8300000, guid: 6b81c63abde6f184a8d2eaee73611f12, type: 3}
+  - {fileID: 8300000, guid: 7d4fcbf9a7ebf1e4597aeb69827dbae0, type: 3}
+  - {fileID: 8300000, guid: 58e0fb8124ba34d4eb322435125277e0, type: 3}
+  - {fileID: 8300000, guid: 6025dd60cf3ec444b9f8b03f34b96e0d, type: 3}
+  - {fileID: 8300000, guid: bfa4eb494c2a1a84fafa18fc2c557025, type: 3}
+  - {fileID: 8300000, guid: d063789b9b30caa448ebf86bf57573b1, type: 3}
+  - {fileID: 8300000, guid: a14aac000fd7d1243af2577b8b27e09a, type: 3}
+  - {fileID: 8300000, guid: 3b19698a9ea24e949acd0a97eb5c1aa9, type: 3}
+  - {fileID: 8300000, guid: 067f0f9086cba0c4eaf0d6485809f16e, type: 3}
+  mixerGroup: {fileID: 24300000, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 0.01
+  maxVolume: 0.3
+  minPitch: 0.9
+  maxPitch: 1.1
+  loop: 0

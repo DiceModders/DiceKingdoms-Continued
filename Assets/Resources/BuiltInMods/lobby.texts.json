@@ -1,0 +1,12 @@
+{
+  // Texts of the lobby's "Mods" list and its rule windows: ModBridge's own (its texts.json; "open" is its rules.open). Languages: en, de, fr, ru, uk, zh-CN.
+  "panel.title": { "en": "Mods", "de": "Mods", "fr": "Mods", "ru": "Моды", "uk": "Моди", "zh-CN": "模组" },
+  "section.world": { "en": "World", "de": "Welt", "fr": "Monde", "ru": "Мир", "uk": "Світ", "zh-CN": "世界" },
+  "section.buildings": { "en": "Buildings", "de": "Gebäude", "fr": "Bâtiments", "ru": "Здания", "uk": "Будівлі", "zh-CN": "建筑" },
+  "section.gameplay": { "en": "Extra gameplay", "de": "Zusätzliche Inhalte", "fr": "Contenu supplémentaire", "ru": "Новые механики", "uk": "Нові механіки", "zh-CN": "额外玩法" },
+  "section.match": { "en": "Match", "de": "Spiel", "fr": "Partie", "ru": "Матч", "uk": "Матч", "zh-CN": "对局" },
+  "section.other": { "en": "Other", "de": "Sonstiges", "fr": "Autres", "ru": "Прочее", "uk": "Інше", "zh-CN": "其他" },
+  "open": { "en": "Open", "de": "Öffnen", "fr": "Ouvrir", "ru": "Открыть", "uk": "Відкрити", "zh-CN": "打开" },
+  "rules.nothingNow": { "en": "Nothing to set right now.", "de": "Im Moment gibt es hier nichts einzustellen.", "fr": "Rien à régler pour l'instant.", "ru": "Сейчас здесь нечего настраивать.", "uk": "Зараз тут нічого налаштовувати.", "zh-CN": "目前没有可设置的内容。" },
+  "rules.hostOnly": { "en": "Only the host can change these.", "de": "Nur der Host kann diese ändern.", "fr": "Seul l'hôte peut les modifier.", "ru": "Изменять их может только хост.", "uk": "Змінювати їх може лише хост.", "zh-CN": "只有房主可以更改这些设置。" }
+}

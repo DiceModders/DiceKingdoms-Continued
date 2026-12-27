@@ -1,0 +1,1683 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Strings_uk
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: uk
+  m_SharedData: {fileID: 11400000, guid: 37fcc80dd3789f84eadfdaf584c2a5fa, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5458229354496
+    m_Localized: Навчання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768918228992
+    m_Localized: "Рекомендовано\r\n<size=84%>Для нових гравців"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7744989061120
+    m_Localized: Книга Правил
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7924836622336
+    m_Localized: Швидкий Матч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8011985870848
+    m_Localized: Однокористувацька гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8129980030976
+    m_Localized: Користувацька Гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289022636351488
+    m_Localized: Стоп
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289032954339328
+    m_Localized: гравців у черзі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325145576235008
+    m_Localized: Користувацька Гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325553514242048
+    m_Localized: Створити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325777842397184
+    m_Localized: Приєднатися до друга
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326064464355328
+    m_Localized: "Код"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326263114981376
+    m_Localized: "Приєднатися за кодом"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329651496050688
+    m_Localized: В Лоббі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329723608719360
+    m_Localized: В Грі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329779179053056
+    m_Localized: В мережі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330609462501376
+    m_Localized: "Заповнити ботами"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331692926722048
+    m_Localized: Все одно почати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332494365941760
+    m_Localized: Пошук
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332566663159808
+    m_Localized: Запускається
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356563685629952
+    m_Localized: ШІ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356586762690560
+    m_Localized: Головне Меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357001298337792
+    m_Localized: Пошук матчу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357061566291968
+    m_Localized: Лоббі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357159163551744
+    m_Localized: Черга
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357334321881088
+    m_Localized: Наодинці
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357663360835584
+    m_Localized: Навчання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357692792266752
+    m_Localized: Швидкий Матч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357730738135040
+    m_Localized: Користувацька Гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359110504767488
+    m_Localized: Не в мережі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359175248044032
+    m_Localized: В мережі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359235021070336
+    m_Localized: Зайнятий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359253450842112
+    m_Localized: Немає на місці
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359303560192000
+    m_Localized: Відкласти
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359345964605440
+    m_Localized: Інше
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672326601588736
+    m_Localized: Відео
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672671385960448
+    m_Localized: Аудіо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672754680643584
+    m_Localized: Клавіші
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672859206893568
+    m_Localized: Гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675019265064960
+    m_Localized: Якість
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675080657092608
+    m_Localized: Якість
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675138718842880
+    m_Localized: Екран
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675223032741888
+    m_Localized: Повноекранний Режим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675315705888768
+    m_Localized: Роздільна Здатність
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675484128165888
+    m_Localized: Гучність
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675578265124864
+    m_Localized: "Загальна"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675616924024832
+    m_Localized: Ефекти
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675657608773632
+    m_Localized: Музика
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675690383065088
+    m_Localized: Оточення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675741725540352
+    m_Localized: Інтерфейс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676177597612032
+    m_Localized: "Камера"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676229221105664
+    m_Localized: "Вгору"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676262859423744
+    m_Localized: "Ліворуч"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676292618010624
+    m_Localized: "Вниз"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676317192437760
+    m_Localized: "Праворуч"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676382061543424
+    m_Localized: "Захопити"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676433479516160
+    m_Localized: Будівля
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676468514537472
+    m_Localized: Обертати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676510998642688
+    m_Localized: "Продовжити розміщення"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676554946560000
+    m_Localized: Відмінити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676590803664896
+    m_Localized: Інтерфейс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676621430472704
+    m_Localized: "Табло"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679645049700352
+    m_Localized: "Висока"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680306936037376
+    m_Localized: "Низька"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680365551435776
+    m_Localized: Віконний без рамок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680530597298176
+    m_Localized: У Вікні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680575258247168
+    m_Localized: "Ексклюзивний"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071103476260864
+    m_Localized: Доступна Щоденна Нагорода
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5763471824306176
+    m_Localized: "Витратити {a.0}, щоб купити {a.1}?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937029723832320
+    m_Localized: Лоббі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937146153517056
+    m_Localized: "Таймер"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937186024570880
+    m_Localized: Умови Перемоги
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937228449955840
+    m_Localized: "Вхід за кодом"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937292417286144
+    m_Localized: "Швидкість таймера"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937552040509440
+    m_Localized: "Культура"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937598706335744
+    m_Localized: "Диво світу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937769255124992
+    m_Localized: Швидко
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937824313753600
+    m_Localized: Повільно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937844387692544
+    m_Localized: Необмежено
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7961007884517376
+    m_Localized: "Крамниця цивілізацій"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10877044590297088
+    m_Localized: Віддзеркалити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51019423330516992
+    m_Localized: Закрити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070410992828416
+    m_Localized: "Запросити друзів <sprite name=\"population\">"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070905501270016
+    m_Localized: "Додати ШІ <sprite name=\"ai\">"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071101756948480
+    m_Localized: "Почати гру <sprite name=\"military\">"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071408788389888
+    m_Localized: "Почати гру <sprite name=\"military\">"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073035977015296
+    m_Localized: "Пасивний"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073372351807488
+    m_Localized: "Селянин"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073406019485696
+    m_Localized: "Міщанин"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073449891905536
+    m_Localized: "Генерал"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073522587582464
+    m_Localized: "Король"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073526836412416
+    m_Localized: "Чаклун"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073913639321600
+    m_Localized: Помаранчевий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073960359673856
+    m_Localized: "Синій"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073995818319872
+    m_Localized: Зелений
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074030022868992
+    m_Localized: Червоний
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074064617488384
+    m_Localized: Фіолетовий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074093742735360
+    m_Localized: Жовтий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074118384271360
+    m_Localized: Рожевий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074141989814272
+    m_Localized: Бірюзовий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074205546102784
+    m_Localized: Коричневий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074231953440768
+    m_Localized: "Карибський"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074269261774848
+    m_Localized: Сірий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074292393361408
+    m_Localized: "Слонова кістка"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51075674533969920
+    m_Localized: "<size=120%>Сила атаки</size>\nУмовне значення, що показує найбільшу можливу силу атаки."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076035005038592
+    m_Localized: "<size=120%>Сила оборони</size>\nУмовне значення, що показує найбільшу можливу силу оборони."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076613047238656
+    m_Localized: "Хід {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51087953270849536
+    m_Localized: "Грабіжники"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088137321103360
+    m_Localized: Краде {r.food}, {r.wood} або {r.stone}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088447590547456
+    m_Localized: "Впливає на ваш острів."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088646325059584
+    m_Localized: "Впливає на інші острови: {a.0}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088772049321984
+    m_Localized: Впливає на всі інші острови.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089746092539904
+    m_Localized: "Хвороба"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089829185896448
+    m_Localized: "50% сусідніх будівель хворіють протягом одного ходу."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089892486332416
+    m_Localized: Блискавка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089943392600064
+    m_Localized: "Спалює кілька клітинок трави."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089978285015040
+    m_Localized: Вогонь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089989337006080
+    m_Localized: Спалює будівлю.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090088645541888
+    m_Localized: "Гроза"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090134409592832
+    m_Localized: "Спалює деякі клітинки трави."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090185898868736
+    m_Localized: Повстання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090231688085504
+    m_Localized: "Забирає 50% {r.military}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090286406975488
+    m_Localized: "Торнадо"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090336109477888
+    m_Localized: "Руйнує будівлю."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090382641086464
+    m_Localized: "Чума"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090418133286912
+    m_Localized: "50% будівель хворіють протягом одного ходу."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090454812475392
+    m_Localized: "Сатанізм"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090513050386432
+    m_Localized: "Перетворює один будинок на вежу чаклуна."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090535754153984
+    m_Localized: "Пірати"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090581736308736
+    m_Localized: "Викрадають 50% {r.wood} {r.stone} і {r.gold}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090609599070208
+    m_Localized: Цунамі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090643338051584
+    m_Localized: "Величезна хвиля, що змиває клітинки та будівлі на своєму шляху."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090686891704320
+    m_Localized: "Метеорит"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090724950818816
+    m_Localized: Не намагайтеся повторити вдома.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51102295567548416
+    m_Localized: "Вартість: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103386812203008
+    m_Localized: "Бракує: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103438557331456
+    m_Localized: "Не досліджено"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103557994332160
+    m_Localized: "Недоступно в демоверсії"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103663434940416
+    m_Localized: "Зберігає: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103828984119296
+    m_Localized: "Дає кубик {o.population}:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104031237652480
+    m_Localized: "Дає: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104118189768704
+    m_Localized: "Відкриває дослідження"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104178113789952
+    m_Localized: "Міцність: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106798983364608
+    m_Localized: "Замок"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106845020045312
+    m_Localized: "Потрібен, щоб правити королівством"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106877387489280
+    m_Localized: "Дім короля"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106990805663744
+    m_Localized: Стіна
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107037895114752
+    m_Localized: "Стіна для захисту від загарбників"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107104135757824
+    m_Localized: "Ферма"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107156153516032
+    m_Localized: "Надійне джерело їжі"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107280724344832
+    m_Localized: "Хатина"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107318921871360
+    m_Localized: "Дім селянина"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107364732059648
+    m_Localized: Церква
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107421350969344
+    m_Localized: Дім для священника
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107476640284672
+    m_Localized: Дім
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107512908431360
+    m_Localized: "Дім міщанина"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107567388246016
+    m_Localized: Казарма
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107626234331136
+    m_Localized: "Дім генерала"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107712137871360
+    m_Localized: "Порт"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107750721273856
+    m_Localized: "Перевозить 8 воїнів {r.military} на кораблі {o.ship}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107778680504320
+    m_Localized: "Єдиний шлях з острова"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107827779026944
+    m_Localized: Університет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107882791518208
+    m_Localized: "Дослідження {o.research} за {r.culture}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108024449941504
+    m_Localized: "Місце знань"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108073410052096
+    m_Localized: Сховище
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108118779838464
+    m_Localized: "Дозволяє прогодувати більше населення"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108171254775808
+    m_Localized: Вартова Вежа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108286736547840
+    m_Localized: Випускає стріли по загарбниках
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108345330974720
+    m_Localized: "Найкраще працює за стінами"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108389358583808
+    m_Localized: "Покращена вартова вежа"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108537530761216
+    m_Localized: "Стріляє по загарбниках"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108566668591104
+    m_Localized: "Найкраще працює за стінами"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108622532526080
+    m_Localized: "Вежа чаклуна"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108724961624064
+    m_Localized: "Дім чаклуна"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108755034783744
+    m_Localized: Шпиталь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108827109703680
+    m_Localized: "Захищає сусідні будівлі та їхніх сусідів від {d.disease} і {d.plague}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108880163454976
+    m_Localized: "Береже здоров'я населення"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108929970814976
+    m_Localized: "Собор"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108969128837120
+    m_Localized: "Дає {r.culture}{r.culture} за кожну працюючу {b.church} і ще {r.culture} за кожну сусідню {b.church}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109017426247680
+    m_Localized: "Місце, де священники узгоджують свою роботу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109087626313728
+    m_Localized: Млин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109141833498624
+    m_Localized: "Дає {r.food}{r.food}{r.food} за кожну сусідню {b.farm}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109170379931648
+    m_Localized: "Джерело їжі, що займає мало місця"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109215208652800
+    m_Localized: "Стрільбище"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109290722902016
+    m_Localized: "Відкриває лучників"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109311560204288
+    m_Localized: "Тут тренуються лучники"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109367965204480
+    m_Localized: Рибацький Човен
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109462936829952
+    m_Localized: "Дає {r.food} за кожну сусідню рибу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109490724093952
+    m_Localized: "Їжа з моря"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109546701275136
+    m_Localized: "Маяк"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109617685676032
+    m_Localized: "Подвоює {r.food} від рибальських човнів у радіусі дії (не сумується)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109661482598400
+    m_Localized: "Світло у темряві"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109705069805568
+    m_Localized: "Лісопилка"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109778218467328
+    m_Localized: "Дає {r.wood} за кожне сусіднє дерево"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109808325181440
+    m_Localized: "Дбайливо використовує ліси"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109846363324416
+    m_Localized: "Каменоломня"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109906887131136
+    m_Localized: "Дає {r.stone} за кожну сусідню скелю"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109925358845952
+    m_Localized: "Дбайливо видобуває камінь"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109993667280896
+    m_Localized: Ринок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110035580960768
+    m_Localized: "Дозволяє купувати {r.food} {r.wood} {r.stone} {r.military} {r.hammer} за {r.gold}\nТакож дозволяє надсилати ресурси іншим гравцям"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110108687679488
+    m_Localized: "Місце, де обмінюють цінності"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110154229432320
+    m_Localized: "Земляний табір"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110198403842048
+    m_Localized: "Розширює простір для будівництва"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110239730319360
+    m_Localized: "Відчайдушний порятунок від цунамі"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110308550459392
+    m_Localized: "Диво світу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110341932924928
+    m_Localized: "Дає перемогу через один хід"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110373570560000
+    m_Localized: "Архітектурна краса"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51111853291651072
+    m_Localized: "Нападник отримує за спалення: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112871731576832
+    m_Localized: "Працює"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112931055812608
+    m_Localized: "Не працює:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727722908663808
+    m_Localized: "Здобич за пограбування: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727976836022272
+    m_Localized: "Дальність: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51728065331642368
+    m_Localized: "Швидкість атаки: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735221569241088
+    m_Localized: "Подвійне очищення"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735348220444672
+    m_Localized: "Очищення клітинок дає вдвічі більше ресурсів."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735397335744512
+    m_Localized: "Покращення вартової вежі"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735480747868160
+    m_Localized: "Дальність вежі: +50%\nШвидкість атаки вежі: +50%"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735537182228480
+    m_Localized: "Тамплієри"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735583596396544
+    m_Localized: "Замінює солдатів на тамплієрів."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735785342418944
+    m_Localized: "Чорнокнижники"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735823065989120
+    m_Localized: "Замінює лучників на чорнокнижників."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735851776000000
+    m_Localized: "Відкрити склад"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735903810535424
+    m_Localized: "Відкриває будівлю складу."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736012002607104
+    m_Localized: "Відкрити каменоломню"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736084572454912
+    m_Localized: "Відкриває будівлю каменоломні."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736116767932416
+    m_Localized: "Відкрити вартову вежу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736173319733248
+    m_Localized: "Відкриває будівлю вартової вежі."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736219620655104
+    m_Localized: "Відкрити вежу чаклуна"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736287878758400
+    m_Localized: "Відкриває будівлю вежі чаклуна."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736325287755776
+    m_Localized: "Відкрити лікарню"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736429008699392
+    m_Localized: "Відкриває будівлю лікарні."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736467172671488
+    m_Localized: "Відкрити ринок"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736507148582912
+    m_Localized: "Відкриває будівлю ринку."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736543337037824
+    m_Localized: "Відкрити собор"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736596709556224
+    m_Localized: "Відкриває будівлю собору."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736651399086080
+    m_Localized: "Відкрити вітряк"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736713869049856
+    m_Localized: "Відкриває будівлю вітряка."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736769389051904
+    m_Localized: "Відкрити стрільбище"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736807351697408
+    m_Localized: "Відкриває будівлю стрільбища."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736854285959168
+    m_Localized: "Відкрити диво світу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736884908572672
+    m_Localized: "Відкриває будівлю дива світу."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736912154771456
+    m_Localized: "Відкрити рибальський човен"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736953368002560
+    m_Localized: "Відкриває рибальський човен."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736978907119616
+    m_Localized: "Відкрити маяк"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737059903324160
+    m_Localized: "Відкриває будівлю маяка."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737087359238144
+    m_Localized: "Відкрити земляний табір"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737129570713600
+    m_Localized: "Відкриває будівлю земляного табору."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737872692330496
+    m_Localized: "Відкрити лісопилку"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737934755446784
+    m_Localized: "Відкриває будівлю лісопилки."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737954443509760
+    m_Localized: "Додатковий кидок"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51738080717225984
+    m_Localized: "Дає ще один перекидок у фазі збору врожаю."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759585492647936
+    m_Localized: "Європа"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759624608727040
+    m_Localized: "Близький Схід"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759666996363264
+    m_Localized: "Вікінги"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759691889557504
+    m_Localized: "Римляни"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760811894554624
+    m_Localized: "Нагорода за вбивство:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760973626916864
+    m_Localized: "Нагорода за вбивство: 2 випадкові"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761353911877632
+    m_Localized: "або"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761731625730048
+    m_Localized: "Шанс парирувати: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761899641159680
+    m_Localized: "Блокування стріл: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761987352444928
+    m_Localized: "Швидкість атаки: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762004037386240
+    m_Localized: "Дальність: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762036299972608
+    m_Localized: "Шкода будівлям: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762934816358400
+    m_Localized: "Вправні стрільці зі смертельною влучністю"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762988989988864
+    m_Localized: "Заможні та впливові члени суспільства"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763034246529024
+    m_Localized: "Майстер стратегії та натхненний ватажок"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763121794236416
+    m_Localized: "Правитель королівства, захисник від ворогів"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763145567551488
+    m_Localized: "Опора сільського господарства, віддані до кінця"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763188672413696
+    m_Localized: "Духовний провідник, що навертає ворогів у свою віру"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763235711533056
+    m_Localized: "Навчені бійці, віддані своїй батьківщині"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763265776304128
+    m_Localized: "Грається з вогнем, на добре чи на лихо"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763305609609216
+    m_Localized: "Святі воїни у важких обладунках"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763347330351104
+    m_Localized: "Майстри темної магії, яких багато хто боїться"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763966493507584
+    m_Localized: "Лучник"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763999204884480
+    m_Localized: "Міщанин"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764031891095552
+    m_Localized: "Генерал"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764059888074752
+    m_Localized: "Король"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764085326528512
+    m_Localized: "Селянин"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764113864572928
+    m_Localized: "Священник"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764140141887488
+    m_Localized: "Солдат"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764168889647104
+    m_Localized: "Чаклун"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764202121117696
+    m_Localized: "Тамплієр"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764232227831808
+    m_Localized: "Чорнокнижник"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765930451189760
+    m_Localized: "Готовий"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767420230221824
+    m_Localized: "Рів. I"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767625855975424
+    m_Localized: "Рів. II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767730965233664
+    m_Localized: "Рів. III"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51815944963670016
+    m_Localized: "Як грати"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816121564839936
+    m_Localized: "Фази гри"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816288594608128
+    m_Localized: "Будівлі"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816412423045120
+    m_Localized: "Лиха"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816620229836800
+    m_Localized: "Загони"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816746247700480
+    m_Localized: "Технології"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817039823814656
+    m_Localized: "<size=200%>Вступ</size>\nНа початку у вас є король і 3 селяни. Вони живуть відповідно в замку та 3 хатинах.\nЩоходу ви кидаєте по одному кубику за кожного жителя: так ви отримуєте ресурси.\nВикористовуйте ресурси, щоб будувати нові домівки й збільшувати населення (а отже, і кількість кубиків). \nНападайте на інших гравців або обороняйтеся від них."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817564984229888
+    m_Localized: "<size=200%>Як перемогти</size>\nПеремогти можна двома способами:\n<size=130%>• Диво світу</size>\nЗбудуйте диво світу та захистіть його.\n<size=130%>• Військова перемога</size>\nСпаліть замки всіх інших гравців."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817666658353152
+    m_Localized: "<size=200%>Фази гри</size>\nКожен раунд складається з чотирьох фаз:\n• Збір врожаю: збирайте ресурси за допомогою кубиків і будівель.\n• Лиха: насилайте або отримуйте лиха залежно від граней кубиків із черепами.\n• Будівництво: зводьте нові будівлі, щоб збільшити виробництво й відкрити нові технології.\n• Бій: відправляйте армії в напад і захищайтеся від інших гравців."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817928735244288
+    m_Localized: "<size=200%>Збір врожаю</size>\nДомівки з жителями дають кубики ресурсів і потребують їжі. \nВи отримуєте ресурси за кубиками своїх жителів і від деяких будівель. \nУ вас є два перекидання: можна перекинути всі кубики або частину з них. \nЯкщо випав череп, цей кубик більше не можна перекинути."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818160340516864
+    m_Localized: "<size=200%>Лиха</size>\nЗалежно від кількості ваших черепів ви насилаєте або отримуєте лиха.\n\nЛиха дозволяють нападати на інших опосередковано, але можуть обернутися проти вас, якщо надто покладатися на удачу.\nЛіворуч — лиха, що впливають на вас, а праворуч — лиха, що впливають на інших гравців."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818408643313664
+    m_Localized: "<size=200%>Будівництво</size>\nЗводьте нові будівлі та домівки для жителів, щоб покращити \nсвій острів і виробництво. \nДеякі будівлі відкривають інші будівлі, а також нові технології.\nДиво світу дає перемогу, якщо ви зможете його захистити.\nКожна будівля має вартість. \nДля будівництва потрібні ресурси й один молоток."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818612763312128
+    m_Localized: "<size=200%>Бій</size>\nЗі своєю армією ви можете нападати на інші острови й захищатися від нападів. \nОберіть будівлю, яку хочете атакувати, кількість нападників, а потім узбережжя, де висадиться ваша армія. (Можна нападати на кілька островів одночасно.) \nРешта армії захищає вас від нападів. \nПід час нападу оборонці виходять із замку та казарм (порівну з кожного)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818862785773568
+    m_Localized: "<size=200%>Домівки жителів (кубики ресурсів)</size>\nБудівлі для жителів називаються «домівками». Кожна домівка належить певному жителю, якого треба годувати у фазі збору врожаю й берегти від хвороб. Домівки дають кубики ресурсів, які кидають щоходу. Гравці можуть будувати нові домівки, щоб збільшити виробництво ресурсів. Домівки потрібні для розвитку виробництва й відкриття нових будівель і технологій."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819012119773184
+    m_Localized: "<size=200%>Оборонні будівлі</size>\nВартові вежі та стіни добре захищають від нападів. Вартові вежі можна покращити, щоб посилити оборону. Ці будівлі вкрай важливі для захисту королівства від ворожих атак, і їх треба розміщувати з розумом, щоб вони діяли якнайкраще."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819141736349696
+    m_Localized: "<size=200%>Будівлі з ефектом сусідства</size> \nДеякі будівлі впливають на сусідні: лікарня захищає сусідні будівлі від хвороб, собор дає культуру за кожну сусідню церкву, а вітряк додає їжу за кожну сусідню ферму. Розміщуйте ці будівлі з розумом, щоб вони найкраще впливали на ваше королівство."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819328030556160
+    m_Localized: "<size=200%>Інші будівлі</size> \nНасамкінець є кілька особливих будівель для різних цілей. Склад дозволяє накопичувати ресурси, а ринок — торгувати ними. Порт дає змогу нападати на інші острови, відправляючи кораблі. Університет відкриває другий рівень технологій, а диво світу дає миттєву перемогу, якщо його вдасться захистити."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819674735919104
+    m_Localized: "<size=200%>Термометр</size>\nТермометр заповнюється з кожним черепом, зібраним від останніх лих.\nЗалежно від кількості ваших черепів ви насилаєте або отримуєте лиха.\n\nЛиха дозволяють нападати на інших опосередковано, але можуть обернутися проти вас, якщо надто покладатися на удачу.\nЛіворуч — лиха, що впливають на вас, а праворуч — лиха, що впливають на інших гравців."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820586296590336
+    m_Localized: "<size=200%>Жителі</size>\nВони дають вам кубики залежно від своєї домівки. \nУ бою жителі стають оборонцями. Але їх треба годувати щоходу, щоб вони могли захищати поселення, а їхні кубики залишалися активними."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820723769098240
+    m_Localized: "<size=200%>Солдати</size>\nСолдатів можна відправити на інші острови, щоб напасти на інших гравців. Вони також можуть залишитися вдома й захищати острів від загарбників."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820983119691776
+    m_Localized: "<size=200%>Університет</size>\nУ своєму університеті ви відкриваєте покращення. Вони дають цивілізації постійні переваги: кращу оборону, ефективніше виробництво ресурсів та інше.\nУніверситет витрачає очки культури, щоб відкривати покращення."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51821168294019072
+    m_Localized: "Правила"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829225455534080
+    m_Localized: "Дає"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829588904558592
+    m_Localized: "Перекинути {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831098203881472
+    m_Localized: "ЗАЛИШИТИ"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831181280460800
+    m_Localized: "КИНУТИ"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831805166403584
+    m_Localized: "Склад корабля"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51832211254722560
+    m_Localized: "Доступно"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833423781871616
+    m_Localized: "Немає доступного корабля"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833565754867712
+    m_Localized: "Немає доступних загонів\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833602719268864
+    m_Localized: "Оберіть будівлю для атаки"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833632859537408
+    m_Localized: "Обрана будівля на дружньому острові"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833682838863872
+    m_Localized: "Оберіть клітинку для висадки"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833736836333568
+    m_Localized: "Обрана будівля на іншому острові"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833824467927040
+    m_Localized: "З цієї клітинки не можна висадитися"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833881900531712
+    m_Localized: "Натисніть, щоб атакувати обрану будівлю з цієї клітинки"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835034822426624
+    m_Localized: "Збір врожаю"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835085669974016
+    m_Localized: "Лиха"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835139650666496
+    m_Localized: "Будівництво"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835245678477312
+    m_Localized: "Бій"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193591157342208
+    m_Localized: "Повернути"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193645427441664
+    m_Localized: "Віддзеркалити"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193671801225216
+    m_Localized: "Скасувати"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193704256749568
+    m_Localized: "Продовжити розміщення"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197239681728512
+    m_Localized: "Їжа {r.food} потрібна, щоб годувати населення {o.population}.\nКожному жителю щоходу потрібна одна їжа, щоб його кубик був активним\nі давав ресурси."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197547208097792
+    m_Localized: "Деревина {r.wood} — будівельний матеріал."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197602660990976
+    m_Localized: "Камінь {r.stone} — будівельний матеріал."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197684940652544
+    m_Localized: "Солдатів {r.military} можна відправити {o.ship} нападати на інші острови\n(грабувати будівлі або навіть зруйнувати замок).\nВони також можуть залишитися й захищати свій острів."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197786849656832
+    m_Localized: "Населення {o.population} — це загальна кількість домівок\n({b.castle} + {b.cottage} + {b.house} + {b.church} + {b.barracks} + {b.sorcerer-tower}).\nВоно дорівнює кількості {r.food}, яку з'їдають щоходу.\nКожна домівка дає кубик."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197897361178624
+    m_Localized: "Інструменти {r.hammer} потрібні для дій у фазі будівництва\n(будівництво {b.cottage}, очищення {o.clean-tile}, ремонт {r.hammer}, спалення {d.fire})."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197958400884736
+    m_Localized: "Золото {r.gold} — будівельний матеріал."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53198048263847936
+    m_Localized: "Культуру {r.culture} можна витрачати на дослідження {o.research} в університеті {b.university}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65930869457731584
+    m_Localized: "Колекція цивілізацій"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66337008699752448
+    m_Localized: "Обмеження частоти кадрів"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66345867388567552
+    m_Localized: "Вертикальна синхронізація"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66349979656175616
+    m_Localized: "Інтерфейс"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350276856168448
+    m_Localized: "Мова"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350376420556800
+    m_Localized: "Як у Steam"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350472537227264
+    m_Localized: "Англійська"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350560374341632
+    m_Localized: "Французька"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350601541435392
+    m_Localized: "Китайська (спрощена)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350683309391872
+    m_Localized: "Російська"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66352774669058048
+    m_Localized: "Дослідження"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73178715974189056
+    m_Localized: "Немає доступного університету"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85875426132647936
+    m_Localized: "Доступно наступного ходу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96799069489512448
+    m_Localized: "Українська"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86995992847736832
+    m_Localized: "Команда {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94155913670320128
+    m_Localized: "Команди"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101746089597779968
+    m_Localized: "Приєднатися"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071534330265600
+    m_Localized: "Ритуали"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071598696054784
+    m_Localized: "Щоходу насилає {r.disaster} за кожну {b.sorcerer-tower} на кожного суперника."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073206595076096
+    m_Localized: "Вигідна торгівля"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073263964766208
+    m_Localized: "Отримуйте +100% ресурсів під час купівлі на {b.market}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073927046479872
+    m_Localized: "Місткі трюми"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073990602768384
+    m_Localized: "Кораблі перевозять на 100% більше {r.military}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089013806972928
+    m_Localized: "перемагає через {a.0} ходи(ів)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089237451456512
+    m_Localized: "перемагає наприкінці ходу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105091288151539712
+    m_Localized: "Замало складів {b.storage}, щоб зберігати їжу {r.food} для всіх {o.population}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105092465287151616
+    m_Localized: "Будівля тут поширюватиме хворобу {d.disease}, коли випаде лихо «хвороба» {r.disaster}.\nПодумайте також про лікарню {b.hospital}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105093734936526848
+    m_Localized: "Після очищення цієї клітинки у вас може стати стільки {r.disaster}, що {d.meteorite} гарантований."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094557330489344
+    m_Localized: "Залишитися останнім"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094655099715584
+    m_Localized: "Переможено суперників: {a.0}/{a.1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095402012983296
+    m_Localized: "Потрібно збудувати диво світу: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095460527718400
+    m_Localized: "Перемога наприкінці ходу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095535177940992
+    m_Localized: "Бракує: {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095585786413056
+    m_Localized: "Можна будувати"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095600445505536
+    m_Localized: "Не працює"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095822970109952
+    m_Localized: "Перемога через {a.0} ходи(ів)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106022309478400
+    m_Localized: "Військова перемога"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106344033566720
+    m_Localized: "Перемога дивом світу"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105114592946077696
+    m_Localized: "Переможіть, щоб отримати {a.0}{r.gold}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115030613311488
+    m_Localized: "Ви впевнені, що хочете вийти з гри?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115440061267968
+    m_Localized: "Збудуйте {r.hammer} {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115551344541696
+    m_Localized: "Натисніть {a.0} або клацніть {o.scoreboard}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115607351083008
+    m_Localized: "Знищіть {r.military} {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115714838511616
+    m_Localized: "Атакуйте {r.military} будівлю"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115802944061440
+    m_Localized: "Дослідіть {r.culture} {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115880391884800
+    m_Localized: "Отримайте {a.0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116030321475584
+    m_Localized: "Крок виконано"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116408307957760
+    m_Localized: "Ласкаво просимо до навчання!\nПокрокові завдання — праворуч унизу.\nКнопка {o.question-mark} праворуч угорі відкриває правила."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116550171901952
+    m_Localized: "Бракує {a.0}{r.food}, щоб прогодувати {a.1}{o.population}.\nТому {a.2} домівок та їхні кубики будуть недоступні один хід."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121856096485376
+    m_Localized: "Початкові будівлі"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121936056696832
+    m_Localized: "Більше кубиків"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122001429118976
+    m_Localized: "Стабільне постачання їжі"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122065522278400
+    m_Localized: "Культура"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122181125685248
+    m_Localized: "Стежте за суперниками"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122256413442048
+    m_Localized: "Військо"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122317776109568
+    m_Localized: "Напад"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122364379021312
+    m_Localized: "Дослідження"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122389528068096
+    m_Localized: "Перемога над усіма суперниками"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122912339673088
+    m_Localized: "Більше не показувати"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123237024940032
+    m_Localized: "Скасувати"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123368889663488
+    m_Localized: "Все одно зробити"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123469108363264
+    m_Localized: "Зрозуміло"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105426943910002688
+    m_Localized: "Ви збудували {b.university}. З наступного ходу ви зможете досліджувати в ньому технології {o.research}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105427746108391424
+    m_Localized: "Щоб напасти {r.military}, оберіть будівлю на іншому острові й поставте кораблі {o.ship} біля берега для висадки."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105428978327797760
+    m_Localized: "У домівках {b.cottage} живуть жителі {o.population}, кожен з яких дає кубик.\nКубики дають ресурси.\nЩоб перекинути кубики, клацніть по них, щоб перенести в зону перекидання, і натисніть «Перекинути»."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105429026256109568
+    m_Localized: "Деякі грані кубиків дають череп {r.disaster}. Черепи накопичуються в термометрі лих і призводять до неприємних подій для вас або інших гравців."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105742422541254656
+    m_Localized: "Натисніть «Готовий», щоб перейти до фази бою"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757495238246400
+    m_Localized: "Кілька метеоритів"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757564721086464
+    m_Localized: "Лиха"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107589199078801408
+    m_Localized: "Під час нападу на інші острови за кожного вбитого жителя й кожну зруйновану будівлю ви отримуєте ресурси. Відкрийте табло {o.scoreboard}, щоб побачити підсумки боїв."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111603698924437504
+    m_Localized: "Майя"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114144976513974272
+    m_Localized: "<size=130%>Очистити клітинку<size=100%>\nВартість: {a.0}\nПрибирає каміння, дерева, випалену землю, лаву або рештки будівель."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145126527451136
+    m_Localized: "<size=130%>Дослідження<size=100%>\nВ університеті можна досліджувати технології."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145262179631104
+    m_Localized: "<size=130%>Відремонтувати будівлю<size=100%>\nВартість: {a.0}\nВідновлює {a.1} міцності пошкодженої будівлі."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145402869170176
+    m_Localized: "<size=130%>Спалити будівлю<size=100%>\nВартість: {a.0}\nСпалює будівлю, залишаючи рештки."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122137639070646272
+    m_Localized: "Німецька"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

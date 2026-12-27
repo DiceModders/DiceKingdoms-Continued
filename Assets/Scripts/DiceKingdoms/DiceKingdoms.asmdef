@@ -1,0 +1,21 @@
+{
+  "name": "DiceKingdoms",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.Localization",
+    "Unity.Mathematics",
+    "MLAPI.Runtime",
+    "Utility",
+    "CommandTerminal",
+    "Unity.InputSystem",
+    "Fivemid.FiveSteam",
+    "Fivemid.FiveTime",
+    "Unity.ResourceManager",
+    "Unity.TextMeshPro",
+    "Unity.Collections",
+    "Utility.SoftFloat",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.Burst"
+  ],
+  "allowUnsafeCode": true
+}

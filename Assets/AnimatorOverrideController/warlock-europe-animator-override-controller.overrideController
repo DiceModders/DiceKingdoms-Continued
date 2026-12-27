@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: warlock-europe-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 80283966b24248e418876df4f4d0b045, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c0c8fcc38f871984d91b56423b545d5e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 425f2f17fd4939d40800f9cb767f6bd6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4d4aff3090c909347a9d05d2245eb360, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9ea15d4bf2e48b547ab79bffb12c3cfa, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 028ebc67e4efff44c9ca9148f3cdb4a5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5eb7fb747d27664429c6fa237f8a5ab4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf24256f80f67ec4e94a778a3da0c3bc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ef1f262f91c406f4d9e8ffb65e4846c5, type: 2}

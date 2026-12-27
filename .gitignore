@@ -1,0 +1,44 @@
+# Unity: made again on every computer
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/[Bb]uilds/
+
+# Written by every build of the localization tables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/link.xml*
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa.meta
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa/
+
+# Settings the game writes when it runs in the editor
+/GameSettings/
+/custom-build-orders.txt
+/steam_appid.txt
+
+# Valve's library: only in the finished game, see README.md
+/Assets/Plugins/x86_64/steam_api64.dll*
+
+# Visual Studio, Rider, VS Code
+/.vs/
+/.idea/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+
+# Rests
+*.log
+*.pdb
+*.pdb.meta
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db

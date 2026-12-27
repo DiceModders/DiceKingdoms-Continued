@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: sorcerer-maya-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 80283966b24248e418876df4f4d0b045, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c0c8fcc38f871984d91b56423b545d5e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3e817068337f66243b142ba84f4b356e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4d4aff3090c909347a9d05d2245eb360, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3e69f04f76e153845ae75029526f172a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 028ebc67e4efff44c9ca9148f3cdb4a5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fb9984e2a7c105d47842b0b5fdbedc6b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf24256f80f67ec4e94a778a3da0c3bc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 683074945e06b1e448a2074af65f4ebd, type: 2}

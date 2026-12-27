@@ -1,0 +1,409 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fcc376e0318d7d46a4bbc4723a32b98, type: 3}
+  m_Name: ModSkins
+  m_EditorClassIdentifier: DiceKingdoms::DiceKingdoms.Mods.ModSkins
+  entries:
+  - original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Archery Range Viking
+  - original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Barracks Viking
+  - original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Castle Viking
+  - original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Cathedral Viking
+  - original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Church Viking
+  - original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Cottage Viking
+  - original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Dock Viking
+  - original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Farm Viking
+  - original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Guard Tower Viking
+  - original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Guard Tower Up Viking
+  - original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Hospital Viking
+  - original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/House Viking
+  - original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Lumber Camp Viking
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Market Viking
+  - original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Sorcerer Tower Viking
+  - original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Stone Quarry Viking
+  - original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Storage Viking
+  - original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/University Viking
+  - original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Wall Viking
+  - original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Windmill Viking
+  - original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Wonder Viking
+  - original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Fishing Ship Viking
+  - original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Lighthouse Viking
+  - original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Land Camp Viking
+  - original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Archer Viking
+  - original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Bourgeois Viking
+  - original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/General Viking
+  - original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/King Viking
+  - original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Peasant Viking
+  - original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Priest Viking
+  - original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Soldier Viking
+  - original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Sorcerer Viking
+  - original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Templar Viking
+  - original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Warlock Viking
+  - original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 3}
+    civilization: 78
+    variant: 
+    skin: BuiltInMods/Looks/Japan/Prefabs/Ship Viking
+  - original: {fileID: 1709254077376921, guid: c70948b56ca7c294ea0d55aa391b4dde, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Archery Range Europe
+  - original: {fileID: 1709254077376921, guid: fd2d0cc570da6a1438da06ad81dcd3ee, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Barracks Europe
+  - original: {fileID: 1709254077376921, guid: 6c26213380975bf44b372bc914ed6ee0, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Castle Europe
+  - original: {fileID: 1709254077376921, guid: f1b47ccc15a7996458d2db7a1839c0ad, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Cathedral Europe
+  - original: {fileID: 1709254077376921, guid: 47616d0cd0308ee46a2008b8c9ac821d, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Church Europe
+  - original: {fileID: 1709254077376921, guid: 5206e61c8f678944d8b4268e69c3cc9c, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Cottage Europe
+  - original: {fileID: 1709254077376921, guid: 01b56cb61eca16a4385d634d1b7b6a5e, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Dock Europe
+  - original: {fileID: 1709254077376921, guid: 7e1eecf34c865ee408e69c974b3d7758, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Farm Europe
+  - original: {fileID: 1709254077376921, guid: 2b97071d881fd6344beb53aefaa15e4d, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Guard Tower Europe
+  - original: {fileID: 1709254077376921, guid: e6032e6dee3b91e4f9b49364c7b19f93, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Guard Tower Up Europe
+  - original: {fileID: 1709254077376921, guid: b82aeb370918e544c85c83946a2be4a2, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Hospital Europe
+  - original: {fileID: 1709254077376921, guid: 05794ac91fc112444b53ebe169df5170, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/House Europe
+  - original: {fileID: 1709254077376921, guid: b4b9aa99484280748bbe931c0f68bf16, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Lumber Camp Europe
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Market Europe
+  - original: {fileID: 1709254077376921, guid: c49092ca522a4d449ac0ac1e6a1eaefc, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Sorcerer Tower Europe
+  - original: {fileID: 1709254077376921, guid: 75cfde4f57706a64b8a8ab27f6eb89c0, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Stone Quarry Europe
+  - original: {fileID: 1709254077376921, guid: 3f513f9569ece3a4b943e97a3f2a4996, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Storage Europe
+  - original: {fileID: 1709254077376921, guid: 23c05c8e2251d2246bac82573d0fe6a4, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/University Europe
+  - original: {fileID: 1709254077376921, guid: b2bea34296ab71d41a34978a04d2da7d, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Wall Europe
+  - original: {fileID: 1709254077376921, guid: bde625f6d4379ed44ad46a0b00b29454, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Windmill Europe
+  - original: {fileID: 1709254077376921, guid: d8a85dfe0a14b8e4497f05c1c5e6fa7b, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Wonder Europe
+  - original: {fileID: 1709254077376921, guid: 517bc12397150e84c9028df7e05674da, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Fishing Ship Europe
+  - original: {fileID: 1709254077376921, guid: a6f0e12c602eedd4fbe91e3c80bce93e, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Lighthouse Europe
+  - original: {fileID: 1709254077376921, guid: f3057f6290aeba848811ed2c73e50146, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Land Camp Europe
+  - original: {fileID: 1709254077376921, guid: e7058884fd7562c4991f264e7772c2b9, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Archer Europe
+  - original: {fileID: 1709254077376921, guid: cbfca9d2d807eae4ead03c59afba409b, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Bourgeois Europe
+  - original: {fileID: 1709254077376921, guid: 6dbc1bcd7dd03b0498fdf4be861c4c80, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/General Europe
+  - original: {fileID: 1709254077376921, guid: 5dce397523559b94597dec3cba1609b7, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/King Europe
+  - original: {fileID: 1709254077376921, guid: 41be1e064634343478f95157694e361a, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Peasant Europe
+  - original: {fileID: 1709254077376921, guid: 77aa557001e958349bfeb197b8f5f333, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Priest Europe
+  - original: {fileID: 1709254077376921, guid: 0723bc506abd9d146ab57cc8b92d7766, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Soldier Europe
+  - original: {fileID: 1709254077376921, guid: c112cbea1e376c649aaae3c2a8e42511, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Sorcerer Europe
+  - original: {fileID: 1709254077376921, guid: 5678024655afef64abf2bec7afb18f9a, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Templar Europe
+  - original: {fileID: 1709254077376921, guid: 1df35aea9e50da5448fae3184be82982, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Warlock Europe
+  - original: {fileID: 1709254077376921, guid: 746d2c58da0d5e84eb6e478cdd7c951b, type: 3}
+    civilization: 0
+    variant: reskin
+    skin: BuiltInMods/Looks/EuropeReskin/Prefabs/Ship Europe
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 0
+    variant: casino
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-europe
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 1
+    variant: casino
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-middle-east
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 2
+    variant: casino
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-viking
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 3
+    variant: casino
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-ancient
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 4
+    variant: casino
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-maya
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 78
+    variant: casino
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-japan
+  - original: {fileID: 1709254077376921, guid: bc9954390510e1e4f8bb8464a58e5f3a, type: 3}
+    civilization: 0
+    variant: casino-reskin
+    skin: BuiltInMods/Looks/Casino/Prefabs/casino-reskin
+  palettes:
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: 7354eaa525f84ba44a2838f155053fba, type: 3}
+    copy: {fileID: 2800000, guid: 0fbcbf5815d06034aaf7bdea0ac0a865, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: 7354eaa525f84ba44a2838f155053fba, type: 3}
+    copy: {fileID: 2800000, guid: 7b1a6ba3643cec64594c7b120902cb7a, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: 7354eaa525f84ba44a2838f155053fba, type: 3}
+    copy: {fileID: 2800000, guid: 42febd3382735b744a166e4f13e20ef7, type: 3}
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: 0ada963afcd479148b513b67a258dcdf, type: 3}
+    copy: {fileID: 2800000, guid: bfd78401a5623394d95215031a261f94, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: 0ada963afcd479148b513b67a258dcdf, type: 3}
+    copy: {fileID: 2800000, guid: e2b4b161131f6da4f8758a51cd52aa97, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: 0ada963afcd479148b513b67a258dcdf, type: 3}
+    copy: {fileID: 2800000, guid: bb9b06b49a27cdf459e7ac82633d3a76, type: 3}
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: 806a15686eb65844c9c1ea3be0689b23, type: 3}
+    copy: {fileID: 2800000, guid: e6dbc42c69ad5b1479743fcdf794e39e, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: 806a15686eb65844c9c1ea3be0689b23, type: 3}
+    copy: {fileID: 2800000, guid: a4b32ac1676091b4d82e92417251abd3, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: 806a15686eb65844c9c1ea3be0689b23, type: 3}
+    copy: {fileID: 2800000, guid: 0ddedfd288445964e9ddb6242c7e8e01, type: 3}
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: 04dde9575a8f12445bdad12d096ebc98, type: 3}
+    copy: {fileID: 2800000, guid: 0db9fbe06fd96294d8a8f5040bdb5afb, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: 04dde9575a8f12445bdad12d096ebc98, type: 3}
+    copy: {fileID: 2800000, guid: 4777967efe649424c85cab6f568f7cc3, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: 04dde9575a8f12445bdad12d096ebc98, type: 3}
+    copy: {fileID: 2800000, guid: b43de7832d8ef8b4fa58afaf2d59d7c3, type: 3}
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: b58de27ef21c7ce4785d221adbdc227c, type: 3}
+    copy: {fileID: 2800000, guid: ac6041a159c87e94a87cca9df9fb98aa, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: b58de27ef21c7ce4785d221adbdc227c, type: 3}
+    copy: {fileID: 2800000, guid: 6f234ca3470813c4092c7fdb1085c834, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: b58de27ef21c7ce4785d221adbdc227c, type: 3}
+    copy: {fileID: 2800000, guid: d48132aa30651f1439312cdbff28cd38, type: 3}
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: 60ccea84cc9db5d4fbcffff19227d321, type: 3}
+    copy: {fileID: 2800000, guid: 0f4618def48239d4e96fa2455c4f378c, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: 60ccea84cc9db5d4fbcffff19227d321, type: 3}
+    copy: {fileID: 2800000, guid: bb21bbbc0a91f0b4ebaf67d6bdae34bf, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: 60ccea84cc9db5d4fbcffff19227d321, type: 3}
+    copy: {fileID: 2800000, guid: 86e5978de8c1ec644a5217fed0a5a7d2, type: 3}
+  - civilization: 78
+    set: g
+    source: {fileID: 2800000, guid: baed2a6c35454fc4cbac359a08f5d8f0, type: 3}
+    copy: {fileID: 2800000, guid: 418fdc1e7f5c7224fadef46d84d1d060, type: 3}
+  - civilization: 78
+    set: n
+    source: {fileID: 2800000, guid: baed2a6c35454fc4cbac359a08f5d8f0, type: 3}
+    copy: {fileID: 2800000, guid: a6e415b5172a00041ae4ba77f98a2165, type: 3}
+  - civilization: 78
+    set: h
+    source: {fileID: 2800000, guid: baed2a6c35454fc4cbac359a08f5d8f0, type: 3}
+    copy: {fileID: 2800000, guid: 8e113c5b26b8a4e4fa32a29e3d57fd3c, type: 3}
+  textSprites: BuiltInMods/Looks/BuiltInMods Text

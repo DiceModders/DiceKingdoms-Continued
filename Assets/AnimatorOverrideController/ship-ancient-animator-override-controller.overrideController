@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ship-ancient-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 23e17625fa74dd74f912e7bfc8172230, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 80134a67339466242b1e4c47b8606cd7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fa17b41a1d0c7984ea3b20c08fb63cab, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c1eacb81ba65aec4786fea6afc64503c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 71121ffe74b4a0245a2539791b137741, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 967bf0846fd751b429aa40ff024c5fca, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 267b9dc95fa81364eb76b27b017aecd1, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f82e0d7372be5b041bf25b3238238808, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 96d62821cb80361479ed10547867bc51, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b19b038b0a58c994fa9184598500b2d5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: eff450561f28c514587a836836bac19a, type: 2}

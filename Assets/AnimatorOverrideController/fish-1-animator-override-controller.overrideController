@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: fish-1-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: baededc6dde44564aa45aa849e7fbe1e, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 59d16599c7bfff54eb3826cf7d3a9b2d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8955be7cbd52b0943a90a8e5ca36cb79, type: 2}

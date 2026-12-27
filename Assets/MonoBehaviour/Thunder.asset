@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Thunder
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 6169b5b99d29fc44fa13c8ab39d99314, type: 3}
+  - {fileID: 8300000, guid: 770227fdb6169a548b882323463943bc, type: 3}
+  - {fileID: 8300000, guid: 975b63715e7775d42824e3a6bef78cea, type: 3}
+  mixerGroup: {fileID: 24300000, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 0.1
+  maxVolume: 0.2
+  minPitch: 0.8
+  maxPitch: 1.2
+  loop: 0

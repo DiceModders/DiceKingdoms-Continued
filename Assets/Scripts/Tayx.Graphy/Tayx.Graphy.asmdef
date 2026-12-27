@@ -1,0 +1,8 @@
+{
+  "name": "Tayx.Graphy",
+  "references": [
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

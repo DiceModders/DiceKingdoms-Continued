@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: peasant-europe-animator-override-controller
+  m_Controller: {fileID: 9100000, guid: 80283966b24248e418876df4f4d0b045, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c0c8fcc38f871984d91b56423b545d5e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cf5b184d663cae04fbaec4e3f2aacdf2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4d4aff3090c909347a9d05d2245eb360, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8b36e023939f9ec49954271f34aeb6dd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 028ebc67e4efff44c9ca9148f3cdb4a5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bd7a2c4d86d5d5745988ade71a2512c5, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf24256f80f67ec4e94a778a3da0c3bc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2142802e1ea8fd948a205337a44ac5b4, type: 2}

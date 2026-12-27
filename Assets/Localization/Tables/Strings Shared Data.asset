@@ -1,0 +1,1717 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Strings Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Strings
+  m_TableCollectionNameGuidString: 37fcc80dd3789f84eadfdaf584c2a5fa
+  m_Entries:
+  - m_Id: 5458229354496
+    m_Key: main-menu.left-buttons.training
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768918228992
+    m_Key: main-menu.left-buttons.training.recommend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7744989061120
+    m_Key: main-menu.left-buttons.rule-book
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7924836622336
+    m_Key: main-menu.left-buttons.quick-match
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8011985870848
+    m_Key: main-menu.left-buttons.single-player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8129980030976
+    m_Key: main-menu.left-buttons.custom-game
+    m_Metadata:
+      m_Items:
+      - rid: 3649387425819263013
+  - m_Id: 289022636351488
+    m_Key: main-menu.left-buttons.quick-match.stop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289032954339328
+    m_Key: main-menu.left-buttons.quick-match.players-in-queue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325145576235008
+    m_Key: main-menu.left-buttons.custom-game.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325553514242048
+    m_Key: main-menu.left-buttons.custom-game.create
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325777842397184
+    m_Key: main-menu.left-buttons.custom-game.join-friend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326064464355328
+    m_Key: main-menu.left-buttons.custom-game.code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326263114981376
+    m_Key: main-menu.left-buttons.custom-game.join-code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329651496050688
+    m_Key: main-menu.friends.in-lobby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329723608719360
+    m_Key: main-menu.friends.in-game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329779179053056
+    m_Key: main-menu.friends.online
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330609462501376
+    m_Key: main-menu.matchmaking.fill-ai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331692926722048
+    m_Key: main-menu.matchmaking.start-anyways
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332494365941760
+    m_Key: main-menu.matchmaking.searching
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332566663159808
+    m_Key: main-menu.matchmaking.starting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356563685629952
+    m_Key: friend.ai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356586762690560
+    m_Key: friend.rich-presence.main-menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357001298337792
+    m_Key: friend.rich-presence.searching
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357061566291968
+    m_Key: friend.rich-presence.in-lobby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357159163551744
+    m_Key: friend.rich-presence.in-game.turn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357334321881088
+    m_Key: friend.rich-presence.in-game.game-type.solo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357663360835584
+    m_Key: friend.rich-presence.in-game.game-type.training
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357692792266752
+    m_Key: friend.rich-presence.in-game.game-type.quick-match
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357730738135040
+    m_Key: friend.rich-presence.in-game.game-type.custom-game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359110504767488
+    m_Key: friend.state.offline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359175248044032
+    m_Key: friend.state.online
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359235021070336
+    m_Key: friend.state.busy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359253450842112
+    m_Key: friend.state.away
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359303560192000
+    m_Key: friend.state.snooze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359345964605440
+    m_Key: "friend.state.other\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672326601588736
+    m_Key: settings.video.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672671385960448
+    m_Key: settings.audio.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672754680643584
+    m_Key: settings.input.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672859206893568
+    m_Key: settings.game.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675019265064960
+    m_Key: settings.video.header.quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675080657092608
+    m_Key: settings.video.setting.quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675138718842880
+    m_Key: settings.video.header.screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675223032741888
+    m_Key: settings.video.setting.fullscreen-mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675315705888768
+    m_Key: settings.video.setting.resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675484128165888
+    m_Key: settings.audio.header.volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675578265124864
+    m_Key: settings.audio.setting.main
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675616924024832
+    m_Key: settings.audio.setting.effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675657608773632
+    m_Key: settings.audio.setting.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675690383065088
+    m_Key: settings.audio.setting.ambient
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675741725540352
+    m_Key: settings.audio.setting.interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676177597612032
+    m_Key: settings.input.header.camera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676229221105664
+    m_Key: settings.input.setting.move-up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676262859423744
+    m_Key: settings.input.setting.move-left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676292618010624
+    m_Key: settings.input.setting.move-down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676317192437760
+    m_Key: settings.input.setting.move-right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676382061543424
+    m_Key: settings.input.setting.grab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676433479516160
+    m_Key: settings.input.header.building
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676468514537472
+    m_Key: settings.input.setting.rotate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676510998642688
+    m_Key: settings.input.setting.keep-placing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676554946560000
+    m_Key: settings.input.setting.cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676590803664896
+    m_Key: settings.input.header.interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676621430472704
+    m_Key: settings.input.setting.scoreboard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679645049700352
+    m_Key: settings.values.Quality.HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680306936037376
+    m_Key: settings.values.Quality.LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680365551435776
+    m_Key: settings.values.FullScreenMode.BORDERLESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680530597298176
+    m_Key: settings.values.FullScreenMode.WINDOWED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680575258247168
+    m_Key: settings.values.FullScreenMode.EXCLUSIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071103476260864
+    m_Key: main-menu.left-buttons.quick-match.daily-reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5763471824306176
+    m_Key: main-menu.store.confirm-gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937029723832320
+    m_Key: settings.lobby.header.lobby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937146153517056
+    m_Key: settings.lobby.header.timer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937186024570880
+    m_Key: settings.lobby.header.victory-conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937228449955840
+    m_Key: settings.lobby.setting.join-by-code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937292417286144
+    m_Key: settings.lobby.setting.timer-speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937552040509440
+    m_Key: settings.lobby.setting.victory-culture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937598706335744
+    m_Key: settings.lobby.setting.victory-wonder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937769255124992
+    m_Key: settings.values.TimerSpeed.FAST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937824313753600
+    m_Key: settings.values.TimerSpeed.SLOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937844387692544
+    m_Key: settings.values.TimerSpeed.UNLIMITED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7961007884517376
+    m_Key: main-menu.store.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10877044590297088
+    m_Key: settings.input.setting.mirror
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51019423330516992
+    m_Key: modal.close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070410992828416
+    m_Key: start-game.invite-friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070905501270016
+    m_Key: start-game.add-ai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071101756948480
+    m_Key: start-game.start-game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071408788389888
+    m_Key: start-game.ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073035977015296
+    m_Key: ai.difficulty.PASSIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073372351807488
+    m_Key: ai.difficulty.PEASANT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073406019485696
+    m_Key: ai.difficulty.BOURGEOIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073449891905536
+    m_Key: ai.difficulty.GENERAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073522587582464
+    m_Key: ai.difficulty.KING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073526836412416
+    m_Key: ai.difficulty.SORCERER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073913639321600
+    m_Key: player.color.Orange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073960359673856
+    m_Key: player.color.Blue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073995818319872
+    m_Key: player.color.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074030022868992
+    m_Key: player.color.Red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074064617488384
+    m_Key: player.color.Purple
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074093742735360
+    m_Key: player.color.Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074118384271360
+    m_Key: player.color.Pink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074141989814272
+    m_Key: player.color.Cyan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074205546102784
+    m_Key: player.color.Brown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074231953440768
+    m_Key: player.color.Carribean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074269261774848
+    m_Key: player.color.Grey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074292393361408
+    m_Key: player.color.Ivory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51075674533969920
+    m_Key: player-summary.attack-power.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076035005038592
+    m_Key: player-summary.defense-power.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076613047238656
+    m_Key: timer.turn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51087953270849536
+    m_Key: disaster.robbers.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088137321103360
+    m_Key: disaster.robbers.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088447590547456
+    m_Key: disaster.affects-self
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088646325059584
+    m_Key: disaster.affects-other
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088772049321984
+    m_Key: disaster.affects-all-other
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089746092539904
+    m_Key: disaster.disease.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089829185896448
+    m_Key: disaster.disease.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089892486332416
+    m_Key: disaster.lightning.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089943392600064
+    m_Key: disaster.lightning.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089978285015040
+    m_Key: disaster.fire.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089989337006080
+    m_Key: disaster.fire.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090088645541888
+    m_Key: disaster.thunderstorm.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090134409592832
+    m_Key: disaster.thunderstorm.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090185898868736
+    m_Key: disaster.revolt.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090231688085504
+    m_Key: disaster.revolt.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090286406975488
+    m_Key: disaster.tornado.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090336109477888
+    m_Key: disaster.tornado.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090382641086464
+    m_Key: disaster.plague.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090418133286912
+    m_Key: disaster.plague.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090454812475392
+    m_Key: disaster.satanism.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090513050386432
+    m_Key: disaster.satanism.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090535754153984
+    m_Key: disaster.pirates.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090581736308736
+    m_Key: disaster.pirates.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090609599070208
+    m_Key: disaster.tsunami.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090643338051584
+    m_Key: disaster.tsunami.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090686891704320
+    m_Key: disaster.meteorite.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090724950818816
+    m_Key: disaster.meteorite.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51102295567548416
+    m_Key: building.tooltip.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103386812203008
+    m_Key: building.tooltip.missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103438557331456
+    m_Key: building.tooltip.not-researched
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103557994332160
+    m_Key: building.tooltip.not-in-demo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103663434940416
+    m_Key: building.tooltip.stores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103828984119296
+    m_Key: building.tooltip.provide-dice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104031237652480
+    m_Key: building.tooltip.yields
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104118189768704
+    m_Key: building.tooltip.unlocks-research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104178113789952
+    m_Key: building.tooltip.health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106798983364608
+    m_Key: building.CASTLE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106845020045312
+    m_Key: building.CASTLE.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106877387489280
+    m_Key: building.CASTLE.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106990805663744
+    m_Key: building.WALL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107037895114752
+    m_Key: building.WALL.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107104135757824
+    m_Key: building.FARM.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107156153516032
+    m_Key: building.FARM.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107280724344832
+    m_Key: building.COTTAGE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107318921871360
+    m_Key: building.COTTAGE.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107364732059648
+    m_Key: building.CHURCH.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107421350969344
+    m_Key: building.CHURCH.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107476640284672
+    m_Key: building.HOUSE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107512908431360
+    m_Key: building.HOUSE.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107567388246016
+    m_Key: building.BARRACKS.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107626234331136
+    m_Key: building.BARRACKS.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107712137871360
+    m_Key: building.DOCK.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107750721273856
+    m_Key: building.DOCK.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107778680504320
+    m_Key: building.DOCK.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107827779026944
+    m_Key: building.UNIVERSITY.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107882791518208
+    m_Key: building.UNIVERSITY.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108024449941504
+    m_Key: building.UNIVERSITY.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108073410052096
+    m_Key: building.STORAGE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108118779838464
+    m_Key: building.STORAGE.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108171254775808
+    m_Key: building.GUARD_TOWER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108286736547840
+    m_Key: building.GUARD_TOWER.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108345330974720
+    m_Key: building.GUARD_TOWER.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108389358583808
+    m_Key: building.GUARD_TOWER_UP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108537530761216
+    m_Key: building.GUARD_TOWER_UP.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108566668591104
+    m_Key: building.GUARD_TOWER_UP.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108622532526080
+    m_Key: building.SORCERER_TOWER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108724961624064
+    m_Key: building.SORCERER_TOWER.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108755034783744
+    m_Key: building.HOSPITAL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108827109703680
+    m_Key: building.HOSPITAL.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108880163454976
+    m_Key: building.HOSPITAL.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108929970814976
+    m_Key: building.CATHEDRAL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108969128837120
+    m_Key: building.CATHEDRAL.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109017426247680
+    m_Key: building.CATHEDRAL.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109087626313728
+    m_Key: building.WINDMILL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109141833498624
+    m_Key: building.WINDMILL.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109170379931648
+    m_Key: building.WINDMILL.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109215208652800
+    m_Key: building.ARCHERY_RANGE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109290722902016
+    m_Key: building.ARCHERY_RANGE.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109311560204288
+    m_Key: building.ARCHERY_RANGE.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109367965204480
+    m_Key: building.FISHING_SHIP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109462936829952
+    m_Key: building.FISHING_SHIP.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109490724093952
+    m_Key: building.FISHING_SHIP.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109546701275136
+    m_Key: building.LIGHTHOUSE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109617685676032
+    m_Key: building.LIGHTHOUSE.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109661482598400
+    m_Key: building.LIGHTHOUSE.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109705069805568
+    m_Key: building.LUMBER_CAMP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109778218467328
+    m_Key: building.LUMBER_CAMP.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109808325181440
+    m_Key: building.LUMBER_CAMP.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109846363324416
+    m_Key: building.STONE_QUARRY.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109906887131136
+    m_Key: building.STONE_QUARRY.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109925358845952
+    m_Key: building.STONE_QUARRY.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109993667280896
+    m_Key: building.MARKET.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110035580960768
+    m_Key: building.MARKET.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110108687679488
+    m_Key: building.MARKET.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110154229432320
+    m_Key: building.LAND_CAMP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110198403842048
+    m_Key: building.LAND_CAMP.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110239730319360
+    m_Key: building.LAND_CAMP.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110308550459392
+    m_Key: building.WONDER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110341932924928
+    m_Key: building.WONDER.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110373570560000
+    m_Key: building.WONDER.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51111853291651072
+    m_Key: building.description.attacker-gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112871731576832
+    m_Key: building.description.functional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112931055812608
+    m_Key: building.description.disabled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727722908663808
+    m_Key: building.rules.pillage-reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727976836022272
+    m_Key: building.rules.range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51728065331642368
+    m_Key: building.rules.attack-speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735221569241088
+    m_Key: technology.DOUBLE_CLEAN_TILE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735348220444672
+    m_Key: technology.DOUBLE_CLEAN_TILE.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735397335744512
+    m_Key: technology.UPGRADE_GUARD_TOWER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735480747868160
+    m_Key: technology.UPGRADE_GUARD_TOWER.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735537182228480
+    m_Key: technology.TEMPLARS.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735583596396544
+    m_Key: technology.TEMPLARS.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735785342418944
+    m_Key: technology.WARLOCKS.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735823065989120
+    m_Key: technology.WARLOCKS.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735851776000000
+    m_Key: technology.UNLOCK_STORAGE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735903810535424
+    m_Key: technology.UNLOCK_STORAGE.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736012002607104
+    m_Key: technology.UNLOCK_STONE_QUARRY.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736084572454912
+    m_Key: technology.UNLOCK_STONE_QUARRY.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736116767932416
+    m_Key: technology.UNLOCK_GUARD_TOWER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736173319733248
+    m_Key: technology.UNLOCK_GUARD_TOWER.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736219620655104
+    m_Key: technology.UNLOCK_SORCERER_TOWER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736287878758400
+    m_Key: technology.UNLOCK_SORCERER_TOWER.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736325287755776
+    m_Key: technology.UNLOCK_HOSPITAL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736429008699392
+    m_Key: technology.UNLOCK_HOSPITAL.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736467172671488
+    m_Key: technology.UNLOCK_MARKET.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736507148582912
+    m_Key: technology.UNLOCK_MARKET.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736543337037824
+    m_Key: technology.UNLOCK_CATHEDRAL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736596709556224
+    m_Key: technology.UNLOCK_CATHEDRAL.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736651399086080
+    m_Key: technology.UNLOCK_WINDMILL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736713869049856
+    m_Key: technology.UNLOCK_WINDMILL.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736769389051904
+    m_Key: technology.UNLOCK_ARCHERY_RANGE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736807351697408
+    m_Key: technology.UNLOCK_ARCHERY_RANGE.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736854285959168
+    m_Key: technology.UNLOCK_WONDER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736884908572672
+    m_Key: technology.UNLOCK_WONDER.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736912154771456
+    m_Key: technology.UNLOCK_FISHING_SHIP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736953368002560
+    m_Key: technology.UNLOCK_FISHING_SHIP.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736978907119616
+    m_Key: technology.UNLOCK_LIGHTHOUSE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737059903324160
+    m_Key: technology.UNLOCK_LIGHTHOUSE.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737087359238144
+    m_Key: technology.UNLOCK_LAND_CAMP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737129570713600
+    m_Key: technology.UNLOCK_LAND_CAMP.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737872692330496
+    m_Key: technology.UNLOCK_LUMBER_CAMP.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737934755446784
+    m_Key: technology.UNLOCK_LUMBER_CAMP.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737954443509760
+    m_Key: technology.ADDITIONAL_ROLL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51738080717225984
+    m_Key: technology.ADDITIONAL_ROLL.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759585492647936
+    m_Key: civilization.EUROPE.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759624608727040
+    m_Key: civilization.MIDDLE_EAST.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759666996363264
+    m_Key: civilization.VIKING.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759691889557504
+    m_Key: civilization.ANCIENT.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760811894554624
+    m_Key: unit.rules.kill-reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760973626916864
+    m_Key: unit.rules.kill-reward-random
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761353911877632
+    m_Key: unit.rules.kill-reward-random.or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761731625730048
+    m_Key: unit.rules.parry-chance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761899641159680
+    m_Key: unit.rules.block-arrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761987352444928
+    m_Key: unit.rules.attack-speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762004037386240
+    m_Key: unit.rules.range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762036299972608
+    m_Key: unit.rules.building-damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762934816358400
+    m_Key: unit.ARCHER.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762988989988864
+    m_Key: unit.BOURGEOIS.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763034246529024
+    m_Key: unit.GENERAL.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763121794236416
+    m_Key: unit.KING.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763145567551488
+    m_Key: unit.PEASANT.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763188672413696
+    m_Key: unit.PRIEST.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763235711533056
+    m_Key: unit.SOLDIER.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763265776304128
+    m_Key: unit.SORCERER.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763305609609216
+    m_Key: unit.TEMPLAR.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763347330351104
+    m_Key: unit.WARLOCK.lore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763966493507584
+    m_Key: unit.ARCHER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763999204884480
+    m_Key: unit.BOURGEOIS.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764031891095552
+    m_Key: unit.GENERAL.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764059888074752
+    m_Key: unit.KING.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764085326528512
+    m_Key: unit.PEASANT.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764113864572928
+    m_Key: unit.PRIEST.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764140141887488
+    m_Key: unit.SOLDIER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764168889647104
+    m_Key: unit.SORCERER.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764202121117696
+    m_Key: unit.TEMPLAR.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764232227831808
+    m_Key: unit.WARLOCK.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765930451189760
+    m_Key: timer.ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767420230221824
+    m_Key: buildings.tier1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767625855975424
+    m_Key: buildings.tier2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767730965233664
+    m_Key: buildings.tier3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51815944963670016
+    m_Key: rules.tab.how-to-play.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816121564839936
+    m_Key: rules.tab.game-phases.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816288594608128
+    m_Key: rules.tab.buildings.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816412423045120
+    m_Key: rules.tab.disasters.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816620229836800
+    m_Key: rules.tab.units.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816746247700480
+    m_Key: rules.tab.technologies.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817039823814656
+    m_Key: rules.tab.how-to-play.introduction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817564984229888
+    m_Key: rules.tab.how-to-play.how-to-win
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817666658353152
+    m_Key: rules.tab.how-to-play.game-phases
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817928735244288
+    m_Key: rules.tab.game-phases.harvest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818160340516864
+    m_Key: rules.tab.game-phases.disasters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818408643313664
+    m_Key: rules.tab.game-phases.build
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818612763312128
+    m_Key: rules.tab.game-phases.combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818862785773568
+    m_Key: rules.tab.buildings.villager-homes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819012119773184
+    m_Key: rules.tab.buildings.defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819141736349696
+    m_Key: rules.tab.buildings.proximity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819328030556160
+    m_Key: rules.tab.buildings.other
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819674735919104
+    m_Key: rules.tab.disasters.thermometer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820586296590336
+    m_Key: rules.tab.units.villagers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820723769098240
+    m_Key: rules.tab.units.soldiers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820983119691776
+    m_Key: rules.tab.technologies.university
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51821168294019072
+    m_Key: rules.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829225455534080
+    m_Key: harvest.producer.yield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829588904558592
+    m_Key: harvest.re-roll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831098203881472
+    m_Key: harvest.keep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831181280460800
+    m_Key: harvest.roll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831805166403584
+    m_Key: combat.ship-composition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51832211254722560
+    m_Key: combat.available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833423781871616
+    m_Key: combat.warn.no-ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833565754867712
+    m_Key: combat.warn.no-unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833602719268864
+    m_Key: combat.warn.no-target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833632859537408
+    m_Key: combat.warn.target-friendly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833682838863872
+    m_Key: combat.warn.no-tile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833736836333568
+    m_Key: combat.warn.target-other-island
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833824467927040
+    m_Key: combat.warn.cannot-debark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833881900531712
+    m_Key: combat.warn.confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835034822426624
+    m_Key: harvest.banner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835085669974016
+    m_Key: disasters.banner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835139650666496
+    m_Key: build.banner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835245678477312
+    m_Key: combat.banner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193591157342208
+    m_Key: available-action.rotate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193645427441664
+    m_Key: available-action.mirror
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193671801225216
+    m_Key: available-action.cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193704256749568
+    m_Key: available-action.keep-placing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197239681728512
+    m_Key: resource.food.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197547208097792
+    m_Key: resource.wood.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197602660990976
+    m_Key: resource.stone.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197684940652544
+    m_Key: resource.military.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197786849656832
+    m_Key: resource.population.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197897361178624
+    m_Key: resource.hammer.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197958400884736
+    m_Key: resource.gold.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53198048263847936
+    m_Key: resource.culture.tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65930869457731584
+    m_Key: main-menu.left-buttons.civilization-collection
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66337008699752448
+    m_Key: settings.video.setting.frame-rate-limit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66345867388567552
+    m_Key: settings.video.setting.v-sync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66349979656175616
+    m_Key: settings.game.header.interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350276856168448
+    m_Key: settings.game.setting.language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350376420556800
+    m_Key: settings.values.Language.STEAM_DEFAULT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350472537227264
+    m_Key: settings.values.Language.ENGLISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350560374341632
+    m_Key: settings.values.Language.FRENCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350601541435392
+    m_Key: settings.values.Language.CHINESE_SIMPLIFIED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350683309391872
+    m_Key: settings.values.Language.RUSSIAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66352386163261440
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66352774669058048
+    m_Key: technology.interface.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73178715974189056
+    m_Key: technology.interface.unavailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85875426132647936
+    m_Key: technology.interface.available-next-turn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96799069489512448
+    m_Key: settings.values.Language.UKRAINIAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86995992847736832
+    m_Key: player.team
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94155913670320128
+    m_Key: settings.lobby.setting.teams
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101746089597779968
+    m_Key: start-game.join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071534330265600
+    m_Key: technology.RITUALS.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071598696054784
+    m_Key: technology.RITUALS.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073206595076096
+    m_Key: technology.TRADE_EFFICIENCY.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073263964766208
+    m_Key: technology.TRADE_EFFICIENCY.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073927046479872
+    m_Key: technology.SHIP_HOLD_OPTIMIZATION.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073990602768384
+    m_Key: technology.SHIP_HOLD_OPTIMIZATION.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089013806972928
+    m_Key: information.imminent-victory-turns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089237451456512
+    m_Key: information.imminent-victory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105091288151539712
+    m_Key: information.overpopulation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105092465287151616
+    m_Key: information.risk-disease
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105093734936526848
+    m_Key: information.too-much-clean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094557330489344
+    m_Key: information.objective.military
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094655099715584
+    m_Key: information.objective.military.missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095402012983296
+    m_Key: information.objective.wonder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095460527718400
+    m_Key: information.objective.wonder.missing.will-win
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095535177940992
+    m_Key: information.objective.wonder.missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095585786413056
+    m_Key: information.objective.wonder.missing.ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095600445505536
+    m_Key: information.objective.wonder.missing.disabled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095822970109952
+    m_Key: information.objective.wonder.missing.will-win.turns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106022309478400
+    m_Key: information.objective.military.label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106344033566720
+    m_Key: information.objective.wonder.label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105114592946077696
+    m_Key: main-menu.left-buttons.daily-reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115030613311488
+    m_Key: information.back-to-menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115440061267968
+    m_Key: training.objective.build.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115551344541696
+    m_Key: training.objective.scoreboard.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115607351083008
+    m_Key: training.objective.military-win.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115714838511616
+    m_Key: training.objective.pillage.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115802944061440
+    m_Key: training.objective.research.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115880391884800
+    m_Key: training.objective.resource.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116030321475584
+    m_Key: training.step-complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116408307957760
+    m_Key: training.information.introduction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116550171901952
+    m_Key: training.information.starvation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121856096485376
+    m_Key: training.step.initial-buildings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121936056696832
+    m_Key: training.step.get-more-dice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122001429118976
+    m_Key: training.step.stable-food-supply
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122065522278400
+    m_Key: training.step.culture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122181125685248
+    m_Key: training.step.see-opponents-progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122256413442048
+    m_Key: training.step.military
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122317776109568
+    m_Key: training.step.attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122364379021312
+    m_Key: training.step.research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122389528068096
+    m_Key: training.step.win
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122912339673088
+    m_Key: modal.dont-show-again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123237024940032
+    m_Key: modal.cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123368889663488
+    m_Key: modal.confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123469108363264
+    m_Key: modal.understood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105426943910002688
+    m_Key: training.information.university
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105427746108391424
+    m_Key: training.information.attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105428978327797760
+    m_Key: training.information.harvest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105429026256109568
+    m_Key: training.information.disasters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105742422541254656
+    m_Key: training.objective.skip-to-combat.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757495238246400
+    m_Key: settings.lobby.setting.multi-meteor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757564721086464
+    m_Key: settings.lobby.header.disasters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107589199078801408
+    m_Key: training.information.pillage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111603698924437504
+    m_Key: civilization.MAYA.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114144976513974272
+    m_Key: buildings.tool.clean-tile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145126527451136
+    m_Key: buildings.tool.research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145262179631104
+    m_Key: buildings.tool.repair-building
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145402869170176
+    m_Key: buildings.tool.burn-building
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122137639070646272
+    m_Key: settings.values.Language.GERMAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122142594242363392
+    m_Key: New Entry 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 125008354388131840
+    m_Key: New Entry 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 125016748826214400
+    m_Key: New Entry 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 125321936116039680
+    m_Key: New Entry 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 126825498692206592
+    m_Key: New Entry 5
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3649387425214496793
+  references:
+    version: 2
+    RefIds:
+    - rid: 3649387425214496793
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1682435661689
+    - rid: 3649387425819263013
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: 8129980030976

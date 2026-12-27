@@ -1,0 +1,30 @@
+# Files stay byte for byte as they are: no line ending conversion. Some texts are read line by line at run time (AI build orders), and Unity
+# writes its own files with LF everywhere.
+* -text
+
+# Diffs
+*.cs diff=csharp
+*.md diff=markdown
+*.png binary
+*.wav binary
+*.ogg binary
+*.ttf binary
+*.dll binary
+
+# Written by Unity, not by hand: folded in diffs, not counted as source
+*.asset linguist-generated
+*.unity linguist-generated
+*.prefab linguist-generated
+*.anim linguist-generated
+*.controller linguist-generated
+*.overrideController linguist-generated
+*.mat linguist-generated
+*.meta linguist-generated
+*.mixer linguist-generated
+
+# Code of other authors
+Assets/Scripts/MLAPI.Runtime/** linguist-vendored
+Assets/Scripts/Fivemid.FiveSteam/** linguist-vendored
+Assets/Scripts/Utility.SoftFloat/** linguist-vendored
+Assets/Scripts/Tayx.Graphy/** linguist-vendored
+Assets/Scripts/CommandTerminal/** linguist-vendored

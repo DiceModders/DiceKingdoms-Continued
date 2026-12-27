@@ -1,0 +1,7 @@
+{
+  "name": "CommandTerminal",
+  "references": [
+    "Unity.InputSystem"
+  ],
+  "allowUnsafeCode": true
+}

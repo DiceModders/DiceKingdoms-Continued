@@ -1,0 +1,1683 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Strings_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 37fcc80dd3789f84eadfdaf584c2a5fa, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5458229354496
+    m_Localized: 训练模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5768918228992
+    m_Localized: 新手推荐！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7744989061120
+    m_Localized: 玩法说明
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7924836622336
+    m_Localized: 快速比赛
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8011985870848
+    m_Localized: 单人模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8129980030976
+    m_Localized: 自定游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289022636351488
+    m_Localized: 停止匹配
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289032954339328
+    m_Localized: 玩家在队列中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325145576235008
+    m_Localized: 自定游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325553514242048
+    m_Localized: 创建房间
+    m_Metadata:
+      m_Items: []
+  - m_Id: 325777842397184
+    m_Localized: 加入好友房间
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326064464355328
+    m_Localized: 房间代码
+    m_Metadata:
+      m_Items: []
+  - m_Id: 326263114981376
+    m_Localized: 输入代码
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329651496050688
+    m_Localized: 位于大厅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329723608719360
+    m_Localized: 游戏中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329779179053056
+    m_Localized: 在线
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330609462501376
+    m_Localized: 添加电脑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331692926722048
+    m_Localized: 确定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332494365941760
+    m_Localized: 正在搜索
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332566663159808
+    m_Localized: 正在开始
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356563685629952
+    m_Localized: 电脑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356586762690560
+    m_Localized: 主菜单
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357001298337792
+    m_Localized: 正在搜索比赛
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357061566291968
+    m_Localized: 大厅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357159163551744
+    m_Localized: 回合
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357334321881088
+    m_Localized: 单人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357663360835584
+    m_Localized: 训练模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357692792266752
+    m_Localized: 快速比赛
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357730738135040
+    m_Localized: 自定游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359110504767488
+    m_Localized: 离线
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359175248044032
+    m_Localized: 在线
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359235021070336
+    m_Localized: 忙碌
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359253450842112
+    m_Localized: 离开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359303560192000
+    m_Localized: 打盹
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359345964605440
+    m_Localized: 其他
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672326601588736
+    m_Localized: 视频
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672671385960448
+    m_Localized: 音频
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672754680643584
+    m_Localized: 输入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672859206893568
+    m_Localized: 游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675019265064960
+    m_Localized: 图像质量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675080657092608
+    m_Localized: 图像质量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675138718842880
+    m_Localized: 屏幕设置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675223032741888
+    m_Localized: 显示模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675315705888768
+    m_Localized: 分辨率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675484128165888
+    m_Localized: 音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675578265124864
+    m_Localized: 主音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675616924024832
+    m_Localized: 音效音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675657608773632
+    m_Localized: 音乐音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675690383065088
+    m_Localized: 环境音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 675741725540352
+    m_Localized: 界面音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676177597612032
+    m_Localized: 镜头
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676229221105664
+    m_Localized: 向上移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676262859423744
+    m_Localized: 向左移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676292618010624
+    m_Localized: 向下移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676317192437760
+    m_Localized: 向右移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676382061543424
+    m_Localized: 拖拽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676433479516160
+    m_Localized: 建造
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676468514537472
+    m_Localized: 旋转
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676510998642688
+    m_Localized: 多次放置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676554946560000
+    m_Localized: 取消
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676590803664896
+    m_Localized: 界面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 676621430472704
+    m_Localized: 得分面板
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679645049700352
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680306936037376
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680365551435776
+    m_Localized: 无边窗口化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680530597298176
+    m_Localized: 窗口化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680575258247168
+    m_Localized: 全屏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071103476260864
+    m_Localized: "每日奖励\r\n可用"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5763471824306176
+    m_Localized: 确定花费{a.0}用于购买{a.1}？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937029723832320
+    m_Localized: 大厅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937146153517056
+    m_Localized: 计时
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937186024570880
+    m_Localized: 获胜条件
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937228449955840
+    m_Localized: 通过代码加入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937292417286144
+    m_Localized: 计时速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937552040509440
+    m_Localized: 文化胜利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937598706335744
+    m_Localized: 奇观胜利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937769255124992
+    m_Localized: 快
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937824313753600
+    m_Localized: 慢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7937844387692544
+    m_Localized: 无限制
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7961007884517376
+    m_Localized: 文明商店
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10877044590297088
+    m_Localized: 镜像翻转
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51019423330516992
+    m_Localized: 关闭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070410992828416
+    m_Localized: 邀请好友<sprite name="population">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51070905501270016
+    m_Localized: 添加电脑<sprite name="ai">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071101756948480
+    m_Localized: 开始游戏<sprite name="military">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51071408788389888
+    m_Localized: 开始游戏<sprite name="military">
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073035977015296
+    m_Localized: 被动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073372351807488
+    m_Localized: 农民
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073406019485696
+    m_Localized: 工匠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073449891905536
+    m_Localized: 将军
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073522587582464
+    m_Localized: 国王
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073526836412416
+    m_Localized: 术士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073913639321600
+    m_Localized: 橙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073960359673856
+    m_Localized: 蓝
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51073995818319872
+    m_Localized: 绿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074030022868992
+    m_Localized: 红
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074064617488384
+    m_Localized: 紫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074093742735360
+    m_Localized: 黄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074118384271360
+    m_Localized: 粉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074141989814272
+    m_Localized: 青
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074205546102784
+    m_Localized: 棕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074231953440768
+    m_Localized: 浅绿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074269261774848
+    m_Localized: 灰
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51074292393361408
+    m_Localized: 白
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51075674533969920
+    m_Localized: "<size=120%>攻击力</size>\r\n代表最大攻击力的综合数值。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076035005038592
+    m_Localized: "<size=120%>防御力</size>\r\n代表最大防御力的综合数值。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51076613047238656
+    m_Localized: 第{a.0}回合
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51087953270849536
+    m_Localized: 盗贼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088137321103360
+    m_Localized: 偷取1个单位的{r.food}，{r.wood}或{r.stone}。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088447590547456
+    m_Localized: 该效果仅会影响您的岛屿。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088646325059584
+    m_Localized: 该效果会影响除您以外的其他{a.0}个岛屿。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51088772049321984
+    m_Localized: 该效果会影响除您以外的所有岛屿。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089746092539904
+    m_Localized: 疾病
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089829185896448
+    m_Localized: 50%的相邻建筑会感染疾病，持续1回合。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089892486332416
+    m_Localized: 闪电
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089943392600064
+    m_Localized: 烧毁少量草地方格。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089978285015040
+    m_Localized: 火灾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51089989337006080
+    m_Localized: 烧毁一座建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090088645541888
+    m_Localized: 雷暴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090134409592832
+    m_Localized: 烧毁一些草地方格。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090185898868736
+    m_Localized: 叛乱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090231688085504
+    m_Localized: 移除50%的{r.military}。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090286406975488
+    m_Localized: 龙卷风
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090336109477888
+    m_Localized: 摧毁一座建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090382641086464
+    m_Localized: 瘟疫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090418133286912
+    m_Localized: 50%的建筑会感染疾病，持续1个回合。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090454812475392
+    m_Localized: 恶魔崇拜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090513050386432
+    m_Localized: 恶魔会随机入住一座住宅。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090535754153984
+    m_Localized: 海盗
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090581736308736
+    m_Localized: 偷取50%的{r.wood}，{r.stone}和{r.gold}。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090609599070208
+    m_Localized: 海啸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090643338051584
+    m_Localized: 一些沿海方格将会沉入大海。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090686891704320
+    m_Localized: 陨石
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51090724950818816
+    m_Localized: 请勿在家尝试。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51102295567548416
+    m_Localized: 消耗：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103386812203008
+    m_Localized: 缺少：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103438557331456
+    m_Localized: 尚未研究
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103557994332160
+    m_Localized: 测试版中不可用。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103663434940416
+    m_Localized: 储存：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51103828984119296
+    m_Localized: 提供骰子内容{o.population}：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104031237652480
+    m_Localized: 生产：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104118189768704
+    m_Localized: 正在研究
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51104178113789952
+    m_Localized: 生命值：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106798983364608
+    m_Localized: 城堡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106845020045312
+    m_Localized: 统治王国必要建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106877387489280
+    m_Localized: 国王之家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51106990805663744
+    m_Localized: 城墙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107037895114752
+    m_Localized: 围墙可用于抵御入侵者
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107104135757824
+    m_Localized: 农场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107156153516032
+    m_Localized: 可靠的食物来源
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107280724344832
+    m_Localized: 农舍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107318921871360
+    m_Localized: 农民之家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107364732059648
+    m_Localized: 教堂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107421350969344
+    m_Localized: 牧师之家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107476640284672
+    m_Localized: 住宅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107512908431360
+    m_Localized: 工匠之家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107567388246016
+    m_Localized: 兵营
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107626234331136
+    m_Localized: 将军之家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107712137871360
+    m_Localized: 码头
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107750721273856
+    m_Localized: 提供一艘最多可容纳8名{r.military}的船只{o.ship}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107778680504320
+    m_Localized: 离开岛屿的唯一途径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107827779026944
+    m_Localized: 大学
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51107882791518208
+    m_Localized: 使用{r.culture}进行研究{o.research}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108024449941504
+    m_Localized: 一个充满知识的场所
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108073410052096
+    m_Localized: 仓库
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108118779838464
+    m_Localized: 可以支持更多人口
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108171254775808
+    m_Localized: 瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108286736547840
+    m_Localized: 向入侵者发射利箭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108345330974720
+    m_Localized: 配合城墙使用更佳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108389358583808
+    m_Localized: 高级瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108537530761216
+    m_Localized: 向入侵者发射利箭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108566668591104
+    m_Localized: 配合城墙使用更佳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108622532526080
+    m_Localized: 术士塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108724961624064
+    m_Localized: 术士之家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108755034783744
+    m_Localized: 医院
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108827109703680
+    m_Localized: 保护临近建筑免受{d.disease}和{d.plague}的效果
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108880163454976
+    m_Localized: 保护人们的健康
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108929970814976
+    m_Localized: 圣殿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51108969128837120
+    m_Localized: 为每座正常运转的{b.church}提供{r.culture}{r.culture}的额外产出，相邻{b.church}可额外加{r.culture}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109017426247680
+    m_Localized: 牧师协作之所
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109087626313728
+    m_Localized: 磨坊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109141833498624
+    m_Localized: 为每个相邻的{b.farm}提供{r.food}{r.food}{r.food}的额外产出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109170379931648
+    m_Localized: 空间得到高效利用的食物来源之所
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109215208652800
+    m_Localized: 射箭场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109290722902016
+    m_Localized: 解锁弓箭手
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109311560204288
+    m_Localized: 弓箭手都是在这里训练的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109367965204480
+    m_Localized: 渔船
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109462936829952
+    m_Localized: 每处相邻的鱼可生产{r.food}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109490724093952
+    m_Localized: 来自大海的食物
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109546701275136
+    m_Localized: 灯塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109617685676032
+    m_Localized: 使范围内的渔船{r.food}产量翻倍，效果不可叠加
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109661482598400
+    m_Localized: 指引方向的光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109705069805568
+    m_Localized: 伐木场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109778218467328
+    m_Localized: 每棵相邻的树可生产{r.wood}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109808325181440
+    m_Localized: 可持续地开采森林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109846363324416
+    m_Localized: 采石场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109906887131136
+    m_Localized: 每块相邻的石头可生产{r.stone}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109925358845952
+    m_Localized: 可持续地开采石头
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51109993667280896
+    m_Localized: 集市
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110035580960768
+    m_Localized: 允许玩家使用{r.gold}购买{r.food} {r.wood} {r.stone} {r.military} {r.hammer}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110108687679488
+    m_Localized: 贵重物品交易之所
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110154229432320
+    m_Localized: 土地营
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110198403842048
+    m_Localized: 扩展可建造空间
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110239730319360
+    m_Localized: 应对海啸没办法的办法
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110308550459392
+    m_Localized: 奇观
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110341932924928
+    m_Localized: 在1回合后获得胜利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51110373570560000
+    m_Localized: 建筑之美
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51111853291651072
+    m_Localized: 摧毁后攻击者将得到：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112871731576832
+    m_Localized: 正常运转
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51112931055812608
+    m_Localized: 停用：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727722908663808
+    m_Localized: 掠夺收益：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51727976836022272
+    m_Localized: 范围：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51728065331642368
+    m_Localized: 攻速：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735221569241088
+    m_Localized: 双倍清理奖励
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735348220444672
+    m_Localized: 清理方格会产出两倍资源。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735397335744512
+    m_Localized: 升级瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735480747868160
+    m_Localized: "射击范围：+50%\r\n射击速度：+50%"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735537182228480
+    m_Localized: 圣殿骑士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735583596396544
+    m_Localized: 士兵被替换为圣殿骑士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735785342418944
+    m_Localized: 高阶术士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735823065989120
+    m_Localized: 弓箭手被替换为高阶术士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735851776000000
+    m_Localized: 解锁仓库
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51735903810535424
+    m_Localized: 解锁仓库建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736012002607104
+    m_Localized: 解锁采石场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736084572454912
+    m_Localized: 解锁采石场建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736116767932416
+    m_Localized: 解锁瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736173319733248
+    m_Localized: 解锁瞭望塔建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736219620655104
+    m_Localized: 解锁术士塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736287878758400
+    m_Localized: 解锁术士塔建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736325287755776
+    m_Localized: 解锁医院
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736429008699392
+    m_Localized: 解锁医院建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736467172671488
+    m_Localized: 解锁集市
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736507148582912
+    m_Localized: 解锁集市建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736543337037824
+    m_Localized: 解锁圣殿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736596709556224
+    m_Localized: 解锁圣殿建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736651399086080
+    m_Localized: 解锁磨坊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736713869049856
+    m_Localized: 解锁磨坊建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736769389051904
+    m_Localized: 解锁射箭场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736807351697408
+    m_Localized: 解锁射箭场建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736854285959168
+    m_Localized: 解锁奇观
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736884908572672
+    m_Localized: 解锁奇观建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736912154771456
+    m_Localized: 解锁渔船
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736953368002560
+    m_Localized: 解锁渔船建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51736978907119616
+    m_Localized: 解锁灯塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737059903324160
+    m_Localized: 解锁灯塔建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737087359238144
+    m_Localized: 解锁土地营
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737129570713600
+    m_Localized: 解锁土地营建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737872692330496
+    m_Localized: 解锁伐木场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737934755446784
+    m_Localized: 解锁伐木场建筑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51737954443509760
+    m_Localized: 额外掷骰
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51738080717225984
+    m_Localized: 在收获日提供额外一次掷骰的机会。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759585492647936
+    m_Localized: 欧洲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759624608727040
+    m_Localized: 中东
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759666996363264
+    m_Localized: 维京
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51759691889557504
+    m_Localized: 罗马
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760811894554624
+    m_Localized: 击杀奖励：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51760973626916864
+    m_Localized: 击杀奖励：2次随机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761353911877632
+    m_Localized: 或
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761731625730048
+    m_Localized: 闪避概率：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761899641159680
+    m_Localized: 抵挡箭矢：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51761987352444928
+    m_Localized: 攻击速度：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762004037386240
+    m_Localized: 攻击范围：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762036299972608
+    m_Localized: 建筑伤害：{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762934816358400
+    m_Localized: 致命与精准结合的射手单位
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51762988989988864
+    m_Localized: 掌握财富和影响力的社会成员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763034246529024
+    m_Localized: 鼓舞士气的领袖以及大师级战略家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763121794236416
+    m_Localized: 对内维持社会秩序，对外维护王国安全
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763145567551488
+    m_Localized: 农作物工业的骨干力量，永远忠诚
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763188672413696
+    m_Localized: 拥有感化敌人能力的精神领袖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763235711533056
+    m_Localized: 受过训练的战士，忠于祖国
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763265776304128
+    m_Localized: 操控火焰的力量，是一把双刃剑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763305609609216
+    m_Localized: 配备重甲的神圣勇士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763347330351104
+    m_Localized: 令人畏惧的暗黑魔法大师
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763966493507584
+    m_Localized: 弓箭手
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51763999204884480
+    m_Localized: 工匠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764031891095552
+    m_Localized: 将军
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764059888074752
+    m_Localized: 国王
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764085326528512
+    m_Localized: 农民
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764113864572928
+    m_Localized: 牧师
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764140141887488
+    m_Localized: 士兵
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764168889647104
+    m_Localized: 术士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764202121117696
+    m_Localized: 圣殿骑士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51764232227831808
+    m_Localized: 高阶术士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51765930451189760
+    m_Localized: 就绪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767420230221824
+    m_Localized: I 阶建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767625855975424
+    m_Localized: II 阶建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51767730965233664
+    m_Localized: III 阶建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51815944963670016
+    m_Localized: 玩法简介
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816121564839936
+    m_Localized: 游戏阶段
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816288594608128
+    m_Localized: 建筑介绍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816412423045120
+    m_Localized: 灾害介绍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816620229836800
+    m_Localized: 单位介绍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51816746247700480
+    m_Localized: 科技介绍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817039823814656
+    m_Localized: "<size=200%>简介</size>\r\n一开始你会有一名国王和三名农民。他们分别住在城堡和三间农舍里。\r\n每回合你都会为每个村民掷出一枚骰子：骰子的结果决定产出的资源。\r\n使用资源建造更多建筑并提升人口（以及骰子的数量）。\r\n发动袭击或抵御其他玩家的进攻。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817564984229888
+    m_Localized: "<size=200%>获胜条件</size>\r\n共有两种方式获得胜利:\r\n<size=130%>• 奇观胜利</size>\r\n建造并守卫一座奇观。\r\n<size=130%>• 军事胜利</size>\r\n摧毁所有其他玩家的城堡。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817666658353152
+    m_Localized: "<size=200%>游戏阶段</size>\r\n每个回合由4个阶段组成:\r\n• 收获日：通过建筑和掷骰收集资源。\r\n• 灾害日：由掷骰得到的骷髅头数量决定灾害的施加对象是对手还是你自己。\r\n• 建造日：建造新的建筑，提高生产并解锁新科技。\r\n• 战斗日：部署军队发起进攻或抵御其他玩家的进攻。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51817928735244288
+    m_Localized: "<size=200%>收获日</size>\r\n村民之家会在这个阶段会需要食物并产出资源骰子。\r\n你会根据掷出的骰子结果和一些建筑增益获得资源。\r\n共有两次重新掷骰的机会，你可以指定骰子重新投掷。\r\n如果某个骰子掷出了骷髅头，你就不能再重新掷这枚骰子了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818160340516864
+    m_Localized: "<size=200%>灾害日</size>\r\n取决于你拥有的骷髅头数量，你会成为灾害的发动者或者受害者。\r\n\r\n灾害能够让你间接使其他玩家遭受损失，但如果运气不好的话，小心偷鸡不成，反而蚀把米哦。\r\n进度条左边的灾害都会施加到自己身上，右边的灾害则会影响其他玩家。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818408643313664
+    m_Localized: "<size=200%>建造日</size>\r\n建造新的建筑和村民之家以改善你的岛屿并提高产能。\r\n一些建筑可以用于解锁其他建筑以及新的科技。\r\n奇观可以让你直接获胜，前提是你能造出来并成功防守。\r\n每座建筑都有其建筑成本，需要消耗特定资源以及一把锤子。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818612763312128
+    m_Localized: "<size=200%>战斗日</size>\r\n率领你的军队进攻其他岛屿，或者让他们待在自家岛上抵御进攻。\r\n你可以选择你想要进攻的建筑物、军队的数量以及登陆的海岸地点。（可以同时对多个岛屿发动进攻。）\r\n而剩下的军队可以用于抵御进攻。\r\n在进攻期间，防御军队会分别从城堡和军营中走出来（各一半）。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51818862785773568
+    m_Localized: "<size=200%>村民之家 (骰子资源)</size>\r\n村民的建筑被称作“家园”。每座家园都和特定村民所关联，他们在收获日需要足够的食物供给并保持健康。家园会提供资源骰子并在每回合掷出。玩家可以建造新的家园来提升资源的产出。合理规划家园的建造，对资源生产以及解锁新建筑和科技至关重要。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819012119773184
+    m_Localized: "<size=200%>防御建筑</size>\r\n瞭望塔和城墙能够提供良好的防御力量以抵挡敌人入侵。瞭望塔可以进行升级，提高防御能力。这些防御建筑对保护王国免遭敌人进攻至关重要。必须精心策划防御建筑的摆放，以最大限度地发挥其作用。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819141736349696
+    m_Localized: "<size=200%>范围增益建筑</size> \r\n一些建筑会对相邻的其他建筑提供增益，例如医院可以使相邻建筑免受疾病和瘟疫的侵害，圣殿可为每个相邻的教堂提供文化产出，另外还有磨坊可为相邻的每个农场提供食物产出。这些建筑必须精心布置，以获取最大收益。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819328030556160
+    m_Localized: "<size=200%>其他建筑物</size> \r\n最后，还有几座特殊建筑物具有不同的效果。仓库建筑可用于存储现有的资源；而集市则允许资源贸易；码头为派遣船只攻击其他岛屿提供便利；大学用于解锁二级技术；而奇观建筑若能成功防守，则会在下一回合直接获胜。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51819674735919104
+    m_Localized: "<size=200%>灾害进度条</size>\r\n灾害进度条会随着从上个灾害日开始收集到的骷髅头而增长。\r\n取决于你拥有的骷髅头数量，你会成为灾害的发动者或者受害者。\r\n\r\n灾害能够让你间接使其他玩家遭受损失，但如果运气不好的话，小心偷鸡不成，反而蚀把米哦。\r\n进度条左边的灾害都会施加到自己身上，右边的灾害则会影响其他玩家。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820586296590336
+    m_Localized: "<size=200%>村民</size>\r\n他们会根据自己的家为你提供骰子。 \r\n在战斗日，村民可充当防卫者。然而，必须保证充足的食物供给，他们才能有效地捍卫村庄并提供骰子。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820723769098240
+    m_Localized: "<size=200%>士兵</size>\r\n士兵可以乘船前往其他岛屿对其他玩家发动袭击，也可以留在自己岛上抵御可能的入侵者。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51820983119691776
+    m_Localized: "<size=200%>大学</size>\r\n您可以通过大学获得升级。升级能够给你的文明带来永久的增益，如更好的防御工事、更有效的资源生产途径等优势。\r\n大学会消耗您的文化点数来解锁升级。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51821168294019072
+    m_Localized: 规则
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829225455534080
+    m_Localized: 产出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51829588904558592
+    m_Localized: 重掷{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831098203881472
+    m_Localized: 保留区
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831181280460800
+    m_Localized: 重掷区
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51831805166403584
+    m_Localized: 船只容量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51832211254722560
+    m_Localized: 剩余可用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833423781871616
+    m_Localized: 无可用船只
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833565754867712
+    m_Localized: 无可用单位
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833602719268864
+    m_Localized: 选择目标建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833632859537408
+    m_Localized: 目标建筑位于友方岛屿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833682838863872
+    m_Localized: 选择登陆方格
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833736836333568
+    m_Localized: 目标建筑位于另一座岛屿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833824467927040
+    m_Localized: 无法在此方格登陆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51833881900531712
+    m_Localized: 单击以从该方格对已选建筑发起进攻
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835034822426624
+    m_Localized: 收获日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835085669974016
+    m_Localized: 灾害日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835139650666496
+    m_Localized: 建造日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51835245678477312
+    m_Localized: 战斗日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193591157342208
+    m_Localized: 旋转
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193645427441664
+    m_Localized: 镜像翻转
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193671801225216
+    m_Localized: 取消
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53193704256749568
+    m_Localized: 多次放置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197239681728512
+    m_Localized: "需要食物{r.food}供给人口{o.population}。\r\n每位居民每回合都需要1单位的食物激活骰子以产出资源。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197547208097792
+    m_Localized: 木材{r.wood}是建造材料。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197602660990976
+    m_Localized: 石头{r.stone}是建造材料。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197684940652544
+    m_Localized: "士兵{r.military}可以乘坐{o.ship}对其他岛屿发动进攻。\r\n(掠夺普通建筑或者直捣黄龙)\r\n士兵{r.military}也可以留在己方岛屿作为防御力量。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197786849656832
+    m_Localized: "人口{o.population}反映了岛屿居民的总数，具体数值为：\r\n({o.population} = {b.castle} + {b.cottage} + {b.house} + {b.church} + {b.barracks} + {b.sorcerer-tower})。\r\n也等同于每回合需要消耗的{r.food}数量。\r\n每位居民可提供一枚骰子。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197897361178624
+    m_Localized: "在建造日需要足够的工具{r.hammer}采取行动，行动包括：\r\n(建造{b.cottage}，清理{o.clean-tile}，维修{r.hammer}，烧毁{d.fire})。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53197958400884736
+    m_Localized: 金币{r.gold}是建造材料。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53198048263847936
+    m_Localized: 文化{r.culture}可用于在大学{b.university}里进行研究{o.research}。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65930869457731584
+    m_Localized: 文明收藏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66337008699752448
+    m_Localized: 帧率上限
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66345867388567552
+    m_Localized: 垂直同步
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66349979656175616
+    m_Localized: 界面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350276856168448
+    m_Localized: 语言
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350376420556800
+    m_Localized: 跟随Steam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350472537227264
+    m_Localized: 英语
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350560374341632
+    m_Localized: 法语
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350601541435392
+    m_Localized: 简体中文
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66350683309391872
+    m_Localized: 俄语
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66352774669058048
+    m_Localized: 研究
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73178715974189056
+    m_Localized: 没有可供使用的大学
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85875426132647936
+    m_Localized: 在下回合可用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96799069489512448
+    m_Localized: 乌克兰语
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86995992847736832
+    m_Localized: '{a.0}队'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94155913670320128
+    m_Localized: 队伍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101746089597779968
+    m_Localized: 加入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071534330265600
+    m_Localized: 宗教仪式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105071598696054784
+    m_Localized: 根据对手的{b.sorcerer-tower}数量每回合对其发送{r.disaster}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073206595076096
+    m_Localized: 贸易效率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073263964766208
+    m_Localized: 在{b.market}购买时会收到+100%的资源
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073927046479872
+    m_Localized: 船舱升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105073990602768384
+    m_Localized: 船只可以多运输+100%的{r.military}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089013806972928
+    m_Localized: 在{a.0}回合后获胜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105089237451456512
+    m_Localized: 在回合结束时获胜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105091288151539712
+    m_Localized: 库存{b.storage}不足以储存所有人{o.population}的食物{r.food}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105092465287151616
+    m_Localized: "在获得疾病{r.disaster}的情况下，建造在此处会使{d.disease}传播。\r\n你可以试试放置一座{b.hospital}。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105093734936526848
+    m_Localized: 清理这块方格之后，你累积的{r.disaster}数量足以触发{d.meteorite}。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094557330489344
+    m_Localized: 成为最终赢家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105094655099715584
+    m_Localized: '{a.0}/{a.1}对手已击败'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095402012983296
+    m_Localized: 需要建造{a.0}奇观
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095460527718400
+    m_Localized: 在回合结束时获胜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095535177940992
+    m_Localized: 缺少{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095585786413056
+    m_Localized: 准备建造
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095600445505536
+    m_Localized: 禁用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105095822970109952
+    m_Localized: 在{a.0}回合后获胜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106022309478400
+    m_Localized: 军事胜利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106344033566720
+    m_Localized: 奇观胜利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105114592946077696
+    m_Localized: 获胜以获得{a.0}{r.gold}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115030613311488
+    m_Localized: 确定要返回菜单吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115440061267968
+    m_Localized: 建造{r.hammer}{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115551344541696
+    m_Localized: 按住{a.0}或点击{o.scoreboard}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115607351083008
+    m_Localized: 消灭{r.military}{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115714838511616
+    m_Localized: 进攻{r.military}建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115802944061440
+    m_Localized: 研究{r.culture}{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105115880391884800
+    m_Localized: 获得{a.0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116030321475584
+    m_Localized: 步骤已完成
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116408307957760
+    m_Localized: "你好！欢迎游玩训练模式！\r\n我们会在右下角指示你所需要建造的项目。\r\n你可以随时点击右上角的{o.question-mark}按钮查看游戏规则。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105116550171901952
+    m_Localized: "缺少{a.0}{r.food}供给{a.1}{o.population}。\r\n因此，{a.2}座住宅以及相应的骰子无法在下一回合使用。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121856096485376
+    m_Localized: 初始建筑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105121936056696832
+    m_Localized: 获得更多骰子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122001429118976
+    m_Localized: 稳定的食物供应
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122065522278400
+    m_Localized: 文化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122181125685248
+    m_Localized: 查看对手进度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122256413442048
+    m_Localized: 军事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122317776109568
+    m_Localized: 进攻
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122364379021312
+    m_Localized: 研究
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122389528068096
+    m_Localized: 消灭所有对手获胜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105122912339673088
+    m_Localized: 不再显示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123237024940032
+    m_Localized: 取消
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123368889663488
+    m_Localized: 确定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105123469108363264
+    m_Localized: 明白
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105426943910002688
+    m_Localized: 你刚建筑了一座{b.university}。从下回合开始，你可以用它研究{o.research}科技。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105427746108391424
+    m_Localized: 若想发起进攻{r.military}，需要选择其他岛屿上的一座建筑作为目标，并在海岸放置船只{o.ship}以登陆。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105428978327797760
+    m_Localized: "住宅{b.cottage}里居住着提供骰子的居民{o.population}。\r\n骰子就是资源。\r\n若要重掷，点击相应骰子将其放置到重掷区域，然后点击“重掷”。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105429026256109568
+    m_Localized: 有时候你会掷出一些骷髅头{r.disaster}，它们会累积到灾害进度条上，猜猜你和对手谁会大难临头呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105742422541254656
+    m_Localized: 点击准备进入战斗阶段
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757495238246400
+    m_Localized: 允许多陨石
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105757564721086464
+    m_Localized: 灾害
+    m_Metadata:
+      m_Items: []
+  - m_Id: 107589199078801408
+    m_Localized: 进攻其他岛屿时，杀死村民和摧毁建筑都会提供资源。打开计分板{o.scoreboard}以查看战斗总结。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111603698924437504
+    m_Localized: 玛雅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114144976513974272
+    m_Localized: "<size=130%>清理方格<size=100%>\r\n消耗：{a.0}\r\n可以移除石头、树木、焦土、岩浆或者建筑残骸。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145126527451136
+    m_Localized: "<size=130%>研究<size=100%>\r\n大学可用于研究科技。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145262179631104
+    m_Localized: "<size=130%>修理建筑<size=100%>\r\n消耗：{a.0}\r\n为受损建筑修复{a.1}生命。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114145402869170176
+    m_Localized: "<size=130%>焚烧建筑<size=100%>\r\n消耗：{a.0}\r\n焚烧一座建筑，留下残骸。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122137639070646272
+    m_Localized: 德语
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

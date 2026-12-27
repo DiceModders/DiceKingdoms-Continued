@@ -1,0 +1,32 @@
+{
+    "name":  "DKRebuild.Editor",
+    "references":  [
+                       "Unity.TextMeshPro",
+                       "Unity.RenderPipelines.Core.Runtime",
+                       "Unity.RenderPipelines.GPUDriven.Runtime",
+                       "Unity.RenderPipelines.Universal.Runtime",
+                       "DKRebuild.Rendering",
+                       "Fivemid.FiveSteam",
+                       "Fivemid.FiveTime",
+                       "DiceKingdoms",
+                       "MLAPI.Runtime",
+                       "Unity.Localization",
+                       "Unity.Localization.Editor",
+                       "Unity.Addressables",
+                       "Unity.Addressables.Editor",
+                       "Unity.Mathematics",
+                       "Unity.Burst",
+                       "Unity.Collections",
+                       "Utility",
+                       "Utility.SoftFloat"
+                   ],
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "autoReferenced":  false
+}
+

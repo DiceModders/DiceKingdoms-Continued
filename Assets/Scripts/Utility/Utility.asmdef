@@ -1,0 +1,12 @@
+{
+    "name":  "Utility",
+    "references":  [
+                       "Fivemid.FiveSteam",
+                       "MLAPI.Runtime",
+                       "Unity.Collections",
+                       "Unity.Mathematics",
+                       "Unity.Burst",
+                       "Unity.InputSystem"
+                   ],
+    "allowUnsafeCode":  true
+}

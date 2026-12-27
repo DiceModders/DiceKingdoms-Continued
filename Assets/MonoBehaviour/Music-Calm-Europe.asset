@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341b4b3dfb2459d1c08c894c371ebc64, type: 3}
+  m_Name: Music-Calm-Europe
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 30d41d2202d2bd24c87d9f732cab65b7, type: 3}
+  - {fileID: 0}
+  - {fileID: 8300000, guid: 4139d16679b205b4a89a8ce701e8b6c9, type: 3}
+  - {fileID: 8300000, guid: 66122b3854ef6944cb9ba43783ae4941, type: 3}
+  - {fileID: 8300000, guid: a4f42dd8f18a17a4b947d6d4ad13a536, type: 3}
+  - {fileID: 8300000, guid: 2367b48bf6b9f6a429e1fa432fb004e5, type: 3}
+  - {fileID: 8300000, guid: 86050390203d1be4cb6abdcd7c369c65, type: 3}
+  mixerGroup: {fileID: 24300012, guid: e7cad70f46cf73846b2805e758d78eac, type: 2}
+  minVolume: 1
+  maxVolume: 1
+  minPitch: 1
+  maxPitch: 1
+  loop: 0

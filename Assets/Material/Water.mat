@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water
+  m_Shader: {fileID: 4800000, guid: 5c71ee61d14a65347b8ea4d723750d99, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _DisplacementAmplitude: 0.3
+    - _DisplacementScale: 0.03
+    - _DisplacementTimeScale: 10
+    - _SeaFoamScale: 1
+    - _SeaFoamThreshold: 0.05
+    - _SeaFoamTimeScale: 0.1
+    - _ShadowStrength: 0.3
+    - _ShallowDeepScale: 0.05
+    - _ShallowDeepThreshold: 0.5
+    - _ShallowDeepTimeScale: 0.6
+    - _ShorelineAmplitude: 0.5
+    - _ShorelineFoamAmplitude: 0.3
+    - _ShorelineFoamScale: 4.5
+    - _ShorelineFoamThreshold: 0.4
+    - _ShorelineFoamTimeScale: 0.05
+    - _ShorelineScale: 0.6
+    - _ShorelineThreshold: 1.3
+    - _ShorelineTimeScale: 0.1
+    m_Colors:
+    - _DeepColor: {r: 0, g: 0.6, b: 0.85882354, a: 1}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShallowColor: {r: 0, g: 0.6152799, b: 0.85882354, a: 1}
+    - _ShorelineColor: {r: 0.1481844, g: 0.637835, b: 0.8490566, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
