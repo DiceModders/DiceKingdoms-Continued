@@ -20,14 +20,13 @@ Shader "Dice Kingdoms/Paper"
 
         [KeywordEnum(None, Wind, Flag, Sail)] _Motion ("Motion", Float) = 0
         [Header(Wind)]
-        _WindStrength ("Wind Strength (world units)", Float) = 0.05
         _WindCurvaturePower ("Wind Curvature Power", Float) = 1
         _WindHeight ("Wind Height", Float) = 1
         [Header(Flag)]
         _WaveScale ("Wave Scale", Float) = 0.5
         _WaveAmplitude ("Wave Amplitude", Float) = 1
         _WaveTimeScale ("Wave Time Scale", Float) = 1
-        _WaveRamp ("Wave Ramp", Float) = 1
+        _WaveRamp ("Wave Ramp (units from the pole)", Float) = 0.3
         [Header(Sail)]
         _SailForward ("Sail Forward (object space)", Vector) = (0, 1, 0, 0)
         _SailOffset ("Sail Offset", Float) = 0
@@ -58,7 +57,6 @@ Shader "Dice Kingdoms/Paper"
             float _EmissionFactor;
             float _Transmission;
             float _Softness;
-            float _WindStrength;
             float _WindCurvaturePower;
             float _WindHeight;
             float _WaveScale;
@@ -71,21 +69,30 @@ Shader "Dice Kingdoms/Paper"
             float _Amplitude;
         CBUFFER_END
 
+        // The wind of this moment (Wind.cs), the same everywhere: xy = how far it moves something of full height in x and z, zw = where to.
+        float4 _DKWind;
+
         // Flag cloth: the flag meshes (flag-small/medium/big, 638 vertices) hang from the pole at z = 0 out to +z
-        // (0.8 / 1.3 / 1.6) in ~0.03 steps and are thin in x. One ripple per _WaveScale units of cloth (~2 on a flag),
-        // moving outwards (_WaveTimeScale < 0), height growing with the distance from the pole (_WaveRamp).
-        // slope = d(displacement)/dz, used to tilt the normal so the ripples are lit like cloth.
+        // (0.8 / 1.3 / 1.6) in ~0.03 steps and are thin in x. As in the original's Flag graph: one wave per _WaveScale units
+        // of cloth, moving outwards (_WaveTimeScale < 0), at its full height _WaveRamp units after the pole.
+        // slope = d(displacement)/dz, used to tilt the normal so the waves are lit like cloth.
         float DKFlagWave(float3 positionOS, out float slope)
         {
-            float along = max(positionOS.z, 0.0);
             float k = 6.2831853 / max(_WaveScale, 1e-3);
-            float phase = along * k + _Time.y * _WaveTimeScale;
-            float rampRaw = along * _WaveRamp;
-            float ramp = saturate(rampRaw);
-            float amplitude = _WaveAmplitude * 0.1;
+            float phase = positionOS.z * k + _Time.y * _WaveTimeScale;
+            float away = positionOS.z / max(_WaveRamp, 1e-3);
+            float ramp = min(away * away, 1.0);
+            float amplitude = _WaveAmplitude / k;
             float s = sin(phase);
-            slope = amplitude * (k * cos(phase) * ramp + (rampRaw < 1.0 ? s * _WaveRamp : 0.0));
+            slope = amplitude * (k * cos(phase) * ramp + (abs(away) < 1.0 ? 2.0 * away / max(_WaveRamp, 1e-3) * s : 0.0));
             return amplitude * s * ramp;
+        }
+
+        // Something of a flag (object space) in the world: the cloth points where the wind blows to, whatever way its building looks.
+        float3 DKFlagTurned(float3 v)
+        {
+            v.x *= GetOddNegativeScale(); // mirrored buildings
+            return float3(_DKWind.w * v.x + _DKWind.z * v.z, v.y, _DKWind.w * v.z - _DKWind.z * v.x);
         }
 
         // Normal of the moved surface (object space). Only the flag bends its cloth; everything else keeps its normal.
@@ -94,8 +101,8 @@ Shader "Dice Kingdoms/Paper"
         #if defined(_MOTION_FLAG)
             float slope;
             DKFlagWave(positionOS, slope);
-            // Surface x = w(z): normal (1, 0, -dw/dz) on the +x side, mirrored on the -x side.
-            return normalize(float3(normalOS.x, normalOS.y, normalOS.z - normalOS.x * slope));
+            // Surface x = w(z): normal (1, 0, -dw/dz) on the +x side, mirrored on the -x side. The object's own turn is taken out again.
+            return mul(DKFlagTurned(float3(normalOS.x, normalOS.y, normalOS.z - normalOS.x * slope)), (float3x3)GetObjectToWorldMatrix());
         #else
             return normalOS;
         #endif
@@ -105,17 +112,12 @@ Shader "Dice Kingdoms/Paper"
         float3 DKMotionWS(float3 positionWS, float3 positionOS)
         {
         #if defined(_MOTION_WIND)
-            // Bend grows with height above the pivot; phase from the object position so neighbours differ.
-            float3 originWS = GetObjectToWorldMatrix()._m03_m13_m23;
-            float bend = pow(saturate(positionOS.y / max(_WindHeight, 1e-3)), _WindCurvaturePower);
-            float phase = dot(originWS.xz, float2(0.37, 0.23));
-            float t = _Time.y;
-            float2 sway = float2(sin(t * 1.6 + phase), sin(t * 1.1 + phase * 1.7)) * _WindStrength;
-            positionWS.xz += sway * bend;
+            // As in the original's Windy graph: everything leans with the one wind, the more the higher it is.
+            positionWS.xz += _DKWind.xy * pow(max(positionWS.y, 0.0) / max(_WindHeight, 1e-3), _WindCurvaturePower);
         #elif defined(_MOTION_FLAG)
-            // Cloth ripples travelling away from the pole (see DKFlagWave). Distance = object z, displacement = object x.
             float slope;
-            positionWS += TransformObjectToWorldDir(float3(1, 0, 0), false) * DKFlagWave(positionOS, slope);
+            positionOS.x += DKFlagWave(positionOS, slope);
+            positionWS = GetObjectToWorldMatrix()._m03_m13_m23 + DKFlagTurned(positionOS);
         #elif defined(_MOTION_SAIL)
             // Billow along SailForward, strongest around SailOffset height, plus a travelling flutter.
             float h = saturate(1.0 - abs(positionOS.z - _SailOffset) / max(_WindHeight, 1e-3));

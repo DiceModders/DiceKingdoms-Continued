@@ -26,6 +26,7 @@ namespace DKRebuild.Rendering
             if (type != CameraType.Game && type != CameraType.SceneView) return;
 
             DiceFog.Push(VolumeManager.instance.stack); // every camera: two globals, no pass
+            Wind.Push();
 
             var sky = VolumeManager.instance.stack.GetComponent<GradientSky>();
             if (sky == null || !sky.IsActive()) return;
