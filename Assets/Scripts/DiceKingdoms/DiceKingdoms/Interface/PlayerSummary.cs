@@ -99,6 +99,8 @@ namespace DiceKingdoms.Interface
 
 		private StatefulText<int> populationStateful;
 
+		private float nextPowerUpdate;
+
 		// Scratch list for the distinct attackers of the combat preview (filled only when the preview opens).
 		private readonly List<Player> attackerOwners = new List<Player>();
 
@@ -137,8 +139,13 @@ namespace DiceKingdoms.Interface
 				return;
 			}
 			// StatefulText only re-renders when the value changes.
-			attackPowerStateful.State = Mathf.RoundToInt(powerConstants.AttackPower(island));
-			defensePowerStateful.State = Mathf.RoundToInt(powerConstants.DefensePower(island));
+			// Rebuild: four times a second is enough; the original added everything up in every frame.
+			if (Time.unscaledTime >= nextPowerUpdate)
+			{
+				nextPowerUpdate = Time.unscaledTime + 0.25f;
+				attackPowerStateful.State = Mathf.RoundToInt(powerConstants.AttackPower(island));
+				defensePowerStateful.State = Mathf.RoundToInt(powerConstants.DefensePower(island));
+			}
 			populationStateful.State = island.grid.Population;
 
 			Player owner = island.Owner;
